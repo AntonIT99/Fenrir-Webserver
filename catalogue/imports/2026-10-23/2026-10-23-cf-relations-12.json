@@ -1,0 +1,1964 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "alltheleaks",
+        "name": "AllTheLeaks (Memory Leak Fix)",
+        "description": "This mod fixes memory leaks of some mods, Neoforge and Minecraft until they implement their fixes.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "alltheleaks",
+            "name": "AllTheLeaks (Memory Leak Fix)",
+            "description": "This mod fixes memory leaks of some mods, Neoforge and Minecraft until they implement their fixes.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1091339",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1091339"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1091339",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks",
+            "claim": "Project identity and purpose",
+            "summary": "This mod fixes memory leaks of some mods, Neoforge and Minecraft until they implement their fixes.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1091339",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "animalium",
+        "name": "Animalium",
+        "description": "A mod that adds some wild animals",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "animalium",
+            "name": "Animalium",
+            "description": "A mod that adds some wild animals",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "263442",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/animalium"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-263442"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-263442",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/animalium",
+            "claim": "Project identity and purpose",
+            "summary": "A mod that adds some wild animals",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-263442",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/animalium",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "astromech-droids",
+        "name": "Astromech Droids",
+        "description": "Adds useful Droids from the Star Wars universe!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "astromech-droids",
+            "name": "Astromech Droids",
+            "description": "Adds useful Droids from the Star Wars universe!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "295903",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/astromech-droids"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-295903"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-295903",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/astromech-droids",
+            "claim": "Project identity and purpose",
+            "summary": "Adds useful Droids from the Star Wars universe!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-295903",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/astromech-droids",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "bens-sharks",
+        "name": "Ben's Sharks",
+        "description": "A simplistic approach towards one of the ocean's most complex creatures.🦈",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "bens-sharks",
+            "name": "Ben's Sharks",
+            "description": "A simplistic approach towards one of the ocean's most complex creatures.🦈",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "987388",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/bens-sharks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-987388"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-987388",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/bens-sharks",
+            "claim": "Project identity and purpose",
+            "summary": "A simplistic approach towards one of the ocean's most complex creatures.🦈",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-987388",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/bens-sharks",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "better-fps-render-distance",
+        "name": "Better Fps - Render Distance",
+        "description": "Better FPS Render Distance is a mod which adds a few performance improvements to increase fps.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "better-fps-render-distance",
+            "name": "Better Fps - Render Distance",
+            "description": "Better FPS Render Distance is a mod which adds a few performance improvements to increase fps.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "551520",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-551520"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-551520",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance",
+            "claim": "Project identity and purpose",
+            "summary": "Better FPS Render Distance is a mod which adds a few performance improvements to increase fps.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-551520",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "biome-backlog",
+        "name": "Biome Backlog",
+        "description": "Adds content from the biome votes of 2018 and 2019, namely the Desert, Savanna and Badlands.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "biome-backlog",
+            "name": "Biome Backlog",
+            "description": "Adds content from the biome votes of 2018 and 2019, namely the Desert, Savanna and Badlands.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "665450",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/biome-backlog"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-665450"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-665450",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/biome-backlog",
+            "claim": "Project identity and purpose",
+            "summary": "Adds content from the biome votes of 2018 and 2019, namely the Desert, Savanna and Badlands.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-665450",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/biome-backlog",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "ultimate-car-mod",
+        "name": "Ultimate Car Mod",
+        "description": "This mod brings cars, road construction and biodiesel production into your Minecraft world.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "ultimate-car-mod",
+            "name": "Ultimate Car Mod",
+            "description": "This mod brings cars, road construction and biodiesel production into your Minecraft world.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "267458",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-267458"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-267458",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod",
+            "claim": "Project identity and purpose",
+            "summary": "This mod brings cars, road construction and biodiesel production into your Minecraft world.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-267458",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod/files/all?version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mrcrayfish-furniture-mod",
+        "name": "MrCrayfish's Furniture Mod (Legacy)",
+        "description": "Adds over 80 unique pieces of furniture into Minecraft!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mrcrayfish-furniture-mod",
+            "name": "MrCrayfish's Furniture Mod (Legacy)",
+            "description": "Adds over 80 unique pieces of furniture into Minecraft!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "55438",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-55438"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-55438",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod",
+            "claim": "Project identity and purpose",
+            "summary": "Adds over 80 unique pieces of furniture into Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-55438",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfish-furniture-mod/files/all?version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mrcrayfishs-gun-mod-unofficial",
+        "name": "MrCrayfish's Gun Mod [Unofficial]",
+        "description": "An unofficial port of MrCrayfish's Gun Mod",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mrcrayfishs-gun-mod-unofficial",
+            "name": "MrCrayfish's Gun Mod [Unofficial]",
+            "description": "An unofficial port of MrCrayfish's Gun Mod",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "945471",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod-unofficial"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-945471"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-945471",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod-unofficial",
+            "claim": "Project identity and purpose",
+            "summary": "An unofficial port of MrCrayfish's Gun Mod",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-945471",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod-unofficial/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "chunkpregenerator",
+        "name": "Chunk-Pregenerator",
+        "description": "Pre Generate your worlds Efficiently",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "chunkpregenerator",
+            "name": "Chunk-Pregenerator",
+            "description": "Pre Generate your worlds Efficiently",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "267193",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-267193"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-267193",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator",
+            "claim": "Project identity and purpose",
+            "summary": "Pre Generate your worlds Efficiently",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-267193",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/chunkpregenerator/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "click-machine",
+        "name": "Click Machine",
+        "description": "A simple, standalone, auto-clicker.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "click-machine",
+            "name": "Click Machine",
+            "description": "A simple, standalone, auto-clicker.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "298275",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/click-machine"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-298275"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-298275",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/click-machine",
+            "claim": "Project identity and purpose",
+            "summary": "A simple, standalone, auto-clicker.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-298275",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/click-machine",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "cnpc-gecko-addon",
+        "name": "CNPC-Gecko-Integration",
+        "description": "An addon for Custom NPC and Geckolib3 that allows the use of geckolib models for your NPC",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cnpc-gecko-addon",
+            "name": "CNPC-Gecko-Integration",
+            "description": "An addon for Custom NPC and Geckolib3 that allows the use of geckolib models for your NPC",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "970162",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/cnpc-gecko-addon"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-970162"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-970162",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/cnpc-gecko-addon",
+            "claim": "Project identity and purpose",
+            "summary": "An addon for Custom NPC and Geckolib3 that allows the use of geckolib models for your NPC",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-970162",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/cnpc-gecko-addon",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "dragon-mounts-legacy",
+        "name": "Dragon Mounts: Legacy",
+        "description": "Finally Hatching That Dragon Egg! New Reptile Companions!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "dragon-mounts-legacy",
+            "name": "Dragon Mounts: Legacy",
+            "description": "Finally Hatching That Dragon Egg! New Reptile Companions!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "375088",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-375088"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-375088",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy",
+            "claim": "Project identity and purpose",
+            "summary": "Finally Hatching That Dragon Egg! New Reptile Companions!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-375088",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "drones",
+        "name": "Drones",
+        "description": "A Mod to add Drones Mobs to the world",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "drones",
+            "name": "Drones",
+            "description": "A Mod to add Drones Mobs to the world",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "263438",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/drones"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-263438"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-263438",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/drones",
+            "claim": "Project identity and purpose",
+            "summary": "A Mod to add Drones Mobs to the world",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-263438",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/drones",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "dyenamics",
+        "name": "Dyenamics",
+        "description": "Contains various pigment options for colorful gameplay!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "dyenamics",
+            "name": "Dyenamics",
+            "description": "Contains various pigment options for colorful gameplay!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "509276",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/dyenamics"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-509276"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-509276",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/dyenamics",
+            "claim": "Project identity and purpose",
+            "summary": "Contains various pigment options for colorful gameplay!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-509276",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/dyenamics",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "food-expansion-reimagined",
+        "name": "Food Expansion: Reimagined",
+        "description": "Simple Mod, which adds new Food into the game. Now for newer versions!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "food-expansion-reimagined",
+            "name": "Food Expansion: Reimagined",
+            "description": "Simple Mod, which adds new Food into the game. Now for newer versions!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "373456",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/food-expansion-reimagined"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-373456"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-373456",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/food-expansion-reimagined",
+            "claim": "Project identity and purpose",
+            "summary": "Simple Mod, which adds new Food into the game. Now for newer versions!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-373456",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/food-expansion-reimagined",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "friends-and-foes-forge",
+        "name": "Friends&Foes (Forge/NeoForge)",
+        "description": "Adds outvoted and forgotten mobs from the mob vote, expanding on their original concepts and adding new vanilla-like features. The mod includes: Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner, Zombie Horse",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "friends-and-foes-forge",
+            "name": "Friends&Foes (Forge/NeoForge)",
+            "description": "Adds outvoted and forgotten mobs from the mob vote, expanding on their original concepts and adding new vanilla-like features. The mod includes: Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner, Zombie Horse",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "602059",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-602059"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-602059",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge",
+            "claim": "Project identity and purpose",
+            "summary": "Adds outvoted and forgotten mobs from the mob vote, expanding on their original concepts and adding new vanilla-like features. The mod includes: Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner, Zombie Horse",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-602059",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "hamstercraft",
+        "name": "Hamstercraft",
+        "description": "Adds hamsters to your game",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "hamstercraft",
+            "name": "Hamstercraft",
+            "description": "Adds hamsters to your game",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "829670",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/hamstercraft"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-829670"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-829670",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/hamstercraft",
+            "claim": "Project identity and purpose",
+            "summary": "Adds hamsters to your game",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-829670",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/hamstercraft",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "krypton-reforged",
+        "name": "Krypton Reforged",
+        "description": "Unofficial Forge Port of the server networking performance mod \"Krypton\"",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "krypton-reforged",
+            "name": "Krypton Reforged",
+            "description": "Unofficial Forge Port of the server networking performance mod \"Krypton\"",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "549394",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/krypton-reforged"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-549394"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-549394",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/krypton-reforged",
+            "claim": "Project identity and purpose",
+            "summary": "Unofficial Forge Port of the server networking performance mod \"Krypton\"",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-549394",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/krypton-reforged",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "k-turrets",
+        "name": "K-Turrets",
+        "description": "Adds 6 turrets and combat drones to eliminate enemies",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "k-turrets",
+            "name": "K-Turrets",
+            "description": "Adds 6 turrets and combat drones to eliminate enemies",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "536437",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/k-turrets"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-536437"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-536437",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/k-turrets",
+            "claim": "Project identity and purpose",
+            "summary": "Adds 6 turrets and combat drones to eliminate enemies",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-536437",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/k-turrets",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

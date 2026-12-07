@@ -1,0 +1,2022 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-dynamics",
+        "name": "Thermal Dynamics",
+        "description": "Thermal gets Dynamic! Logistics and Transport.",
+        "aliases": [],
+        "tags": [
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-dynamics",
+            "name": "Thermal Dynamics",
+            "description": "Thermal gets Dynamic! Logistics and Transport.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "t8bmWGI2",
+                "url": "https://modrinth.com/mod/thermal-dynamics"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-dynamics-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-dynamics",
+            "claim": "Project identity and purpose",
+            "summary": "Thermal gets Dynamic! Logistics and Transport.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-dynamics-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/t8bmWGI2/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-expansion",
+        "name": "Thermal Expansion",
+        "description": "Expanding Minecraft Thermally! A server-friendly and content-rich blend of magic and technology!",
+        "aliases": [],
+        "tags": [
+          "storage",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-expansion",
+            "name": "Thermal Expansion",
+            "description": "Expanding Minecraft Thermally! A server-friendly and content-rich blend of magic and technology!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "hmD6rrUJ",
+                "url": "https://modrinth.com/mod/thermal-expansion"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-expansion-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-expansion",
+            "claim": "Project identity and purpose",
+            "summary": "Expanding Minecraft Thermally! A server-friendly and content-rich blend of magic and technology!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-expansion-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/hmD6rrUJ/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-foundation",
+        "name": "Thermal Foundation",
+        "description": "The Foundation of a Thermally-enhanced world!",
+        "aliases": [],
+        "tags": [
+          "storage",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-foundation",
+            "name": "Thermal Foundation",
+            "description": "The Foundation of a Thermally-enhanced world!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Xvg6q5Wp",
+                "url": "https://modrinth.com/mod/thermal-foundation"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-foundation-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-foundation",
+            "claim": "Project identity and purpose",
+            "summary": "The Foundation of a Thermally-enhanced world!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-foundation-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Xvg6q5Wp/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-innovation",
+        "name": "Thermal Innovation",
+        "description": "Thermal Technology marches on. Adds Thermal-style tools and equipment!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-innovation",
+            "name": "Thermal Innovation",
+            "description": "Thermal Technology marches on. Adds Thermal-style tools and equipment!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "MNgLmnvM",
+                "url": "https://modrinth.com/mod/thermal-innovation"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-innovation-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-innovation",
+            "claim": "Project identity and purpose",
+            "summary": "Thermal Technology marches on. Adds Thermal-style tools and equipment!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-innovation-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/MNgLmnvM/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-integration",
+        "name": "Thermal Integration",
+        "description": "Thermal integrates with others!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-integration",
+            "name": "Thermal Integration",
+            "description": "Thermal integrates with others!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Ro7yiyD4",
+                "url": "https://modrinth.com/mod/thermal-integration"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-integration-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-integration",
+            "claim": "Project identity and purpose",
+            "summary": "Thermal integrates with others!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-integration-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Ro7yiyD4/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "thermal-locomotion",
+        "name": "Thermal Locomotion",
+        "description": "Thermal hits the tracks!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "decoration",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "thermal-locomotion",
+            "name": "Thermal Locomotion",
+            "description": "Thermal hits the tracks!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "L3eFR8i3",
+                "url": "https://modrinth.com/mod/thermal-locomotion"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "thermal-locomotion-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/thermal-locomotion",
+            "claim": "Project identity and purpose",
+            "summary": "Thermal hits the tracks!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "thermal-locomotion-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/L3eFR8i3/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "titanium",
+        "name": "Titanium",
+        "description": "A shared library mod for Innovative Online Industries's mods",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "titanium",
+            "name": "Titanium",
+            "description": "A shared library mod for Innovative Online Industries's mods",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "1Ro7m06l",
+                "url": "https://modrinth.com/mod/titanium"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "titanium-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/titanium",
+            "claim": "Project identity and purpose",
+            "summary": "A shared library mod for Innovative Online Industries's mods",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "titanium-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/1Ro7m06l/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "tolaserblade",
+        "name": "ToLaserBlade",
+        "description": "Adds a sword with a laser blade.",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "tolaserblade",
+            "name": "ToLaserBlade",
+            "description": "Adds a sword with a laser blade.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Luxblsiv",
+                "url": "https://modrinth.com/mod/tolaserblade"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "tolaserblade-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/tolaserblade",
+            "claim": "Project identity and purpose",
+            "summary": "Adds a sword with a laser blade.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "tolaserblade-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Luxblsiv/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "travelersbackpack",
+        "name": "Traveler's Backpack",
+        "description": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment",
+          "storage"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "travelersbackpack",
+            "name": "Traveler's Backpack",
+            "description": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "rlloIFEV",
+                "url": "https://modrinth.com/mod/travelersbackpack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "travelersbackpack-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/travelersbackpack",
+            "claim": "Project identity and purpose",
+            "summary": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "travelersbackpack-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/rlloIFEV/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "tree-harvester",
+        "name": "Tree Harvester",
+        "description": "🌲 Harvest full trees and huge mushrooms instantly with an axe. Includes fast leaf decay and sapling placement.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "tree-harvester",
+            "name": "Tree Harvester",
+            "description": "🌲 Harvest full trees and huge mushrooms instantly with an axe. Includes fast leaf decay and sapling placement.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "abooMhox",
+                "url": "https://modrinth.com/mod/tree-harvester"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "tree-harvester-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/tree-harvester",
+            "claim": "Project identity and purpose",
+            "summary": "🌲 Harvest full trees and huge mushrooms instantly with an axe. Includes fast leaf decay and sapling placement.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "tree-harvester-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/abooMhox/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "tropicraft",
+        "name": "Tropicraft",
+        "description": "The utopian idyllic getaway that you have been waiting for!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "tropicraft",
+            "name": "Tropicraft",
+            "description": "The utopian idyllic getaway that you have been waiting for!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "20zpzIT1",
+                "url": "https://modrinth.com/mod/tropicraft"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "tropicraft-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/tropicraft",
+            "claim": "Project identity and purpose",
+            "summary": "The utopian idyllic getaway that you have been waiting for!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "tropicraft-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/20zpzIT1/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "underwater-enchanting",
+        "name": "Underwater Enchanting",
+        "description": "🌊 Allows the use of the enchantment table under water with maximum levels via bookshelves.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "underwater-enchanting",
+            "name": "Underwater Enchanting",
+            "description": "🌊 Allows the use of the enchantment table under water with maximum levels via bookshelves.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "e8JtTY4h",
+                "url": "https://modrinth.com/mod/underwater-enchanting"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "underwater-enchanting-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/underwater-enchanting",
+            "claim": "Project identity and purpose",
+            "summary": "🌊 Allows the use of the enchantment table under water with maximum levels via bookshelves.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "underwater-enchanting-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/e8JtTY4h/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "unearthed-journey",
+        "name": "Unearthed Journey",
+        "description": "A mod about Cenozoic Era.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "decoration",
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "unearthed-journey",
+            "name": "Unearthed Journey",
+            "description": "A mod about Cenozoic Era.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "SX3EgkYd",
+                "url": "https://modrinth.com/mod/unearthed-journey"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "unearthed-journey-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/unearthed-journey",
+            "claim": "Project identity and purpose",
+            "summary": "A mod about Cenozoic Era.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "unearthed-journey-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/SX3EgkYd/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "untitled-duck-mod",
+        "name": "Untitled Duck Mod",
+        "description": "Ducks and Geese for Forge and Fabric!",
+        "aliases": [],
+        "tags": [
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "untitled-duck-mod",
+            "name": "Untitled Duck Mod",
+            "description": "Ducks and Geese for Forge and Fabric!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "ojFjz7JF",
+                "url": "https://modrinth.com/mod/untitled-duck-mod"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "untitled-duck-mod-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/untitled-duck-mod",
+            "claim": "Project identity and purpose",
+            "summary": "Ducks and Geese for Forge and Fabric!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "untitled-duck-mod-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/ojFjz7JF/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "unusual-prehistory",
+        "name": "Unusual Prehistory",
+        "description": "A mod that allows you to bring back prehistoric creatures from the past!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "unusual-prehistory",
+            "name": "Unusual Prehistory",
+            "description": "A mod that allows you to bring back prehistoric creatures from the past!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "tHu3oHNo",
+                "url": "https://modrinth.com/mod/unusual-prehistory"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "unusual-prehistory-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/unusual-prehistory",
+            "claim": "Project identity and purpose",
+            "summary": "A mod that allows you to bring back prehistoric creatures from the past!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "unusual-prehistory-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/tHu3oHNo/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "upgrade-aquatic",
+        "name": "Upgrade Aquatic",
+        "description": "Further upgrades the Update Aquatic with more aquatic additions!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "upgrade-aquatic",
+            "name": "Upgrade Aquatic",
+            "description": "Further upgrades the Update Aquatic with more aquatic additions!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "gTuTFFyz",
+                "url": "https://modrinth.com/mod/upgrade-aquatic"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "upgrade-aquatic-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/upgrade-aquatic",
+            "claim": "Project identity and purpose",
+            "summary": "Further upgrades the Update Aquatic with more aquatic additions!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "upgrade-aquatic-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/gTuTFFyz/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "matmos-ambient-sound",
+        "name": "MAtmos - Ambient sound",
+        "description": "The MAtmos ambient sound mod adds environmental sounds and interaction sounds to greatly improve your audio experience during your games.",
+        "aliases": [],
+        "tags": [
+          "decoration"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "matmos-ambient-sound",
+            "name": "MAtmos - Ambient sound",
+            "description": "The MAtmos ambient sound mod adds environmental sounds and interaction sounds to greatly improve your audio experience during your games.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "bTSEAgRY",
+                "url": "https://modrinth.com/mod/matmos-ambient-sound"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "matmos-ambient-sound-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/matmos-ambient-sound",
+            "claim": "Project identity and purpose",
+            "summary": "The MAtmos ambient sound mod adds environmental sounds and interaction sounds to greatly improve your audio experience during your games.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "matmos-ambient-sound-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/bTSEAgRY/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "village-bell-recipe",
+        "name": "Village Bell Recipe",
+        "description": "🔔 Makes the village bell item craftable via a recipe.",
+        "aliases": [],
+        "tags": [
+          "decoration"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "village-bell-recipe",
+            "name": "Village Bell Recipe",
+            "description": "🔔 Makes the village bell item craftable via a recipe.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "u692zai1",
+                "url": "https://modrinth.com/mod/village-bell-recipe"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "village-bell-recipe-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/village-bell-recipe",
+            "claim": "Project identity and purpose",
+            "summary": "🔔 Makes the village bell item craftable via a recipe.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "village-bell-recipe-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/u692zai1/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "villages-and-pillages",
+        "name": "Villages&Pillages",
+        "description": "Structure mod that brings an exciting twist to Minecraft by introducing hostile and unfriendly pillages, providing a thrilling contrast to the peaceful villages.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "decoration",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "villages-and-pillages",
+            "name": "Villages&Pillages",
+            "description": "Structure mod that brings an exciting twist to Minecraft by introducing hostile and unfriendly pillages, providing a thrilling contrast to the peaceful villages.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "klXONLDA",
+                "url": "https://modrinth.com/mod/villages-and-pillages"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "villages-and-pillages-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/villages-and-pillages",
+            "claim": "Project identity and purpose",
+            "summary": "Structure mod that brings an exciting twist to Minecraft by introducing hostile and unfriendly pillages, providing a thrilling contrast to the peaceful villages.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "villages-and-pillages-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/klXONLDA/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "watermedia",
+        "name": "WATERMeDIA: Multimedia API",
+        "description": "Library and API for MinecraftForge, NeoForge and Fabric using VLC for multimedia integration with Minecraft",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "watermedia",
+            "name": "WATERMeDIA: Multimedia API",
+            "description": "Library and API for MinecraftForge, NeoForge and Fabric using VLC for multimedia integration with Minecraft",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "G922NeHS",
+                "url": "https://modrinth.com/mod/watermedia"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "watermedia-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/watermedia",
+            "claim": "Project identity and purpose",
+            "summary": "Library and API for MinecraftForge, NeoForge and Fabric using VLC for multimedia integration with Minecraft",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "watermedia-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/G922NeHS/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

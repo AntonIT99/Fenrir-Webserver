@@ -1,0 +1,1520 @@
+{
+  "entries": [
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:47.464467237Z",
+      "family": {
+        "id": "project-red-integration",
+        "name": "Project Red Integration",
+        "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-integration",
+            "name": "Project Red Integration",
+            "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "3JruZJb0",
+                "url": "https://modrinth.com/mod/project-red-integration"
+              },
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "229045",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-integration"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "project-red-integration-1-20-1-forge-20261023",
+                  "cf-forge1201-229045"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "project-red-core",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-integration-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "codechicken-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-integration-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "cb-multipart",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-integration-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/project-red-integration",
+            "claim": "Project identity and purpose",
+            "summary": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "project-red-integration-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/3JruZJb0/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-project-red-integration-forge1201",
+            "url": "https://api.modrinth.com/v2/version/FY2tuztw",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-identity-229045",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-integration",
+            "claim": "Project identity and purpose",
+            "summary": "Integration module for the Project Red series",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-229045",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-integration",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:47.464467237Z",
+      "family": {
+        "id": "project-red-transmission",
+        "name": "Project Red Transmission",
+        "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-transmission",
+            "name": "Project Red Transmission",
+            "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "dXmH4rEw",
+                "url": "https://modrinth.com/mod/project-red-transmission"
+              },
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "478939",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-transmission"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "project-red-transmission-1-20-1-forge-20261023",
+                  "cf-forge1201-478939"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "codechicken-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-transmission-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "project-red-core",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-transmission-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "cb-multipart",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-project-red-transmission-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/project-red-transmission",
+            "claim": "Project identity and purpose",
+            "summary": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "project-red-transmission-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/dXmH4rEw/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-project-red-transmission-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Gxifp83B",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-identity-478939",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-transmission",
+            "claim": "Project identity and purpose",
+            "summary": "Transmission module for the Project Red series",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-478939",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-transmission",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "additional-lights",
+        "name": "Additional Lights",
+        "description": "All 8 types, 2 types fire, Over 200 variations.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "additional-lights",
+            "name": "Additional Lights",
+            "description": "All 8 types, 2 types fire, Over 200 variations.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "384991",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/additional-lights"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-384991"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-384991",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/additional-lights",
+            "claim": "Project identity and purpose",
+            "summary": "All 8 types, 2 types fire, Over 200 variations.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-384991",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/additional-lights/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "pams-harvestcraft-2-crops",
+        "name": "Pam's HarvestCraft 2 - Crops",
+        "description": "Adds 96 new crops, planted from their food items that drop from garden bushes which spawn across the world in various biomes",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "pams-harvestcraft-2-crops",
+            "name": "Pam's HarvestCraft 2 - Crops",
+            "description": "Adds 96 new crops, planted from their food items that drop from garden bushes which spawn across the world in various biomes",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "361385",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-361385"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-361385",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops",
+            "claim": "Project identity and purpose",
+            "summary": "Adds 96 new crops, planted from their food items that drop from garden bushes which spawn across the world in various biomes",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-361385",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "pams-harvestcraft-2-trees",
+        "name": "Pam's HarvestCraft 2 - Trees",
+        "description": "Part Two of the new HarvestCraft - Adds 49 new Fruit-bearing Trees to Minecraft",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "pams-harvestcraft-2-trees",
+            "name": "Pam's HarvestCraft 2 - Trees",
+            "description": "Part Two of the new HarvestCraft - Adds 49 new Fruit-bearing Trees to Minecraft",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "365460",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-365460"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-365460",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees",
+            "claim": "Project identity and purpose",
+            "summary": "Part Two of the new HarvestCraft - Adds 49 new Fruit-bearing Trees to Minecraft",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-365460",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "animalistic",
+        "name": "Animalistic",
+        "description": "New animals, tamable, mountable and summonable",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "animalistic",
+            "name": "Animalistic",
+            "description": "New animals, tamable, mountable and summonable",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "739795",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/animalistic"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-739795"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-739795",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/animalistic",
+            "claim": "Project identity and purpose",
+            "summary": "New animals, tamable, mountable and summonable",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-739795",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/animalistic/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "caracal-mod",
+        "name": "Caracal Mod (Fabric/Forge)",
+        "description": "This mod adds Caracals to the game!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "caracal-mod",
+            "name": "Caracal Mod (Fabric/Forge)",
+            "description": "This mod adds Caracals to the game!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "486505",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/caracal-mod"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-486505"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-486505",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/caracal-mod",
+            "claim": "Project identity and purpose",
+            "summary": "This mod adds Caracals to the game!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-486505",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/caracal-mod/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "minecolonies-for-computercraft",
+        "name": "MineColonies for ComputerCraft",
+        "description": "Integration addon providing CC peripheral for MineColonies",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "minecolonies-for-computercraft",
+            "name": "MineColonies for ComputerCraft",
+            "description": "Integration addon providing CC peripheral for MineColonies",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "445290",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-445290"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-445290",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft",
+            "claim": "Project identity and purpose",
+            "summary": "Integration addon providing CC peripheral for MineColonies",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-445290",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/minecolonies-for-computercraft/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "macaws-quark",
+        "name": "Macaw's Quark",
+        "description": "A multiple compability for Quark with Macaw's Mods like Bridges/Roofs/or Fences.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "macaws-quark",
+            "name": "Macaw's Quark",
+            "description": "A multiple compability for Quark with Macaw's Mods like Bridges/Roofs/or Fences.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1091564",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-quark"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1091564"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1091564",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-quark",
+            "claim": "Project identity and purpose",
+            "summary": "A multiple compability for Quark with Macaw's Mods like Bridges/Roofs/or Fences.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1091564",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-quark",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mo-creatures-reforged",
+        "name": "Mo' Creatures Reforged",
+        "description": "Adds new mobs to Minecraft (1.20.1)",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mo-creatures-reforged",
+            "name": "Mo' Creatures Reforged",
+            "description": "Adds new mobs to Minecraft (1.20.1)",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1108909",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/mo-creatures-reforged"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1108909"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1108909",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mo-creatures-reforged",
+            "claim": "Project identity and purpose",
+            "summary": "Adds new mobs to Minecraft (1.20.1)",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1108909",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/mo-creatures-reforged",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "tct-core",
+        "name": "TCT Core",
+        "description": "This mod allows you to centralize all the other mods in order to be able to access the information or settings directly in the game",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "tct-core",
+            "name": "TCT Core",
+            "description": "This mod allows you to centralize all the other mods in order to be able to access the information or settings directly in the game",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1060479",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/tct-core"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1060479"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1060479",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/tct-core",
+            "claim": "Project identity and purpose",
+            "summary": "This mod allows you to centralize all the other mods in order to be able to access the information or settings directly in the game",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1060479",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/tct-core/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "untamedwilds",
+        "name": "Untamed Wilds",
+        "description": "A mod that aims to make the Minecraft world a bit more alive",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "untamedwilds",
+            "name": "Untamed Wilds",
+            "description": "A mod that aims to make the Minecraft world a bit more alive",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "457252",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/untamedwilds"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-457252"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-457252",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/untamedwilds",
+            "claim": "Project identity and purpose",
+            "summary": "A mod that aims to make the Minecraft world a bit more alive",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-457252",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/untamedwilds/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "openblocks-elevator",
+        "name": "OpenBlocks Elevator",
+        "description": "Port of OpenBlocks Elevator.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "openblocks-elevator",
+            "name": "OpenBlocks Elevator",
+            "description": "Port of OpenBlocks Elevator.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "250832",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-250832"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-250832",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator",
+            "claim": "Project identity and purpose",
+            "summary": "Port of OpenBlocks Elevator.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-250832",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "structurize",
+        "name": "Structurize",
+        "description": "Copy structures, paste structures, manipulate structures (100% GUI)",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "structurize",
+            "name": "Structurize",
+            "description": "Copy structures, paste structures, manipulate structures (100% GUI)",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "298744",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/structurize"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-298744"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-298744",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/structurize",
+            "claim": "Project identity and purpose",
+            "summary": "Copy structures, paste structures, manipulate structures (100% GUI)",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-298744",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/structurize/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

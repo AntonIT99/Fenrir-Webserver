@@ -1,0 +1,299 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "expanded-storage",
+        "name": "Expanded Storage",
+        "description": "Expanded Storage and its KOTS fork, which adds Forge capability integration for storage blocks.",
+        "aliases": [],
+        "tags": [
+          "storage"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "expanded-storage",
+            "name": "Expanded Storage",
+            "description": "Original Expanded Storage project credited by the KOTS author to quinn-semele and compasses. Current downloadable target support has not been independently verified.",
+            "listings": [],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "The KOTS fork page establishes the original project identity, but does not verify downloadable original builds for this target.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "The KOTS fork page establishes the original project identity, but does not verify downloadable original builds for this target.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "The KOTS fork page establishes the original project identity, but does not verify downloadable original builds for this target.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "The KOTS fork page establishes the original project identity, but does not verify downloadable original builds for this target.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          },
+          {
+            "id": "expanded-storage-kots",
+            "name": "Expanded Storage - KOTS",
+            "description": "Fork of Expanded Storage adding Forge capabilities and integration with storage-management mods and Create contraptions. The author states that the fork is no longer maintained.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1394855",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-storage-kots"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "DISCONTINUED",
+                "notes": "Official file metadata verifies Forge 1.20.1. Feature parity and pack compatibility remain unverified.",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "kots-forge1201",
+                  "kots-maintenance"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "expanded-storage",
+                "type": "FORK",
+                "target": null,
+                "notes": "The author explicitly identifies KOTS as a fork of Expanded Storage. This relationship does not establish feature parity or co-installation compatibility.",
+                "evidenceIds": [
+                  "kots-project"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "kots-project",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-storage-kots",
+            "claim": "Fork identity, purpose and upstream attribution",
+            "summary": "The author identifies KOTS as a fork of Expanded Storage by quinn-semele and compasses, links the original project, and describes Forge capability and Create integration.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "kots-forge1201",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-storage-kots/files/7592915",
+            "claim": "Downloadable Forge 1.20.1 build",
+            "summary": "The official download file explicitly lists Forge and Minecraft 1.20.1.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "kots-maintenance",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/expanded-storage-kots",
+            "claim": "KOTS maintenance ended",
+            "summary": "The project description explicitly states that the mod is no longer maintained and suggests Sophisticated Storage for new users. This statement applies to KOTS, not automatically to the original project.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "north-american-fishes",
+        "name": "North American Fishes",
+        "description": "Adds North American fish species, aquatic plants, food and related environmental content.",
+        "aliases": [
+          "wa",
+          "North America Fishes",
+          "NAF"
+        ],
+        "tags": [
+          "mobs",
+          "food",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "north-american-fishes",
+            "name": "North American Fishes",
+            "description": "Adds North American fish species, aquatic plants, food and related environmental content.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1206698",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/north-american-fishes"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "Official file metadata verifies Forge 1.20.1. Feature parity and pack compatibility remain unverified.",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "naf-forge1201"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The official project description requires GeckoLib for Forge 1.20.1.",
+                "evidenceIds": [
+                  "naf-project"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "naf-project",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/north-american-fishes",
+            "claim": "Project identity, purpose and required library",
+            "summary": "The official page describes North American fish and aquatic content, states that the mod targets Forge 1.20.1, and names GeckoLib as a requirement. The listing filenames use the wa prefix.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "naf-forge1201",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/north-american-fishes/files/7150882",
+            "claim": "Downloadable Forge 1.20.1 build",
+            "summary": "The official file metadata lists a wa-prefixed JAR for Forge and Minecraft 1.20.1. No exact mod-release version is pinned in the catalogue.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

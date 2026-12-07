@@ -1,0 +1,2026 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "more-mob-variants",
+        "name": "More Mob Variants",
+        "description": "Adds new variants to existing mobs.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "mobs",
+          "social"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "more-mob-variants",
+            "name": "More Mob Variants",
+            "description": "Adds new variants to existing mobs.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "JiEhJ3WG",
+                "url": "https://modrinth.com/mod/more-mob-variants"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "more-mob-variants-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/more-mob-variants",
+            "claim": "Project identity and purpose",
+            "summary": "Adds new variants to existing mobs.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "more-mob-variants-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/JiEhJ3WG/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "more-peripherals",
+        "name": "More Peripherals",
+        "description": "Adds new and interresting peripherals for CC:Tweaked",
+        "aliases": [],
+        "tags": [
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "more-peripherals",
+            "name": "More Peripherals",
+            "description": "Adds new and interresting peripherals for CC:Tweaked",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "7ACsQCnG",
+                "url": "https://modrinth.com/mod/more-peripherals"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "more-peripherals-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/more-peripherals",
+            "claim": "Project identity and purpose",
+            "summary": "Adds new and interresting peripherals for CC:Tweaked",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "more-peripherals-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/7ACsQCnG/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mouse-tweaks",
+        "name": "Mouse Tweaks",
+        "description": "Enhances inventory management by adding various functions to the mouse buttons. ",
+        "aliases": [],
+        "tags": [
+          "storage",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mouse-tweaks",
+            "name": "Mouse Tweaks",
+            "description": "Enhances inventory management by adding various functions to the mouse buttons. ",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "aC3cM3Vq",
+                "url": "https://modrinth.com/mod/mouse-tweaks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mouse-tweaks-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mouse-tweaks",
+            "claim": "Project identity and purpose",
+            "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mouse-tweaks-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/aC3cM3Vq/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "moving-elevators",
+        "name": "Moving Elevators",
+        "description": "Moving Elevators adds real Elevators to Minecraft!",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "moving-elevators",
+            "name": "Moving Elevators",
+            "description": "Moving Elevators adds real Elevators to Minecraft!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "9KZOe6HD",
+                "url": "https://modrinth.com/mod/moving-elevators"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "moving-elevators-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/moving-elevators",
+            "claim": "Project identity and purpose",
+            "summary": "Moving Elevators adds real Elevators to Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "moving-elevators-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/9KZOe6HD/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "my-server-is-compatible",
+        "name": "My Server Is Compatible",
+        "description": "Client-side mod to disable Forge's \"Incompatible FML Modded Server\" message.",
+        "aliases": [],
+        "tags": [
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "my-server-is-compatible",
+            "name": "My Server Is Compatible",
+            "description": "Client-side mod to disable Forge's \"Incompatible FML Modded Server\" message.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "13qq15Cg",
+                "url": "https://modrinth.com/mod/my-server-is-compatible"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "my-server-is-compatible-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/my-server-is-compatible",
+            "claim": "Project identity and purpose",
+            "summary": "Client-side mod to disable Forge's \"Incompatible FML Modded Server\" message.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "my-server-is-compatible-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/13qq15Cg/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mythic-mounts",
+        "name": "Mythic Mounts",
+        "description": "Befriend legendary creatures to accompany you across the world!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "transportation"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mythic-mounts",
+            "name": "Mythic Mounts",
+            "description": "Befriend legendary creatures to accompany you across the world!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "xP7vOoRA",
+                "url": "https://modrinth.com/mod/mythic-mounts"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mythic-mounts-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mythic-mounts",
+            "claim": "Project identity and purpose",
+            "summary": "Befriend legendary creatures to accompany you across the world!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mythic-mounts-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/xP7vOoRA/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "name-tag-tweaks",
+        "name": "Name Tag Tweaks",
+        "description": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "name-tag-tweaks",
+            "name": "Name Tag Tweaks",
+            "description": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "LrLZEnPl",
+                "url": "https://modrinth.com/mod/name-tag-tweaks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "name-tag-tweaks-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/name-tag-tweaks",
+            "claim": "Project identity and purpose",
+            "summary": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "name-tag-tweaks-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/LrLZEnPl/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "naturalist",
+        "name": "Naturalist",
+        "description": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "naturalist",
+            "name": "Naturalist",
+            "description": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "F8BQNPWX",
+                "url": "https://modrinth.com/mod/naturalist"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "naturalist-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/naturalist",
+            "claim": "Project identity and purpose",
+            "summary": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "naturalist-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/F8BQNPWX/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "natures-compass",
+        "name": "Nature's Compass",
+        "description": "Allows you to locate biomes anywhere in the world.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "natures-compass",
+            "name": "Nature's Compass",
+            "description": "Allows you to locate biomes anywhere in the world.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "fPetb5Kh",
+                "url": "https://modrinth.com/mod/natures-compass"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "natures-compass-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/natures-compass",
+            "claim": "Project identity and purpose",
+            "summary": "Allows you to locate biomes anywhere in the world.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "natures-compass-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/fPetb5Kh/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "nether-depths-upgrade",
+        "name": "Nether Depths Upgrade",
+        "description": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+        "aliases": [],
+        "tags": [
+          "food",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "nether-depths-upgrade",
+            "name": "Nether Depths Upgrade",
+            "description": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "vI1QKJro",
+                "url": "https://modrinth.com/mod/nether-depths-upgrade"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "nether-depths-upgrade-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/nether-depths-upgrade",
+            "claim": "Project identity and purpose",
+            "summary": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "nether-depths-upgrade-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/vI1QKJro/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "nethers-delight",
+        "name": "Nether's Delight",
+        "description": "A spicy expansion bringing the nether to Farmer's Delight!",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "equipment",
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "nethers-delight",
+            "name": "Nether's Delight",
+            "description": "A spicy expansion bringing the nether to Farmer's Delight!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Vv0RM7WN",
+                "url": "https://modrinth.com/mod/nethers-delight"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "nethers-delight-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/nethers-delight",
+            "claim": "Project identity and purpose",
+            "summary": "A spicy expansion bringing the nether to Farmer's Delight!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "nethers-delight-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Vv0RM7WN/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "nightlights",
+        "name": "Night Lights",
+        "description": "A mod that adds a variety of new light sources to Minecraft!",
+        "aliases": [],
+        "tags": [
+          "decoration"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "nightlights",
+            "name": "Night Lights",
+            "description": "A mod that adds a variety of new light sources to Minecraft!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "s7pMb898",
+                "url": "https://modrinth.com/mod/nightlights"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "nightlights-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/nightlights",
+            "claim": "Project identity and purpose",
+            "summary": "A mod that adds a variety of new light sources to Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "nightlights-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/s7pMb898/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "no-chat-reports",
+        "name": "No Chat Reports",
+        "description": "Makes chat unreportable (where possible)",
+        "aliases": [],
+        "tags": [
+          "social",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "no-chat-reports",
+            "name": "No Chat Reports",
+            "description": "Makes chat unreportable (where possible)",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "qQyHxfxd",
+                "url": "https://modrinth.com/mod/no-chat-reports"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "no-chat-reports-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/no-chat-reports",
+            "claim": "Project identity and purpose",
+            "summary": "Makes chat unreportable (where possible)",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "no-chat-reports-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/qQyHxfxd/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "nutritious-milk",
+        "name": "Nutritious Milk",
+        "description": "🥛 Adds nutritious value to milk, filling up the food bar and saturation when consumed.",
+        "aliases": [],
+        "tags": [
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "nutritious-milk",
+            "name": "Nutritious Milk",
+            "description": "🥛 Adds nutritious value to milk, filling up the food bar and saturation when consumed.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "V4iy0Bhx",
+                "url": "https://modrinth.com/mod/nutritious-milk"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "nutritious-milk-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/nutritious-milk",
+            "claim": "Project identity and purpose",
+            "summary": "🥛 Adds nutritious value to milk, filling up the food bar and saturation when consumed.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "nutritious-milk-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/V4iy0Bhx/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "obscure-api",
+        "name": "Obscure API",
+        "description": "Auxiliary Library",
+        "aliases": [],
+        "tags": [
+          "library",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "obscure-api",
+            "name": "Obscure API",
+            "description": "Auxiliary Library",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "fU7jbFHc",
+                "url": "https://modrinth.com/mod/obscure-api"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "obscure-api-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/obscure-api",
+            "claim": "Project identity and purpose",
+            "summary": "Auxiliary Library",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "obscure-api-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/fU7jbFHc/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "oc2r",
+        "name": "OpenComputers 2: Reimagined",
+        "description": "OpenComputers II: Reimagined is a fork and continuation of OpenComputers II, originally made by Sangar, on modern versions of minecraft.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oc2r",
+            "name": "OpenComputers 2: Reimagined",
+            "description": "OpenComputers II: Reimagined is a fork and continuation of OpenComputers II, originally made by Sangar, on modern versions of minecraft.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "F1gm4RsH",
+                "url": "https://modrinth.com/mod/oc2r"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oc2r-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oc2r",
+            "claim": "Project identity and purpose",
+            "summary": "OpenComputers II: Reimagined is a fork and continuation of OpenComputers II, originally made by Sangar, on modern versions of minecraft.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oc2r-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/F1gm4RsH/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "oceanic-delight",
+        "name": "Oceanic Delight",
+        "description": "A Farmer's Delight add-on expanding content by adding foods and plants to the Ocean",
+        "aliases": [],
+        "tags": [
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oceanic-delight",
+            "name": "Oceanic Delight",
+            "description": "A Farmer's Delight add-on expanding content by adding foods and plants to the Ocean",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "O1qboAbB",
+                "url": "https://modrinth.com/mod/oceanic-delight"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oceanic-delight-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oceanic-delight",
+            "claim": "Project identity and purpose",
+            "summary": "A Farmer's Delight add-on expanding content by adding foods and plants to the Ocean",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oceanic-delight-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/O1qboAbB/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "oceans-delight",
+        "name": "Ocean's Delight",
+        "description": "Ocean's Delight is an addon mod for Farmer's Delight based around adding culinary content to the ocean!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "decoration",
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oceans-delight",
+            "name": "Ocean's Delight",
+            "description": "Ocean's Delight is an addon mod for Farmer's Delight based around adding culinary content to the ocean!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "DGiq4ZSW",
+                "url": "https://modrinth.com/mod/oceans-delight"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oceans-delight-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oceans-delight",
+            "claim": "Project identity and purpose",
+            "summary": "Ocean's Delight is an addon mod for Farmer's Delight based around adding culinary content to the ocean!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oceans-delight-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/DGiq4ZSW/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "oceans-enhancements",
+        "name": "Ocean's Enhancements (Alpha)",
+        "description": "Mod enhancing ocean's environment with sea horses, sea shells, pearls, anemones and more!",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oceans-enhancements",
+            "name": "Ocean's Enhancements (Alpha)",
+            "description": "Mod enhancing ocean's environment with sea horses, sea shells, pearls, anemones and more!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "guq90zGR",
+                "url": "https://modrinth.com/mod/oceans-enhancements"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oceans-enhancements-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oceans-enhancements",
+            "claim": "Project identity and purpose",
+            "summary": "Mod enhancing ocean's environment with sea horses, sea shells, pearls, anemones and more!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oceans-enhancements-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/guq90zGR/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "oh-the-biomes-weve-gone",
+        "name": "Oh The Biomes We've Gone",
+        "description": "An astounding sequel to the original BYG mod for 1.20.1+ with over 50+ biomes ranging from the magical to the realistic and all breathtaking!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "decoration",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oh-the-biomes-weve-gone",
+            "name": "Oh The Biomes We've Gone",
+            "description": "An astounding sequel to the original BYG mod for 1.20.1+ with over 50+ biomes ranging from the magical to the realistic and all breathtaking!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "NTi7d3Xc",
+                "url": "https://modrinth.com/mod/oh-the-biomes-weve-gone"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oh-the-biomes-weve-gone-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oh-the-biomes-weve-gone",
+            "claim": "Project identity and purpose",
+            "summary": "An astounding sequel to the original BYG mod for 1.20.1+ with over 50+ biomes ranging from the magical to the realistic and all breathtaking!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oh-the-biomes-weve-gone-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/NTi7d3Xc/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

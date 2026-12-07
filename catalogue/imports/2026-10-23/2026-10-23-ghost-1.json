@@ -1,0 +1,102 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "ghost",
+        "name": "Ghosts",
+        "description": "Adds ghosts to Minecraft!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "ghost",
+            "name": "Ghosts",
+            "description": "Adds ghosts to Minecraft!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "602665",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/ghost"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-602665"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-602665",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/ghost",
+            "claim": "Project identity and purpose",
+            "summary": "Adds ghosts to Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-602665",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/ghost",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

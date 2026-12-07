@@ -1,0 +1,2021 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "oh-the-trees-youll-grow",
+        "name": "Oh The Trees You'll Grow",
+        "description": "Tree library used by popular mods such as Oh The Biomes You'll Go.",
+        "aliases": [],
+        "tags": [
+          "library",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "oh-the-trees-youll-grow",
+            "name": "Oh The Trees You'll Grow",
+            "description": "Tree library used by popular mods such as Oh The Biomes You'll Go.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "g8NOG5OR",
+                "url": "https://modrinth.com/mod/oh-the-trees-youll-grow"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "oh-the-trees-youll-grow-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/oh-the-trees-youll-grow",
+            "claim": "Project identity and purpose",
+            "summary": "Tree library used by popular mods such as Oh The Biomes You'll Go.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "oh-the-trees-youll-grow-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/g8NOG5OR/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "ok-zoomer",
+        "name": "Ok Zoomer - It's Zoom!",
+        "description": "Ok Zoomer is a zoom mod that is powerful, lean, and pretty customizable. The zoom is yours!",
+        "aliases": [],
+        "tags": [
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "ok-zoomer",
+            "name": "Ok Zoomer - It's Zoom!",
+            "description": "Ok Zoomer is a zoom mod that is powerful, lean, and pretty customizable. The zoom is yours!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "aXf2OSFU",
+                "url": "https://modrinth.com/mod/ok-zoomer"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "ok-zoomer-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/ok-zoomer",
+            "claim": "Project identity and purpose",
+            "summary": "Ok Zoomer is a zoom mod that is powerful, lean, and pretty customizable. The zoom is yours!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "ok-zoomer-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/aXf2OSFU/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "ore-harvester",
+        "name": "Ore Harvester",
+        "description": "⛏️ Harvest entire ore veins instantly and drop ore items at the initial block position. An updated alternative to the vein miner / veinminer mods.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "ore-harvester",
+            "name": "Ore Harvester",
+            "description": "⛏️ Harvest entire ore veins instantly and drop ore items at the initial block position. An updated alternative to the vein miner / veinminer mods.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Xiv4r347",
+                "url": "https://modrinth.com/mod/ore-harvester"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "ore-harvester-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/ore-harvester",
+            "claim": "Project identity and purpose",
+            "summary": "⛏️ Harvest entire ore veins instantly and drop ore items at the initial block position. An updated alternative to the vein miner / veinminer mods.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "ore-harvester-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Xiv4r347/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "pams-harvestcraft-2-food-core",
+        "name": "Pam's HarvestCraft 2: Food Core",
+        "description": "Adds 180ish new foods based on vanilla Minecraft ingredients (all new textures for everything to feel better with Vanilla textures!!!)",
+        "aliases": [],
+        "tags": [
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "pams-harvestcraft-2-food-core",
+            "name": "Pam's HarvestCraft 2: Food Core",
+            "description": "Adds 180ish new foods based on vanilla Minecraft ingredients (all new textures for everything to feel better with Vanilla textures!!!)",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Z9OywhE4",
+                "url": "https://modrinth.com/mod/pams-harvestcraft-2-food-core"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "pams-harvestcraft-2-food-core-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/pams-harvestcraft-2-food-core",
+            "claim": "Project identity and purpose",
+            "summary": "Adds 180ish new foods based on vanilla Minecraft ingredients (all new textures for everything to feel better with Vanilla textures!!!)",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "pams-harvestcraft-2-food-core-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Z9OywhE4/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "pams-harvestcraft-2-food-extended",
+        "name": "Pam's HarvestCraft 2 - Food Extended",
+        "description": "Adds 890ish new foods based on ingredients found in Pam's HarvestCraft 2 - Crops and Pam's HarvestCraft 2 - Trees (works with any mod using the same tags)\n\nRequires Pam's HarvestCraft 2 - Food Core",
+        "aliases": [],
+        "tags": [
+          "food"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "pams-harvestcraft-2-food-extended",
+            "name": "Pam's HarvestCraft 2 - Food Extended",
+            "description": "Adds 890ish new foods based on ingredients found in Pam's HarvestCraft 2 - Crops and Pam's HarvestCraft 2 - Trees (works with any mod using the same tags)\n\nRequires Pam's HarvestCraft 2 - Food Core",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "bdPeAbPS",
+                "url": "https://modrinth.com/mod/pams-harvestcraft-2-food-extended"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "pams-harvestcraft-2-food-extended-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/pams-harvestcraft-2-food-extended",
+            "claim": "Project identity and purpose",
+            "summary": "Adds 890ish new foods based on ingredients found in Pam's HarvestCraft 2 - Crops and Pam's HarvestCraft 2 - Trees (works with any mod using the same tags)\n\nRequires Pam's HarvestCraft 2 - Food Core",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "pams-harvestcraft-2-food-extended-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/bdPeAbPS/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "paragliders",
+        "name": "Paragliders",
+        "description": "BotW style Paraglider",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment",
+          "transportation"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "paragliders",
+            "name": "Paragliders",
+            "description": "BotW style Paraglider",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "esqWA0aQ",
+                "url": "https://modrinth.com/mod/paragliders"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "paragliders-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/paragliders",
+            "claim": "Project identity and purpose",
+            "summary": "BotW style Paraglider",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "paragliders-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/esqWA0aQ/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "patchouli",
+        "name": "Patchouli",
+        "description": "Accessible, Data-Driven, Dependency-Free Documentation for Minecraft Modders and Pack Makers",
+        "aliases": [],
+        "tags": [
+          "library",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "patchouli",
+            "name": "Patchouli",
+            "description": "Accessible, Data-Driven, Dependency-Free Documentation for Minecraft Modders and Pack Makers",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "nU0bVIaL",
+                "url": "https://modrinth.com/mod/patchouli"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "patchouli-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/patchouli",
+            "claim": "Project identity and purpose",
+            "summary": "Accessible, Data-Driven, Dependency-Free Documentation for Minecraft Modders and Pack Makers",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "patchouli-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/nU0bVIaL/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "playeranimator",
+        "name": "playerAnimator",
+        "description": "animate the player",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "playeranimator",
+            "name": "playerAnimator",
+            "description": "animate the player",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "gedNE4y2",
+                "url": "https://modrinth.com/mod/playeranimator"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "playeranimator-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/playeranimator",
+            "claim": "Project identity and purpose",
+            "summary": "animate the player",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "playeranimator-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/gedNE4y2/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "polylib",
+        "name": "PolyLib",
+        "description": "A Minecraft lib used for all of CreeperHosts mods",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "polylib",
+            "name": "PolyLib",
+            "description": "A Minecraft lib used for all of CreeperHosts mods",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "6lvkzFFj",
+                "url": "https://modrinth.com/mod/polylib"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "polylib-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/polylib",
+            "claim": "Project identity and purpose",
+            "summary": "A Minecraft lib used for all of CreeperHosts mods",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "polylib-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/6lvkzFFj/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "polymorph",
+        "name": "Polymorph",
+        "description": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+        "aliases": [],
+        "tags": [
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "polymorph",
+            "name": "Polymorph",
+            "description": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "tagwiZkJ",
+                "url": "https://modrinth.com/mod/polymorph"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "polymorph-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/polymorph",
+            "claim": "Project identity and purpose",
+            "summary": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "polymorph-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/tagwiZkJ/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "polytone",
+        "name": "Polytone",
+        "description": "Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "polytone",
+            "name": "Polytone",
+            "description": "Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "3qAYkBMB",
+                "url": "https://modrinth.com/mod/polytone"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "polytone-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/polytone",
+            "claim": "Project identity and purpose",
+            "summary": "Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "polytone-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/3qAYkBMB/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "prehistoric-fauna",
+        "name": "Prehistoric Fauna",
+        "description": "A mod about traveling to times long gone.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "prehistoric-fauna",
+            "name": "Prehistoric Fauna",
+            "description": "A mod about traveling to times long gone.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "u7Pv6ogu",
+                "url": "https://modrinth.com/mod/prehistoric-fauna"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "prehistoric-fauna-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/prehistoric-fauna",
+            "claim": "Project identity and purpose",
+            "summary": "A mod about traveling to times long gone.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "prehistoric-fauna-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/u7Pv6ogu/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-core",
+        "name": "Project Red Core",
+        "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-core",
+            "name": "Project Red Core",
+            "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "zIlxygxr",
+                "url": "https://modrinth.com/mod/project-red-core"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "project-red-core-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/project-red-core",
+            "claim": "Project identity and purpose",
+            "summary": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "project-red-core-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/zIlxygxr/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-integration",
+        "name": "Project Red Integration",
+        "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-integration",
+            "name": "Project Red Integration",
+            "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "3JruZJb0",
+                "url": "https://modrinth.com/mod/project-red-integration"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "project-red-integration-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/project-red-integration",
+            "claim": "Project identity and purpose",
+            "summary": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "project-red-integration-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/3JruZJb0/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-transmission",
+        "name": "Project Red Transmission",
+        "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-transmission",
+            "name": "Project Red Transmission",
+            "description": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "dXmH4rEw",
+                "url": "https://modrinth.com/mod/project-red-transmission"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "project-red-transmission-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/project-red-transmission",
+            "claim": "Project identity and purpose",
+            "summary": "A collection of mods that aim to vastly improved Redstone circuitry with wiring, logic gates, integrated circuits, and more. Heavily inspired by Red Power by Eloraam.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "project-red-transmission-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/dXmH4rEw/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "puzzles-lib",
+        "name": "Puzzles Lib",
+        "description": "Why is it called Puzzles? That's the puzzle.",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "puzzles-lib",
+            "name": "Puzzles Lib",
+            "description": "Why is it called Puzzles? That's the puzzle.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "QAGBst4M",
+                "url": "https://modrinth.com/mod/puzzles-lib"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "puzzles-lib-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/puzzles-lib",
+            "claim": "Project identity and purpose",
+            "summary": "Why is it called Puzzles? That's the puzzle.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "puzzles-lib-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/QAGBst4M/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "quark",
+        "name": "Quark",
+        "description": "A Quark is a very small thing. This mod is a collection of small things...",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "technology",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "quark",
+            "name": "Quark",
+            "description": "A Quark is a very small thing. This mod is a collection of small things...",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "qnQsVE2z",
+                "url": "https://modrinth.com/mod/quark"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "quark-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/quark",
+            "claim": "Project identity and purpose",
+            "summary": "A Quark is a very small thing. This mod is a collection of small things...",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "quark-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/qnQsVE2z/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "quark-oddities",
+        "name": "Quark Oddities",
+        "description": "An addon to Quark containing thoughtfully designed features for players to build around",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "quark-oddities",
+            "name": "Quark Oddities",
+            "description": "An addon to Quark containing thoughtfully designed features for players to build around",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "qeEEslrN",
+                "url": "https://modrinth.com/mod/quark-oddities"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "quark-oddities-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/quark-oddities",
+            "claim": "Project identity and purpose",
+            "summary": "An addon to Quark containing thoughtfully designed features for players to build around",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "quark-oddities-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/qeEEslrN/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "quick-paths",
+        "name": "Quick Paths",
+        "description": "🚶 Create long paths instantly by setting a start and end point.",
+        "aliases": [],
+        "tags": [
+          "transportation",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "quick-paths",
+            "name": "Quick Paths",
+            "description": "🚶 Create long paths instantly by setting a start and end point.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "IPbFTPzw",
+                "url": "https://modrinth.com/mod/quick-paths"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "quick-paths-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/quick-paths",
+            "claim": "Project identity and purpose",
+            "summary": "🚶 Create long paths instantly by setting a start and end point.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "quick-paths-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/IPbFTPzw/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "rainbow-reef",
+        "name": "Rainbow Reef",
+        "description": "Rainbow Reef is a mod that adds content to spruce up your in-game aquariums and coral reefs, including lots of new fish and sea creatures!",
+        "aliases": [],
+        "tags": [
+          "food",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "rainbow-reef",
+            "name": "Rainbow Reef",
+            "description": "Rainbow Reef is a mod that adds content to spruce up your in-game aquariums and coral reefs, including lots of new fish and sea creatures!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Zm2dJJTM",
+                "url": "https://modrinth.com/mod/rainbow-reef"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "rainbow-reef-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/rainbow-reef",
+            "claim": "Project identity and purpose",
+            "summary": "Rainbow Reef is a mod that adds content to spruce up your in-game aquariums and coral reefs, including lots of new fish and sea creatures!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "rainbow-reef-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Zm2dJJTM/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

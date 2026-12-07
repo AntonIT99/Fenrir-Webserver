@@ -1,0 +1,2577 @@
+{
+  "entries": [
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "breedable-killer-rabbit",
+        "name": "Breedable Killer Rabbit",
+        "description": "🐰 Makes the killer rabbit/bunny tamable and available by breeding.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "breedable-killer-rabbit",
+            "name": "Breedable Killer Rabbit",
+            "description": "🐰 Makes the killer rabbit/bunny tamable and available by breeding.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "bhXPWTWy",
+                "url": "https://modrinth.com/mod/breedable-killer-rabbit"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "breedable-killer-rabbit-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-breedable-killer-rabbit-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/breedable-killer-rabbit",
+            "claim": "Project identity and purpose",
+            "summary": "🐰 Makes the killer rabbit/bunny tamable and available by breeding.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-breedable-killer-rabbit-forge1201",
+            "url": "https://api.modrinth.com/v2/version/nLJJPCLi",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "breedable-killer-rabbit-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/bhXPWTWy/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "cave-spider-spawn",
+        "name": "Cave Spider Spawn",
+        "description": "🕷️ Adds a chance for cave spiders to spawn naturally underground instead of a spider.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cave-spider-spawn",
+            "name": "Cave Spider Spawn",
+            "description": "🕷️ Adds a chance for cave spiders to spawn naturally underground instead of a spider.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "9IUlkb2K",
+                "url": "https://modrinth.com/mod/cave-spider-spawn"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cave-spider-spawn-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-cave-spider-spawn-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/cave-spider-spawn",
+            "claim": "Project identity and purpose",
+            "summary": "🕷️ Adds a chance for cave spiders to spawn naturally underground instead of a spider.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-cave-spider-spawn-forge1201",
+            "url": "https://api.modrinth.com/v2/version/8CTfMVMT",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cave-spider-spawn-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/9IUlkb2K/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "cb-multipart",
+        "name": "CB Multipart",
+        "description": "An opensource library for having multiple things in one block space.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cb-multipart",
+            "name": "CB Multipart",
+            "description": "An opensource library for having multiple things in one block space.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "LmvnWWSV",
+                "url": "https://modrinth.com/mod/cb-multipart"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cb-multipart-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "codechicken-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-cb-multipart-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/cb-multipart",
+            "claim": "Project identity and purpose",
+            "summary": "An opensource library for having multiple things in one block space.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-cb-multipart-forge1201",
+            "url": "https://api.modrinth.com/v2/version/fNgu12bx",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cb-multipart-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/LmvnWWSV/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "chipped",
+        "name": "Chipped",
+        "description": "Every block deserves a friend.",
+        "aliases": [],
+        "tags": [
+          "decoration"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "chipped",
+            "name": "Chipped",
+            "description": "Every block deserves a friend.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "BAscRYKm",
+                "url": "https://modrinth.com/mod/chipped"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "chipped-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "resourceful-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-chipped-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "athena-ctm",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-chipped-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/chipped",
+            "claim": "Project identity and purpose",
+            "summary": "Every block deserves a friend.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-chipped-forge1201",
+            "url": "https://api.modrinth.com/v2/version/pi3f4er3",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "chipped-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/BAscRYKm/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "clear-water",
+        "name": "Clear Water",
+        "description": "Have Clarity! No more fog underwater!\nExtremely configurable! Change the level of fog under water, lava, and even inside powdered snow!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "clear-water",
+            "name": "Clear Water",
+            "description": "Have Clarity! No more fog underwater!\nExtremely configurable! Change the level of fog under water, lava, and even inside powdered snow!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "485Cv9lY",
+                "url": "https://modrinth.com/mod/clear-water"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "clear-water-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "resourceful-config",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-clear-water-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/clear-water",
+            "claim": "Project identity and purpose",
+            "summary": "Have Clarity! No more fog underwater!\nExtremely configurable! Change the level of fog under water, lava, and even inside powdered snow!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-clear-water-forge1201",
+            "url": "https://api.modrinth.com/v2/version/rSAWbz7W",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "clear-water-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/485Cv9lY/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "compact-help-command",
+        "name": "Compact Help Command",
+        "description": "🗜 Modifies the /help command to show all information, be colourful and have multiple pages.",
+        "aliases": [],
+        "tags": [
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "compact-help-command",
+            "name": "Compact Help Command",
+            "description": "🗜 Modifies the /help command to show all information, be colourful and have multiple pages.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "XdiGl7ZL",
+                "url": "https://modrinth.com/mod/compact-help-command"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "compact-help-command-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-compact-help-command-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/compact-help-command",
+            "claim": "Project identity and purpose",
+            "summary": "🗜 Modifies the /help command to show all information, be colourful and have multiple pages.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-compact-help-command-forge1201",
+            "url": "https://api.modrinth.com/v2/version/7Othl5Qm",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "compact-help-command-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/XdiGl7ZL/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "connected-glass",
+        "name": "Connected Glass",
+        "description": "Connected Glass adds new types of glass with connecting textures!",
+        "aliases": [],
+        "tags": [
+          "decoration"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "connected-glass",
+            "name": "Connected Glass",
+            "description": "Connected Glass adds new types of glass with connecting textures!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "DghO0R02",
+                "url": "https://modrinth.com/mod/connected-glass"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "connected-glass-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "supermartijn642s-core-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-connected-glass-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/connected-glass",
+            "claim": "Project identity and purpose",
+            "summary": "Connected Glass adds new types of glass with connecting textures!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-connected-glass-forge1201",
+            "url": "https://api.modrinth.com/v2/version/5rewtxLD",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "connected-glass-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/DghO0R02/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "cooking-for-blockheads",
+        "name": "Cooking for Blockheads",
+        "description": "Adds a multiblock kitchen that shows recipes you can make with what ingredients you have available.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "food",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cooking-for-blockheads",
+            "name": "Cooking for Blockheads",
+            "description": "Adds a multiblock kitchen that shows recipes you can make with what ingredients you have available.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "vJnhuDde",
+                "url": "https://modrinth.com/mod/cooking-for-blockheads"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cooking-for-blockheads-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "balm",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-cooking-for-blockheads-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/cooking-for-blockheads",
+            "claim": "Project identity and purpose",
+            "summary": "Adds a multiblock kitchen that shows recipes you can make with what ingredients you have available.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-cooking-for-blockheads-forge1201",
+            "url": "https://api.modrinth.com/v2/version/W87tG8sG",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cooking-for-blockheads-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/vJnhuDde/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "createaddition",
+        "name": "Create Crafts & Additions",
+        "description": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+        "aliases": [],
+        "tags": [
+          "storage",
+          "technology",
+          "transportation"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "createaddition",
+            "name": "Create Crafts & Additions",
+            "description": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "kU1G12Nn",
+                "url": "https://modrinth.com/mod/createaddition"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "createaddition-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-createaddition-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "cc-tweaked",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-createaddition-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "jei",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-createaddition-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/createaddition",
+            "claim": "Project identity and purpose",
+            "summary": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-createaddition-forge1201",
+            "url": "https://api.modrinth.com/v2/version/9LgyB6Yb",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "createaddition-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/kU1G12Nn/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-jetpack",
+        "name": "Create Jetpack",
+        "description": "Upgrade your backtank and utilize the pressurized air to fly",
+        "aliases": [],
+        "tags": [
+          "equipment",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-jetpack",
+            "name": "Create Jetpack",
+            "description": "Upgrade your backtank and utilize the pressurized air to fly",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "UbFnAd4l",
+                "url": "https://modrinth.com/mod/create-jetpack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-jetpack-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-jetpack-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-jetpack",
+            "claim": "Project identity and purpose",
+            "summary": "Upgrade your backtank and utilize the pressurized air to fly",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-jetpack-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Ft2vxKG4",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-jetpack-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/UbFnAd4l/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-mechanical-spawner",
+        "name": "Create Mechanical Spawner",
+        "description": "A mechanical spawner block. Generates Mobs with rotation power. This mod it's meant to be used in modpacks.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "mobs",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-mechanical-spawner",
+            "name": "Create Mechanical Spawner",
+            "description": "A mechanical spawner block. Generates Mobs with rotation power. This mod it's meant to be used in modpacks.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "T1hmeGi9",
+                "url": "https://modrinth.com/mod/create-mechanical-spawner"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-mechanical-spawner-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-mechanical-spawner-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "jei",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-mechanical-spawner-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-mechanical-spawner",
+            "claim": "Project identity and purpose",
+            "summary": "A mechanical spawner block. Generates Mobs with rotation power. This mod it's meant to be used in modpacks.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-mechanical-spawner-forge1201",
+            "url": "https://api.modrinth.com/v2/version/rmpoahFk",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-mechanical-spawner-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/T1hmeGi9/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-ore-excavation",
+        "name": "Create Ore Excavation",
+        "description": "Extract resources using machines powered by Rotational Force",
+        "aliases": [],
+        "tags": [
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-ore-excavation",
+            "name": "Create Ore Excavation",
+            "description": "Extract resources using machines powered by Rotational Force",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "ResbpANg",
+                "url": "https://modrinth.com/mod/create-ore-excavation"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-ore-excavation-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-ore-excavation-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "jei",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-ore-excavation-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "cc-tweaked",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-ore-excavation-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-ore-excavation",
+            "claim": "Project identity and purpose",
+            "summary": "Extract resources using machines powered by Rotational Force",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-ore-excavation-forge1201",
+            "url": "https://api.modrinth.com/v2/version/J3rjB9Lq",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-ore-excavation-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/ResbpANg/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "slice-and-dice",
+        "name": "Create Slice & Dice",
+        "description": "Making automation for Farmers Delight more sensible",
+        "aliases": [],
+        "tags": [
+          "food",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "slice-and-dice",
+            "name": "Create Slice & Dice",
+            "description": "Making automation for Farmers Delight more sensible",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "GmjmRQ0A",
+                "url": "https://modrinth.com/mod/slice-and-dice"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "slice-and-dice-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-slice-and-dice-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "farmers-delight",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-slice-and-dice-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "create-enchantment-industry",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-slice-and-dice-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/slice-and-dice",
+            "claim": "Project identity and purpose",
+            "summary": "Making automation for Farmers Delight more sensible",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-slice-and-dice-forge1201",
+            "url": "https://api.modrinth.com/v2/version/KWLI8Ng7",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "slice-and-dice-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/GmjmRQ0A/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-enchantment-industry",
+        "name": "Create: Enchantment Industry",
+        "description": "Automatic Enchanting, with Create",
+        "aliases": [],
+        "tags": [
+          "storage",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-enchantment-industry",
+            "name": "Create: Enchantment Industry",
+            "description": "Automatic Enchanting, with Create",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "JWGBpFUP",
+                "url": "https://modrinth.com/mod/create-enchantment-industry"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-enchantment-industry-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-enchantment-industry-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-enchantment-industry",
+            "claim": "Project identity and purpose",
+            "summary": "Automatic Enchanting, with Create",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-enchantment-industry-forge1201",
+            "url": "https://api.modrinth.com/v2/version/fs3kihCQ",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-enchantment-industry-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/JWGBpFUP/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "interiors",
+        "name": "Create: Interiors",
+        "description": "A complement to the Create mod that adds new furniture.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "transportation",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "interiors",
+            "name": "Create: Interiors",
+            "description": "A complement to the Create mod that adds new furniture.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "r4Knci2k",
+                "url": "https://modrinth.com/mod/interiors"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "interiors-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-interiors-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/interiors",
+            "claim": "Project identity and purpose",
+            "summary": "A complement to the Create mod that adds new furniture.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-interiors-forge1201",
+            "url": "https://api.modrinth.com/v2/version/3Gpm5qDT",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "interiors-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/r4Knci2k/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-mob-spawners",
+        "name": "Create: Mob Spawners",
+        "description": "An addon for the Create mod for Minecraft. It adds a tool that can catch mobs which can then be placed into a Mechanical Spawner. Supports Create 6.0.0+",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "magic",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-mob-spawners",
+            "name": "Create: Mob Spawners",
+            "description": "An addon for the Create mod for Minecraft. It adds a tool that can catch mobs which can then be placed into a Mechanical Spawner. Supports Create 6.0.0+",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "bklciXlt",
+                "url": "https://modrinth.com/mod/create-mob-spawners"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-mob-spawners-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-mob-spawners-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "jei",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-mob-spawners-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-mob-spawners",
+            "claim": "Project identity and purpose",
+            "summary": "An addon for the Create mod for Minecraft. It adds a tool that can catch mobs which can then be placed into a Mechanical Spawner. Supports Create 6.0.0+",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-mob-spawners-forge1201",
+            "url": "https://api.modrinth.com/v2/version/i6fofrxb",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-mob-spawners-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/bklciXlt/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "create-new-age",
+        "name": "Create: New Age",
+        "description": "Create: New Age is an addon for the Create mod that adds integration with electricity.",
+        "aliases": [],
+        "tags": [
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "create-new-age",
+            "name": "Create: New Age",
+            "description": "Create: New Age is an addon for the Create mod that adds integration with electricity.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "FTeXqI9v",
+                "url": "https://modrinth.com/mod/create-new-age"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "create-new-age-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "create",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-create-new-age-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/create-new-age",
+            "claim": "Project identity and purpose",
+            "summary": "Create: New Age is an addon for the Create mod that adds integration with electricity.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-create-new-age-forge1201",
+            "url": "https://api.modrinth.com/v2/version/7vnwbouk",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "create-new-age-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/FTeXqI9v/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "critters-and-companions",
+        "name": "Critters and Companions",
+        "description": "Adds a few new friends to your world!",
+        "aliases": [],
+        "tags": [
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "critters-and-companions",
+            "name": "Critters and Companions",
+            "description": "Adds a few new friends to your world!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Yd4wb5wZ",
+                "url": "https://modrinth.com/mod/critters-and-companions"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "critters-and-companions-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "architectury-api",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-critters-and-companions-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-critters-and-companions-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/critters-and-companions",
+            "claim": "Project identity and purpose",
+            "summary": "Adds a few new friends to your world!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-critters-and-companions-forge1201",
+            "url": "https://api.modrinth.com/v2/version/HurxN6RE",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "critters-and-companions-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Yd4wb5wZ/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "cull-leaves",
+        "name": "Cull Leaves",
+        "description": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
+        "aliases": [],
+        "tags": [
+          "optimization"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cull-leaves",
+            "name": "Cull Leaves",
+            "description": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "GNxdLCoP",
+                "url": "https://modrinth.com/mod/cull-leaves"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cull-leaves-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "midnightlib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-cull-leaves-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/cull-leaves",
+            "claim": "Project identity and purpose",
+            "summary": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-cull-leaves-forge1201",
+            "url": "https://api.modrinth.com/v2/version/yFZM1Bsc",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cull-leaves-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/GNxdLCoP/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:34.507348202Z",
+      "family": {
+        "id": "cycle-paintings",
+        "name": "Cycle Paintings",
+        "description": "🖼️ Easily cycle through placed paintings by right-clicking them with another painting in hand.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "cycle-paintings",
+            "name": "Cycle Paintings",
+            "description": "🖼️ Easily cycle through placed paintings by right-clicking them with another painting in hand.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "c85whkNB",
+                "url": "https://modrinth.com/mod/cycle-paintings"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cycle-paintings-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-cycle-paintings-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/cycle-paintings",
+            "claim": "Project identity and purpose",
+            "summary": "🖼️ Easily cycle through placed paintings by right-clicking them with another painting in hand.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-cycle-paintings-forge1201",
+            "url": "https://api.modrinth.com/v2/version/ethtyS3p",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cycle-paintings-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/c85whkNB/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-10-23",
+  "target": {"minecraftVersion": "1.20.1", "loader": "FORGE"},
+  "status": "RESOLVED",
+  "entries": [],
+  "resolved": [
+    {"name": "Expanded Storage", "familyId": "expanded-storage", "projectId": "expanded-storage-kots", "source": "https://www.curseforge.com/minecraft/mc-mods/expanded-storage-kots", "note": "User supplied the KOTS fork. Forge 1.20.1 verified for KOTS; original-project release support remains UNKNOWN."},
+    {"name": "wa", "familyId": "north-american-fishes", "source": "https://www.curseforge.com/minecraft/mc-mods/north-american-fishes", "note": "User identified North American Fishes; Forge 1.20.1 release verified."}
+  ],
+  "ignoredByUser": [
+    {"name": "NetworkFix", "reason": "Explicitly excluded by the user on 2026-10-23."},
+    {"name": "UntamedWildsFix", "reason": "Explicitly excluded by the user on 2026-10-23."}
+  ]
+}

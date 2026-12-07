@@ -1,0 +1,396 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "twilights-flavors-delight",
+        "name": "Twilight's Flavors & Delight",
+        "description": "Crossover between Twilight Forest and Farmer's Delight, and Neapolitan",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "twilights-flavors-delight",
+            "name": "Twilight's Flavors & Delight",
+            "description": "Crossover between Twilight Forest and Farmer's Delight, and Neapolitan",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "871735",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/twilights-flavors-delight"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-871735"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-871735",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/twilights-flavors-delight",
+            "claim": "Project identity and purpose",
+            "summary": "Crossover between Twilight Forest and Farmer's Delight, and Neapolitan",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-871735",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/twilights-flavors-delight/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "the-twilight-forest",
+        "name": "The Twilight Forest",
+        "description": "A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "the-twilight-forest",
+            "name": "The Twilight Forest",
+            "description": "A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "227639",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-227639"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-227639",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+            "claim": "Project identity and purpose",
+            "summary": "A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-227639",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/all?version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "unusual-fish-mod",
+        "name": "Unusual Fish",
+        "description": "Adding fictional fish and other aquatic creatures!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "unusual-fish-mod",
+            "name": "Unusual Fish",
+            "description": "Adding fictional fish and other aquatic creatures!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "568300",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/unusual-fish-mod"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-568300"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-568300",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/unusual-fish-mod",
+            "claim": "Project identity and purpose",
+            "summary": "Adding fictional fish and other aquatic creatures!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-568300",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/unusual-fish-mod",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "zombie-horse-spawn",
+        "name": "Zombie Horse Spawn",
+        "description": "🧟‍♂🐴 Allows zombie horses to spawn with a zombie riding it and other tweaks.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "zombie-horse-spawn",
+            "name": "Zombie Horse Spawn",
+            "description": "🧟‍♂🐴 Allows zombie horses to spawn with a zombie riding it and other tweaks.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "345692",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/zombie-horse-spawn"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-345692"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-345692",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/zombie-horse-spawn",
+            "claim": "Project identity and purpose",
+            "summary": "🧟‍♂🐴 Allows zombie horses to spawn with a zombie riding it and other tweaks.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-345692",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/zombie-horse-spawn/files/all?page=1&pageSize=20&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

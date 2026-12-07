@@ -1,0 +1,409 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "flib",
+        "name": "FLIB",
+        "description": "Just shared code for many mods that i made.  Enables me to speed up the process of creating new mods, and make porting between versions easier.\n\"flib - /flib/ (WPI) A meta-number, said to be an integer between 3 and 4.\nSee grix, N. \"",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "flib",
+            "name": "FLIB",
+            "description": "Just shared code for many mods that i made.  Enables me to speed up the process of creating new mods, and make porting between versions easier.\n\"flib - /flib/ (WPI) A meta-number, said to be an integer between 3 and 4.\nSee grix, N. \"",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "FAUSd09K",
+                "url": "https://modrinth.com/mod/flib"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "flib-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/flib",
+            "claim": "Project identity and purpose",
+            "summary": "Just shared code for many mods that i made.  Enables me to speed up the process of creating new mods, and make porting between versions easier.\n\"flib - /flib/ (WPI) A meta-number, said to be an integer between 3 and 4.\nSee grix, N. \"",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "flib-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/FAUSd09K/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "lets-do-addon-compat",
+        "name": "[Let's Do Addon] Compat",
+        "description": "Adds compatibility for the Let's Do mods so you don't have to",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "food",
+          "game-mechanics"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "lets-do-addon-compat",
+            "name": "[Let's Do Addon] Compat",
+            "description": "Adds compatibility for the Let's Do mods so you don't have to",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "FNi5IMiX",
+                "url": "https://modrinth.com/mod/lets-do-addon-compat"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "lets-do-addon-compat-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/lets-do-addon-compat",
+            "claim": "Project identity and purpose",
+            "summary": "Adds compatibility for the Let's Do mods so you don't have to",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "lets-do-addon-compat-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/FNi5IMiX/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "mo-than-enough-guns",
+        "name": "Mo' Than Enough Guns",
+        "description": "All of the Mo' Guns firearms with the new JEG features!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mo-than-enough-guns",
+            "name": "Mo' Than Enough Guns",
+            "description": "All of the Mo' Guns firearms with the new JEG features!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Mulzyv9p",
+                "url": "https://modrinth.com/mod/mo-than-enough-guns"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mo-than-enough-guns-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mo-than-enough-guns",
+            "claim": "Project identity and purpose",
+            "summary": "All of the Mo' Guns firearms with the new JEG features!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mo-than-enough-guns-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Mulzyv9p/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "star-wars-planets",
+        "name": "Star Wars Planets",
+        "description": "An addon for Ad Astra adding Planets From Star Wars and more !",
+        "aliases": [],
+        "tags": [
+          "equipment",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "star-wars-planets",
+            "name": "Star Wars Planets",
+            "description": "An addon for Ad Astra adding Planets From Star Wars and more !",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "sgQirvDi",
+                "url": "https://modrinth.com/mod/star-wars-planets"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "star-wars-planets-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/star-wars-planets",
+            "claim": "Project identity and purpose",
+            "summary": "An addon for Ad Astra adding Planets From Star Wars and more !",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "star-wars-planets-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/sgQirvDi/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

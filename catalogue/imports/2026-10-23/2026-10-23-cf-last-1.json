@@ -1,0 +1,298 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "gussdx-decoration",
+        "name": "Jammy Furniture",
+        "description": "this mods adds interior and exterior decoration blocks, construction blocks such as flooring or doors (Inspire by Jammy Furniture,Vanilla furniture and Ext Decordation mods )",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "gussdx-decoration",
+            "name": "Jammy Furniture",
+            "description": "this mods adds interior and exterior decoration blocks, construction blocks such as flooring or doors (Inspire by Jammy Furniture,Vanilla furniture and Ext Decordation mods )",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "549319",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/gussdx-decoration"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-549319"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-549319",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/gussdx-decoration",
+            "claim": "Project identity and purpose",
+            "summary": "this mods adds interior and exterior decoration blocks, construction blocks such as flooring or doors (Inspire by Jammy Furniture,Vanilla furniture and Ext Decordation mods )",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-549319",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/gussdx-decoration/files/5934784",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "roman-craft-armors",
+        "name": "Roman Craft: Armors, Weapons and Shield [Forge and NeoForge]",
+        "description": "Adds roman armor, weapon and shield",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "roman-craft-armors",
+            "name": "Roman Craft: Armors, Weapons and Shield [Forge and NeoForge]",
+            "description": "Adds roman armor, weapon and shield",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1229324",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/roman-craft-armors"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1229324"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1229324",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/roman-craft-armors",
+            "claim": "Project identity and purpose",
+            "summary": "Adds roman armor, weapon and shield",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1229324",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/roman-craft-armors",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "laser-bridges-doors",
+        "name": "Laser Bridges & Doors [Fabric/Forge/NeoForge]",
+        "description": "Adds laser sources that create laser platforms and doors when powered",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "laser-bridges-doors",
+            "name": "Laser Bridges & Doors [Fabric/Forge/NeoForge]",
+            "description": "Adds laser sources that create laser platforms and doors when powered",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "776337",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-776337"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-776337",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors",
+            "claim": "Project identity and purpose",
+            "summary": "Adds laser sources that create laser platforms and doors when powered",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-776337",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors/files/5508388",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

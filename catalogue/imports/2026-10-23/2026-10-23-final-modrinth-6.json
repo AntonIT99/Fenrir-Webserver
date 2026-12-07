@@ -1,0 +1,2572 @@
+{
+  "entries": [
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "markdownmanual",
+        "name": "Markdown Manual",
+        "description": "Library mod for creating in-game manuals.",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "markdownmanual",
+            "name": "Markdown Manual",
+            "description": "Library mod for creating in-game manuals.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "nPQ9xkPg",
+                "url": "https://modrinth.com/mod/markdownmanual"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "markdownmanual-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "architectury-api",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-markdownmanual-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/markdownmanual",
+            "claim": "Project identity and purpose",
+            "summary": "Library mod for creating in-game manuals.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-markdownmanual-forge1201",
+            "url": "https://api.modrinth.com/v2/version/oyfNmTsm",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "markdownmanual-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/nPQ9xkPg/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "marvelous-menagerie",
+        "name": "Marvelous Menagerie (DISCONTINUED)",
+        "description": "Yet another addon for Unusual Prehistory, adding new creatures and plants!",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "food",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "marvelous-menagerie",
+            "name": "Marvelous Menagerie (DISCONTINUED)",
+            "description": "Yet another addon for Unusual Prehistory, adding new creatures and plants!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "6UwDKoDM",
+                "url": "https://modrinth.com/mod/marvelous-menagerie"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "marvelous-menagerie-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-marvelous-menagerie-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "unusual-prehistory",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-marvelous-menagerie-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "enchantment-descriptions",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-marvelous-menagerie-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/marvelous-menagerie",
+            "claim": "Project identity and purpose",
+            "summary": "Yet another addon for Unusual Prehistory, adding new creatures and plants!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-marvelous-menagerie-forge1201",
+            "url": "https://api.modrinth.com/v2/version/G2aFz1Mh",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "marvelous-menagerie-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/6UwDKoDM/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mcjtylib",
+        "name": "McJtyLib",
+        "description": "Library mod used by most mods by McJty and romelo333 (RFTools, XNet, Deep Resonance, Not Enough Wands, SignTastic, etc.)",
+        "aliases": [],
+        "tags": [
+          "library"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mcjtylib",
+            "name": "McJtyLib",
+            "description": "Library mod used by most mods by McJty and romelo333 (RFTools, XNet, Deep Resonance, Not Enough Wands, SignTastic, etc.)",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "1Zu0uTEE",
+                "url": "https://modrinth.com/mod/mcjtylib"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mcjtylib-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "the-one-probe",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mcjtylib-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mcjtylib",
+            "claim": "Project identity and purpose",
+            "summary": "Library mod used by most mods by McJty and romelo333 (RFTools, XNet, Deep Resonance, Not Enough Wands, SignTastic, etc.)",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mcjtylib-forge1201",
+            "url": "https://api.modrinth.com/v2/version/GIASnLXz",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mcjtylib-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/1Zu0uTEE/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "medieval-siege-machines",
+        "name": "Medieval Siege Machines",
+        "description": "Medieval Siege Machines will add mortar, battering ram, ballista, trebuchet and catapult to your Minecraft!",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "medieval-siege-machines",
+            "name": "Medieval Siege Machines",
+            "description": "Medieval Siege Machines will add mortar, battering ram, ballista, trebuchet and catapult to your Minecraft!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "ctnEXZ5V",
+                "url": "https://modrinth.com/mod/medieval-siege-machines"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "medieval-siege-machines-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-medieval-siege-machines-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/medieval-siege-machines",
+            "claim": "Project identity and purpose",
+            "summary": "Medieval Siege Machines will add mortar, battering ram, ballista, trebuchet and catapult to your Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-medieval-siege-machines-forge1201",
+            "url": "https://api.modrinth.com/v2/version/SKVsjLd8",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "medieval-siege-machines-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/ctnEXZ5V/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mekanism",
+        "name": "Mekanism",
+        "description": "High-tech machinery, powerful energy generation, fancy gadgets and more. Now on Modrinth!",
+        "aliases": [],
+        "tags": [
+          "equipment",
+          "storage",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mekanism",
+            "name": "Mekanism",
+            "description": "High-tech machinery, powerful energy generation, fancy gadgets and more. Now on Modrinth!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Ce6I4WUE",
+                "url": "https://modrinth.com/mod/mekanism"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mekanism-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "cc-tweaked",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "ae2",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "farmers-delight",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "curios",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "the-one-probe",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mekanism",
+            "claim": "Project identity and purpose",
+            "summary": "High-tech machinery, powerful energy generation, fancy gadgets and more. Now on Modrinth!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mekanism-forge1201",
+            "url": "https://api.modrinth.com/v2/version/uxe1WQp4",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mekanism-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Ce6I4WUE/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mekanism-additions",
+        "name": "Mekanism Additions",
+        "description": "Additions module for Mekanism, contains things that don't quite fit in the other modules.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mekanism-additions",
+            "name": "Mekanism Additions",
+            "description": "Additions module for Mekanism, contains things that don't quite fit in the other modules.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "a6F3uASn",
+                "url": "https://modrinth.com/mod/mekanism-additions"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mekanism-additions-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "mekanism",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-additions-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mekanism-additions",
+            "claim": "Project identity and purpose",
+            "summary": "Additions module for Mekanism, contains things that don't quite fit in the other modules.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mekanism-additions-forge1201",
+            "url": "https://api.modrinth.com/v2/version/RFiZ24he",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mekanism-additions-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/a6F3uASn/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mekanism-generators",
+        "name": "Mekanism Generators",
+        "description": "Advanced energy generation for Mekanism.",
+        "aliases": [],
+        "tags": [
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mekanism-generators",
+            "name": "Mekanism Generators",
+            "description": "Advanced energy generation for Mekanism.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "OFVYKsAk",
+                "url": "https://modrinth.com/mod/mekanism-generators"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mekanism-generators-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "mekanism",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-generators-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mekanism-generators",
+            "claim": "Project identity and purpose",
+            "summary": "Advanced energy generation for Mekanism.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mekanism-generators-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Th4Czz4N",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mekanism-generators-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/OFVYKsAk/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mekanism-tools",
+        "name": "Mekanism Tools",
+        "description": "Powerful tools and armor for Mekanism.",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mekanism-tools",
+            "name": "Mekanism Tools",
+            "description": "Powerful tools and armor for Mekanism.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "tqQpq1lt",
+                "url": "https://modrinth.com/mod/mekanism-tools"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mekanism-tools-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "mekanism",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-tools-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mekanism-tools",
+            "claim": "Project identity and purpose",
+            "summary": "Powerful tools and armor for Mekanism.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mekanism-tools-forge1201",
+            "url": "https://api.modrinth.com/v2/version/VzpFbUpF",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mekanism-tools-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/tqQpq1lt/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mekanism-ad-astra-ores",
+        "name": "Mekanism: Ad Astra Ores",
+        "description": "Adds Mekanism ores on Ad Astra planets.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mekanism-ad-astra-ores",
+            "name": "Mekanism: Ad Astra Ores",
+            "description": "Adds Mekanism ores on Ad Astra planets.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "KQwxMOPD",
+                "url": "https://modrinth.com/mod/mekanism-ad-astra-ores"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mekanism-ad-astra-ores-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "ad-astra",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-ad-astra-ores-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "mekanism",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mekanism-ad-astra-ores-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mekanism-ad-astra-ores",
+            "claim": "Project identity and purpose",
+            "summary": "Adds Mekanism ores on Ad Astra planets.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mekanism-ad-astra-ores-forge1201",
+            "url": "https://api.modrinth.com/v2/version/ScHGqHJq",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mekanism-ad-astra-ores-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/KQwxMOPD/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mineral-chance",
+        "name": "Mineral Chance",
+        "description": "💎 Players can find minerals inside stone-type blocks when mining in the overworld and nether.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "game-mechanics"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mineral-chance",
+            "name": "Mineral Chance",
+            "description": "💎 Players can find minerals inside stone-type blocks when mining in the overworld and nether.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "bu1hACOl",
+                "url": "https://modrinth.com/mod/mineral-chance"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mineral-chance-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mineral-chance-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mineral-chance",
+            "claim": "Project identity and purpose",
+            "summary": "💎 Players can find minerals inside stone-type blocks when mining in the overworld and nether.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mineral-chance-forge1201",
+            "url": "https://api.modrinth.com/v2/version/CKcybFY4",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mineral-chance-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/bu1hACOl/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mob-lassos",
+        "name": "Mob Lassos",
+        "description": "Gotta catch 'em all!",
+        "aliases": [],
+        "tags": [
+          "mobs",
+          "transportation"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mob-lassos",
+            "name": "Mob Lassos",
+            "description": "Gotta catch 'em all!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "ftOBbnu8",
+                "url": "https://modrinth.com/mod/mob-lassos"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mob-lassos-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "puzzles-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mob-lassos-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mob-lassos",
+            "claim": "Project identity and purpose",
+            "summary": "Gotta catch 'em all!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mob-lassos-forge1201",
+            "url": "https://api.modrinth.com/v2/version/9ocXWaBc",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mob-lassos-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/ftOBbnu8/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "modular-force-field-systems",
+        "name": "Modular Force Field Systems",
+        "description": "Modular Forcefield Systems is a mod designed to provide forcefields in minecraft. It is based on the old voltz mod mffs however it is updated to the newer versions of minecraft!",
+        "aliases": [],
+        "tags": [
+          "magic",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "modular-force-field-systems",
+            "name": "Modular Force Field Systems",
+            "description": "Modular Forcefield Systems is a mod designed to provide forcefields in minecraft. It is based on the old voltz mod mffs however it is updated to the newer versions of minecraft!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "HsXNjsi5",
+                "url": "https://modrinth.com/mod/modular-force-field-systems"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "modular-force-field-systems-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "electrodynamics",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this optional relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-modular-force-field-systems-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/modular-force-field-systems",
+            "claim": "Project identity and purpose",
+            "summary": "Modular Forcefield Systems is a mod designed to provide forcefields in minecraft. It is based on the old voltz mod mffs however it is updated to the newer versions of minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-modular-force-field-systems-forge1201",
+            "url": "https://api.modrinth.com/v2/version/7iJiTzVR",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "modular-force-field-systems-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/HsXNjsi5/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mooshroom-spawn",
+        "name": "Mooshroom Spawn",
+        "description": "🐮🍄 Adds a chance for mooshrooms to spawn naturally everywhere in place of a cow.",
+        "aliases": [],
+        "tags": [
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mooshroom-spawn",
+            "name": "Mooshroom Spawn",
+            "description": "🐮🍄 Adds a chance for mooshrooms to spawn naturally everywhere in place of a cow.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Gx3OPAlS",
+                "url": "https://modrinth.com/mod/mooshroom-spawn"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mooshroom-spawn-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mooshroom-spawn-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mooshroom-spawn",
+            "claim": "Project identity and purpose",
+            "summary": "🐮🍄 Adds a chance for mooshrooms to spawn naturally everywhere in place of a cow.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mooshroom-spawn-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Cmxo3sBt",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mooshroom-spawn-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Gx3OPAlS/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mooshroom-tweaks",
+        "name": "Mooshroom Tweaks",
+        "description": "🐮🍄 Allows both red and brown mooshrooms to spawn naturally in their biome.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mooshroom-tweaks",
+            "name": "Mooshroom Tweaks",
+            "description": "🐮🍄 Allows both red and brown mooshrooms to spawn naturally in their biome.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "B10lMHiA",
+                "url": "https://modrinth.com/mod/mooshroom-tweaks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mooshroom-tweaks-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mooshroom-tweaks-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mooshroom-tweaks",
+            "claim": "Project identity and purpose",
+            "summary": "🐮🍄 Allows both red and brown mooshrooms to spawn naturally in their biome.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mooshroom-tweaks-forge1201",
+            "url": "https://api.modrinth.com/v2/version/jSNwoW5p",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mooshroom-tweaks-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/B10lMHiA/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mavm",
+        "name": "More Axolotl Variants Mod",
+        "description": "Adds more axolotl variants!",
+        "aliases": [],
+        "tags": [
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mavm",
+            "name": "More Axolotl Variants Mod",
+            "description": "Adds more axolotl variants!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "zitu8weW",
+                "url": "https://modrinth.com/mod/mavm"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mavm-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "mavapi",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mavm-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mavm",
+            "claim": "Project identity and purpose",
+            "summary": "Adds more axolotl variants!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mavm-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Io4Kzgcn",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mavm-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/zitu8weW/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "more-delight",
+        "name": "More Delight (for Farmer's Delight)",
+        "description": "Extra meals, knives, and ingredients for Farmer's Delight that improve your culinary experience.",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "food",
+          "storage"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "more-delight",
+            "name": "More Delight (for Farmer's Delight)",
+            "description": "Extra meals, knives, and ingredients for Farmer's Delight that improve your culinary experience.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "znHQQtuU",
+                "url": "https://modrinth.com/mod/more-delight"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "more-delight-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "farmers-delight",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-more-delight-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/more-delight",
+            "claim": "Project identity and purpose",
+            "summary": "Extra meals, knives, and ingredients for Farmer's Delight that improve your culinary experience.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-more-delight-forge1201",
+            "url": "https://api.modrinth.com/v2/version/GrLDJ8lO",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "more-delight-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/znHQQtuU/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "moving-elevators",
+        "name": "Moving Elevators",
+        "description": "Moving Elevators adds real Elevators to Minecraft!",
+        "aliases": [],
+        "tags": [
+          "decoration",
+          "technology"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "moving-elevators",
+            "name": "Moving Elevators",
+            "description": "Moving Elevators adds real Elevators to Minecraft!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "9KZOe6HD",
+                "url": "https://modrinth.com/mod/moving-elevators"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "moving-elevators-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "supermartijn642s-config-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-moving-elevators-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "supermartijn642s-core-lib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-moving-elevators-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/moving-elevators",
+            "claim": "Project identity and purpose",
+            "summary": "Moving Elevators adds real Elevators to Minecraft!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-moving-elevators-forge1201",
+            "url": "https://api.modrinth.com/v2/version/noPT9kd8",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "moving-elevators-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/9KZOe6HD/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "mythic-mounts",
+        "name": "Mythic Mounts",
+        "description": "Befriend legendary creatures to accompany you across the world!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "mobs",
+          "transportation"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mythic-mounts",
+            "name": "Mythic Mounts",
+            "description": "Befriend legendary creatures to accompany you across the world!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "xP7vOoRA",
+                "url": "https://modrinth.com/mod/mythic-mounts"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mythic-mounts-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "patchouli",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mythic-mounts-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mythic-mounts-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mythic-mounts",
+            "claim": "Project identity and purpose",
+            "summary": "Befriend legendary creatures to accompany you across the world!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mythic-mounts-forge1201",
+            "url": "https://api.modrinth.com/v2/version/uoWwdhb2",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mythic-mounts-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/xP7vOoRA/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "name-tag-tweaks",
+        "name": "Name Tag Tweaks",
+        "description": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+        "aliases": [],
+        "tags": [
+          "game-mechanics",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "name-tag-tweaks",
+            "name": "Name Tag Tweaks",
+            "description": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "LrLZEnPl",
+                "url": "https://modrinth.com/mod/name-tag-tweaks"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "name-tag-tweaks-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "collective",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-name-tag-tweaks-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/name-tag-tweaks",
+            "claim": "Project identity and purpose",
+            "summary": "📛 Adds nametag crafting recipe, command, and named entities drop their tag on death.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-name-tag-tweaks-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Ix3hQQ8k",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "name-tag-tweaks-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/LrLZEnPl/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 2,
+      "updatedAt": "2026-10-22T22:25:43.099869435Z",
+      "family": {
+        "id": "nether-depths-upgrade",
+        "name": "Nether Depths Upgrade",
+        "description": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+        "aliases": [],
+        "tags": [
+          "food",
+          "mobs",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "nether-depths-upgrade",
+            "name": "Nether Depths Upgrade",
+            "description": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "vI1QKJro",
+                "url": "https://modrinth.com/mod/nether-depths-upgrade"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "nether-depths-upgrade-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-nether-depths-upgrade-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/nether-depths-upgrade",
+            "claim": "Project identity and purpose",
+            "summary": "Nether Depths Upgrade is a small mod that adds some extra flora and fauna to the lava seas of the nether. A total of nine fish have been added, a new enchant and potion in order to explore the lava in the nether.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-nether-depths-upgrade-forge1201",
+            "url": "https://api.modrinth.com/v2/version/BFX1CDJ6",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "nether-depths-upgrade-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/vI1QKJro/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

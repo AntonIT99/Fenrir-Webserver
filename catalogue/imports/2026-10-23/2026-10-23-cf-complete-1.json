@@ -1,0 +1,2151 @@
+{
+  "entries": [
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:30:20.858973900Z",
+      "family": {
+        "id": "lets-do-addon-compat",
+        "name": "[Let's Do Addon] Compat",
+        "description": "Adds compatibility for the Let's Do mods so you don't have to",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "food",
+          "game-mechanics"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "lets-do-addon-compat",
+            "name": "[Let's Do Addon] Compat",
+            "description": "Adds compatibility for the Let's Do mods so you don't have to",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "FNi5IMiX",
+                "url": "https://modrinth.com/mod/lets-do-addon-compat"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "lets-do-addon-compat-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "architectury-api",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-lets-do-addon-compat-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/lets-do-addon-compat",
+            "claim": "Project identity and purpose",
+            "summary": "Adds compatibility for the Let's Do mods so you don't have to",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "lets-do-addon-compat-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/FNi5IMiX/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-lets-do-addon-compat-forge1201",
+            "url": "https://api.modrinth.com/v2/version/DEZNE9R0",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:17:21.167553631Z",
+      "family": {
+        "id": "epic-knights-addon",
+        "name": "Epic Knights: Addon",
+        "description": "Adds additional medieval stuff to the Epic Knights mod",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "epic-knights-addon",
+            "name": "Epic Knights: Addon",
+            "description": "Adds additional medieval stuff to the Epic Knights mod",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "txMuoRai",
+                "url": "https://modrinth.com/mod/epic-knights-addon"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "epic-knights-addon-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "epic-knights-shields-armor-and-weapons",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-epic-knights-addon-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/epic-knights-addon",
+            "claim": "Project identity and purpose",
+            "summary": "Adds additional medieval stuff to the Epic Knights mod",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "epic-knights-addon-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/txMuoRai/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-epic-knights-addon-forge1201",
+            "url": "https://api.modrinth.com/v2/version/xnYQSIH7",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:17:21.167553631Z",
+      "family": {
+        "id": "epic-knights-antique-legacy",
+        "name": "Epic Knights: Antique Legacy",
+        "description": "Adds antique stuff as an addition to Epic Knights mod",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "epic-knights-antique-legacy",
+            "name": "Epic Knights: Antique Legacy",
+            "description": "Adds antique stuff as an addition to Epic Knights mod",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "xODj7fc3",
+                "url": "https://modrinth.com/mod/epic-knights-antique-legacy"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "epic-knights-antique-legacy-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "epic-knights-shields-armor-and-weapons",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-epic-knights-antique-legacy-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/epic-knights-antique-legacy",
+            "claim": "Project identity and purpose",
+            "summary": "Adds antique stuff as an addition to Epic Knights mod",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "epic-knights-antique-legacy-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/xODj7fc3/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-epic-knights-antique-legacy-forge1201",
+            "url": "https://api.modrinth.com/v2/version/4DhbZFhg",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:30:18.859786047Z",
+      "family": {
+        "id": "epic-knights-shields-armor-and-weapons",
+        "name": "Epic Knights: Shields Armor and Weapons",
+        "description": "Adds medieval armor and weapons",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "epic-knights-shields-armor-and-weapons",
+            "name": "Epic Knights: Shields Armor and Weapons",
+            "description": "Adds medieval armor and weapons",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "L6jvzao4",
+                "url": "https://modrinth.com/mod/epic-knights-shields-armor-and-weapons"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "epic-knights-shields-armor-and-weapons-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "cloth-config",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-epic-knights-shields-armor-and-weapons-forge1201"
+                ]
+              },
+              {
+                "relatedProjectId": "architectury-api",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-epic-knights-shields-armor-and-weapons-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/epic-knights-shields-armor-and-weapons",
+            "claim": "Project identity and purpose",
+            "summary": "Adds medieval armor and weapons",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "epic-knights-shields-armor-and-weapons-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/L6jvzao4/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-epic-knights-shields-armor-and-weapons-forge1201",
+            "url": "https://api.modrinth.com/v2/version/gJ59URg4",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:22:44.012828333Z",
+      "family": {
+        "id": "epic-knights-slavic-armory",
+        "name": "Epic Knights: Slavic Armory",
+        "description": "Adds medieval Slavic armor and weapons to the game",
+        "aliases": [],
+        "tags": [
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "epic-knights-slavic-armory",
+            "name": "Epic Knights: Slavic Armory",
+            "description": "Adds medieval Slavic armor and weapons to the game",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "tdA8M9rp",
+                "url": "https://modrinth.com/mod/epic-knights-slavic-armory"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "epic-knights-slavic-armory-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "epic-knights-shields-armor-and-weapons",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-epic-knights-slavic-armory-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/epic-knights-slavic-armory",
+            "claim": "Project identity and purpose",
+            "summary": "Adds medieval Slavic armor and weapons to the game",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "epic-knights-slavic-armory-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/tdA8M9rp/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-epic-knights-slavic-armory-forge1201",
+            "url": "https://api.modrinth.com/v2/version/Q5VtlZ47",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:30:20.858973900Z",
+      "family": {
+        "id": "mo-than-enough-guns",
+        "name": "Mo' Than Enough Guns",
+        "description": "All of the Mo' Guns firearms with the new JEG features!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "equipment"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "mo-than-enough-guns",
+            "name": "Mo' Than Enough Guns",
+            "description": "All of the Mo' Guns firearms with the new JEG features!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "Mulzyv9p",
+                "url": "https://modrinth.com/mod/mo-than-enough-guns"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "mo-than-enough-guns-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "geckolib",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-mo-than-enough-guns-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/mo-than-enough-guns",
+            "claim": "Project identity and purpose",
+            "summary": "All of the Mo' Guns firearms with the new JEG features!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "mo-than-enough-guns-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/Mulzyv9p/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-mo-than-enough-guns-forge1201",
+            "url": "https://api.modrinth.com/v2/version/6HW7QBDU",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:30:20.858973900Z",
+      "family": {
+        "id": "star-wars-planets",
+        "name": "Star Wars Planets",
+        "description": "An addon for Ad Astra adding Planets From Star Wars and more !",
+        "aliases": [],
+        "tags": [
+          "equipment",
+          "technology",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "star-wars-planets",
+            "name": "Star Wars Planets",
+            "description": "An addon for Ad Astra adding Planets From Star Wars and more !",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "sgQirvDi",
+                "url": "https://modrinth.com/mod/star-wars-planets"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "star-wars-planets-1-20-1-forge-20261023"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "ad-astra",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The current checked Forge 1.20.1 release metadata declares this required relationship; declarations for older releases may differ.",
+                "evidenceIds": [
+                  "metadata-star-wars-planets-forge1201"
+                ]
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/star-wars-planets",
+            "claim": "Project identity and purpose",
+            "summary": "An addon for Ad Astra adding Planets From Star Wars and more !",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "star-wars-planets-1-20-1-forge-20261023",
+            "url": "https://api.modrinth.com/v2/project/sgQirvDi/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "metadata-star-wars-planets-forge1201",
+            "url": "https://api.modrinth.com/v2/version/HhHVRrUV",
+            "claim": "Current checked Forge 1.20.1 release dependency declarations",
+            "summary": "The most recently published Forge 1.20.1 release in the official index declares dependencies and conflicts in its structured metadata. These declarations are release-specific and do not establish compatibility for every historical build.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "catalogue",
+        "name": "Catalogue",
+        "description": "A universal mod list menu for all modloaders!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "catalogue",
+            "name": "Catalogue",
+            "description": "A universal mod list menu for all modloaders!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "459701",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/catalogue"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-459701"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-459701",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/catalogue",
+            "claim": "Project identity and purpose",
+            "summary": "A universal mod list menu for all modloaders!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-459701",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/catalogue/files/all?page=1&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "golden-hopper",
+        "name": "Golden Hopper",
+        "description": "The easiest and most simple way to filter items!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "golden-hopper",
+            "name": "Golden Hopper",
+            "description": "The easiest and most simple way to filter items!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "374736",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/golden-hopper"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-374736"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-374736",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/golden-hopper",
+            "claim": "Project identity and purpose",
+            "summary": "The easiest and most simple way to filter items!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-374736",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/golden-hopper/files/4603250",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "macaws-bridges-oh-the-biomes-youll-go",
+        "name": "Macaw's Oh The Biomes You'll Go / We've Gone",
+        "description": "A compatibility between Macaw's Mods and the different woods and stones of Oh The Biomes You'll Go / We've Gone",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "macaws-bridges-oh-the-biomes-youll-go",
+            "name": "Macaw's Oh The Biomes You'll Go / We've Gone",
+            "description": "A compatibility between Macaw's Mods and the different woods and stones of Oh The Biomes You'll Go / We've Gone",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "535960",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges-oh-the-biomes-youll-go"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-535960"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-535960",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges-oh-the-biomes-youll-go",
+            "claim": "Project identity and purpose",
+            "summary": "A compatibility between Macaw's Mods and the different woods and stones of Oh The Biomes You'll Go / We've Gone",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-535960",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges-oh-the-biomes-youll-go",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "save-your-pets",
+        "name": "Save Your Pets",
+        "description": "Wounded pets do not die immediately and can be healed",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "save-your-pets",
+            "name": "Save Your Pets",
+            "description": "Wounded pets do not die immediately and can be healed",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "396019",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/save-your-pets"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-396019"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-396019",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/save-your-pets",
+            "claim": "Project identity and purpose",
+            "summary": "Wounded pets do not die immediately and can be healed",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-396019",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/save-your-pets/files/4627168",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "simply-light",
+        "name": "Simply Light",
+        "description": "Simple light for a complicated world.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "simply-light",
+            "name": "Simply Light",
+            "description": "Simple light for a complicated world.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "300331",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/simply-light"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-300331"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-300331",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/simply-light",
+            "claim": "Project identity and purpose",
+            "summary": "Simple light for a complicated world.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-300331",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/simply-light/files/all?page=1&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "advanced-finders",
+        "name": "Advanced Finders",
+        "description": "Discover ores faster with new finders that revolutionize the mining experience",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "advanced-finders",
+            "name": "Advanced Finders",
+            "description": "Discover ores faster with new finders that revolutionize the mining experience",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "260925",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-finders"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-260925"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-260925",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-finders",
+            "claim": "Project identity and purpose",
+            "summary": "Discover ores faster with new finders that revolutionize the mining experience",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-260925",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-finders/files/5531201",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "large-ore-deposits",
+        "name": "Large Ore Deposits",
+        "description": "Adds exceedingly rare, supermassive ore deposits that make mining worthwhile",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "large-ore-deposits",
+            "name": "Large Ore Deposits",
+            "description": "Adds exceedingly rare, supermassive ore deposits that make mining worthwhile",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "318833",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-318833"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-318833",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits",
+            "claim": "Project identity and purpose",
+            "summary": "Adds exceedingly rare, supermassive ore deposits that make mining worthwhile",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-318833",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/large-ore-deposits/files/all?page=1&version=1.20.1",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "macaws-biomes-o-plenty",
+        "name": "Macaw's Biomes O' Plenty",
+        "description": "A compatibility between Macaw's Mods and the different woods of Biomes O' Plenty",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "macaws-biomes-o-plenty",
+            "name": "Macaw's Biomes O' Plenty",
+            "description": "A compatibility between Macaw's Mods and the different woods of Biomes O' Plenty",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "533382",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-biomes-o-plenty"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-533382"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-533382",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-biomes-o-plenty",
+            "claim": "Project identity and purpose",
+            "summary": "A compatibility between Macaw's Mods and the different woods of Biomes O' Plenty",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-533382",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-biomes-o-plenty/files/6169724",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-expansion",
+        "name": "Project Red - Expansion",
+        "description": "Expansion module for Project Red series",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-expansion",
+            "name": "Project Red - Expansion",
+            "description": "Expansion module for Project Red series",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "229048",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-expansion"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-229048"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-229048",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-expansion",
+            "claim": "Project identity and purpose",
+            "summary": "Expansion module for Project Red series",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-229048",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-expansion",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-exploration",
+        "name": "Project Red - Exploration",
+        "description": "Exploration module for the Project Red series",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-exploration",
+            "name": "Project Red - Exploration",
+            "description": "Exploration module for the Project Red series",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "229049",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-exploration"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-229049"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-229049",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-exploration",
+            "claim": "Project identity and purpose",
+            "summary": "Exploration module for the Project Red series",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-229049",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-exploration",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "project-red-fabrication",
+        "name": "Project Red - Fabrication",
+        "description": "Redstone enthusiasts' one-stop-shop. Fabrication module for Project Red.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "project-red-fabrication",
+            "name": "Project Red - Fabrication",
+            "description": "Redstone enthusiasts' one-stop-shop. Fabrication module for Project Red.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "230111",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-230111"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-230111",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication",
+            "claim": "Project identity and purpose",
+            "summary": "Redstone enthusiasts' one-stop-shop. Fabrication module for Project Red.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-230111",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "resourcepackcached",
+        "name": "ResourcePackCached",
+        "description": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "resourcepackcached",
+            "name": "ResourcePackCached",
+            "description": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1125284",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1125284"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1125284",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached",
+            "claim": "Project identity and purpose",
+            "summary": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1125284",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached/files/5966736",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "better-forge-chat-reborn-luckperms",
+        "name": "Better Forge Chat Reborn (LuckPerms)",
+        "description": "A NeoForge/Forge based serverside chat mod to allow prefixes, suffixes and integration with LuckPerms and FTB-Essentials nicknames.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "better-forge-chat-reborn-luckperms",
+            "name": "Better Forge Chat Reborn (LuckPerms)",
+            "description": "A NeoForge/Forge based serverside chat mod to allow prefixes, suffixes and integration with LuckPerms and FTB-Essentials nicknames.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1152077",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/better-forge-chat-reborn-luckperms"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1152077"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1152077",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/better-forge-chat-reborn-luckperms",
+            "claim": "Project identity and purpose",
+            "summary": "A NeoForge/Forge based serverside chat mod to allow prefixes, suffixes and integration with LuckPerms and FTB-Essentials nicknames.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1152077",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/better-forge-chat-reborn-luckperms",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

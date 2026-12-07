@@ -17,9 +17,10 @@
             <label>Theme<select name="tag"><option value="">All themes</option><option th:each="tag : ${tags}" th:value="${tag}" th:text="${@modView.label(tag)}" th:selected="${tag == selectedTag}"></option></select></label>
             <label>Minecraft version<select name="minecraftVersion"><option value="">All versions</option><option th:each="version : ${versions}" th:value="${version}" th:text="${version}" th:selected="${version == selectedVersion}"></option></select></label>
             <label>Loader<select name="loader"><option value="">All loaders</option><option th:each="loader : ${loaders}" th:value="${loader}" th:text="${@modView.label(loader)}" th:selected="${loader == selectedLoader}"></option></select></label>
-            <label>Availability<select name="availability"><option value="">Any availability</option><option th:each="value : ${availabilityOptions}" th:value="${value}" th:text="${@modView.label(value)}" th:selected="${value == selectedAvailability}"></option></select></label>
+            <label>Availability<select name="availability"><option value="">Automatic</option><option th:each="value : ${availabilityOptions}" th:value="${value}" th:text="${@modView.label(value)}" th:selected="${value == selectedAvailability}"></option></select></label>
             <label>Maintenance<select name="maintenance"><option value="">Any maintenance</option><option th:each="value : ${maintenanceOptions}" th:value="${value}" th:text="${@modView.label(value)}" th:selected="${value == selectedMaintenance}"></option></select></label>
         </div>
+        <p class="muted">Version and loader filters default to released builds. Choose Unknown to include unverified support.</p>
         <div class="filter-bottom"><label class="check"><input type="checkbox" name="bothPrimary" value="true" th:checked="${bothPrimary}"> Released for both Forge 1.20.1 and NeoForge 1.21.1</label><div class="actions"><a th:href="${admin ? '/admin/mods' : '/games/minecraft/mods'}">Reset</a><button class="primary" type="submit">Search catalogue</button></div></div>
     </form>
     <div class="section-heading"><h2 th:text="${admin ? 'Mod families' : 'Explore the catalogue'}"></h2><span class="muted">Availability and feature parity are assessed separately.</span></div>

@@ -63,10 +63,34 @@ class ModCataloguePagesTest {
             .andExpect(content().string(containsString("Example Core")))
             .andExpect(content().string(containsString("Sources &amp; verification")))
             .andExpect(content().string(containsString("Unknown parity")));
-        mvc.perform(get("/games/minecraft/mods").param("q", "Reforged").param("tag", "scifi").param("loader", "NEOFORGE").param("minecraftVersion", "1.21.1"))
+        mvc.perform(get("/games/minecraft/mods").param("q", "Reforged").param("tag", "scifi").param("loader", "NEOFORGE").param("minecraftVersion", "1.21.1").param("availability", "UNKNOWN"))
             .andExpect(status().isOk()).andExpect(content().string(containsString("Catalogue demonstration")));
         mvc.perform(get("/games/minecraft/mods").param("bothPrimary", "true"))
             .andExpect(status().isOk()).andExpect(content().string(not(containsString("Catalogue demonstration"))));
+    }
+
+    @Test
+    void targetFiltersRequireReleasedBuildsUnlessAvailabilityIsExplicit() throws Exception {
+        ObjectNode batch = fixture();
+        ((ObjectNode) batch.path("changes").path(0).path("family")).put("published", true);
+        ObjectNode support = (ObjectNode) batch.path("changes").path(0).path("family").path("projects").path(0).path("support").path(0);
+        support.put("availability", "RELEASED").put("checkedAt", "2026-10-23");
+        support.putArray("evidenceIds").add("fixture-notice");
+        catalogue.apply(catalogue.parseBatch(batch.toString()), false, "test-researcher");
+        mvc.perform(get("/games/minecraft/mods").param("minecraftVersion", "1.20.1"))
+            .andExpect(status().isOk()).andExpect(content().string(containsString("Catalogue demonstration")));
+        mvc.perform(get("/games/minecraft/mods").param("minecraftVersion", "1.21.1"))
+            .andExpect(status().isOk()).andExpect(content().string(not(containsString("Catalogue demonstration"))));
+        mvc.perform(get("/games/minecraft/mods").param("loader", "NEOFORGE"))
+            .andExpect(status().isOk()).andExpect(content().string(not(containsString("Catalogue demonstration"))));
+        mvc.perform(get("/games/minecraft/mods").param("minecraftVersion", "1.20.1").param("loader", "NEOFORGE"))
+            .andExpect(status().isOk()).andExpect(content().string(not(containsString("Catalogue demonstration"))));
+        mvc.perform(get("/games/minecraft/mods").param("minecraftVersion", "1.21.1").param("availability", "UNKNOWN"))
+            .andExpect(status().isOk()).andExpect(content().string(containsString("Catalogue demonstration")));
+        mvc.perform(get("/admin/mods").with(user("curator").roles("ADMIN")).param("minecraftVersion", "1.21.1"))
+            .andExpect(status().isOk()).andExpect(content().string(not(containsString("Catalogue demonstration"))));
+        mvc.perform(get("/games/minecraft/mods"))
+            .andExpect(status().isOk()).andExpect(content().string(containsString("Catalogue demonstration")));
     }
 
     @Test

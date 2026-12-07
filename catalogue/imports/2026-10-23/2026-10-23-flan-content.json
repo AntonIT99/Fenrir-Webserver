@@ -1,0 +1,272 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-10-22T22:17:41.262651204Z",
+  "family": {
+    "id": "flansmod",
+    "name": "Flan's Mod: Reloaded",
+    "description": "Flan's Mod: Reloaded is like a library mod, but way cooler. The ultimate toolbox for adding advanced weaponry to your Minecraft world!",
+    "aliases": [
+      "Basic Parts",
+      "Vender's Game"
+    ],
+    "tags": [
+      "equipment",
+      "library",
+      "utility"
+    ],
+    "published": true,
+    "archived": false,
+    "projects": [
+      {
+        "id": "flansmod",
+        "name": "Flan's Mod: Reloaded",
+        "description": "Flan's Mod: Reloaded is like a library mod, but way cooler. The ultimate toolbox for adding advanced weaponry to your Minecraft world!",
+        "listings": [
+          {
+            "platform": "MODRINTH",
+            "platformId": "9tJvvpYE",
+            "url": "https://modrinth.com/mod/flansmod"
+          }
+        ],
+        "support": [
+          {
+            "target": {
+              "minecraftVersion": "1.20.1",
+              "loader": "FORGE"
+            },
+            "availability": "RELEASED",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": "2026-10-23",
+            "evidenceIds": [
+              "flansmod-1-20-1-forge-20261023"
+            ],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.21.1",
+              "loader": "NEOFORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.7.10",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.12.2",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          }
+        ],
+        "relationships": []
+      },
+      {
+        "id": "flans-basic-parts",
+        "name": "Basic Parts - A Flan's Mod Content Pack",
+        "description": "All the stocks, scopes, wings, engines and other stuff you need to make cool stuff in Flan's Mod",
+        "listings": [
+          {
+            "platform": "CURSEFORGE",
+            "platformId": "944007",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack"
+          }
+        ],
+        "support": [
+          {
+            "target": {
+              "minecraftVersion": "1.20.1",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "A Minecraft 1.20.1 content-pack download is verified, but the listing omits loader tags. Use with the matching Flan’s Mod: Reloaded host; native Forge availability remains UNKNOWN.",
+            "checkedAt": "2026-10-23",
+            "evidenceIds": [
+              "flans-basic-parts-identity"
+            ],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.21.1",
+              "loader": "NEOFORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.7.10",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.12.2",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          }
+        ],
+        "relationships": [
+          {
+            "relatedProjectId": "flansmod",
+            "type": "ADDON",
+            "target": null,
+            "notes": "Official content pack for Flan’s Mod: Reloaded. This is a separate implementation from Flan’s Mod Ultimate; no cross-implementation content-pack compatibility is claimed.",
+            "evidenceIds": [
+              "flans-basic-parts-identity"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flans-venders-game",
+        "name": "Vender's Game - A Flan's Mod Content Pack",
+        "description": "Lock and load with a wide range of guns and modifications from your friend Vender",
+        "listings": [
+          {
+            "platform": "CURSEFORGE",
+            "platformId": "943998",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack"
+          }
+        ],
+        "support": [
+          {
+            "target": {
+              "minecraftVersion": "1.20.1",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "A Minecraft 1.20.1 content-pack download is verified, but the listing omits loader tags. Use with the matching Flan’s Mod: Reloaded host; native Forge availability remains UNKNOWN.",
+            "checkedAt": "2026-10-23",
+            "evidenceIds": [
+              "flans-venders-game-identity"
+            ],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.21.1",
+              "loader": "NEOFORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.7.10",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          },
+          {
+            "target": {
+              "minecraftVersion": "1.12.2",
+              "loader": "FORGE"
+            },
+            "availability": "UNKNOWN",
+            "maintenance": "UNKNOWN",
+            "notes": "",
+            "checkedAt": null,
+            "evidenceIds": [],
+            "releases": []
+          }
+        ],
+        "relationships": [
+          {
+            "relatedProjectId": "flansmod",
+            "type": "ADDON",
+            "target": null,
+            "notes": "Official content pack for Flan’s Mod: Reloaded. This is a separate implementation from Flan’s Mod Ultimate; no cross-implementation content-pack compatibility is claimed.",
+            "evidenceIds": [
+              "flans-venders-game-identity"
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "project-description",
+        "url": "https://modrinth.com/mod/flansmod",
+        "claim": "Project identity and purpose",
+        "summary": "Flan's Mod: Reloaded is like a library mod, but way cooler. The ultimate toolbox for adding advanced weaponry to your Minecraft world!",
+        "checkedAt": "2026-10-23",
+        "uncertain": false
+      },
+      {
+        "id": "flansmod-1-20-1-forge-20261023",
+        "url": "https://api.modrinth.com/v2/project/9tJvvpYE/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+        "claim": "Downloadable 1.20.1 FORGE build verified",
+        "summary": "The project release index contains downloadable files explicitly tagged with this exact Minecraft version and loader. This verifies availability only; maintenance, feature parity and compatibility are not established.",
+        "checkedAt": "2026-10-23",
+        "uncertain": false
+      },
+      {
+        "id": "flans-basic-parts-identity",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack",
+        "claim": "Official content-pack identity and Minecraft 1.20.1 distribution",
+        "summary": "The official listing distributes this content pack for Minecraft 1.20.1. It belongs to Flan’s Mod: Reloaded; the file listing omits loader metadata. Its presence is not proof of compatibility with Wolff’s Ultimate implementation.",
+        "checkedAt": "2026-10-23",
+        "uncertain": false
+      },
+      {
+        "id": "flans-venders-game-identity",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack",
+        "claim": "Official content-pack identity and Minecraft 1.20.1 distribution",
+        "summary": "The official listing distributes this content pack for Minecraft 1.20.1. It belongs to Flan’s Mod: Reloaded; the file listing omits loader metadata. Its presence is not proof of compatibility with Wolff’s Ultimate implementation.",
+        "checkedAt": "2026-10-23",
+        "uncertain": false
+      }
+    ],
+    "comparisons": []
+  }
+}

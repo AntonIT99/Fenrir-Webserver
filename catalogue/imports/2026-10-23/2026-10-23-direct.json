@@ -1,0 +1,2131 @@
+{
+  "entries": [
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:33:47.028319074Z",
+      "family": {
+        "id": "balkons-weaponmod-legacy",
+        "name": "Balkon's WeaponMod: Legacy",
+        "description": "Throw a spear in a zombie's head! Cut a skeleton in half with your brand new halberd! Shoot some slimes in pieces with an old musket! And more!",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "balkons-weaponmod-legacy",
+            "name": "Balkon's WeaponMod: Legacy",
+            "description": "Throw a spear in a zombie's head! Cut a skeleton in half with your brand new halberd! Shoot some slimes in pieces with an old musket! And more!",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1033985",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/balkons-weaponmod-legacy"
+              },
+              {
+                "platform": "MODRINTH",
+                "platformId": "MCF15nCy",
+                "url": "https://modrinth.com/mod/balkons-weaponmod-legacy"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1033985",
+                  "direct-balkons-weaponmod-legacy-1201-forge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1033985",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/balkons-weaponmod-legacy",
+            "claim": "Project identity and purpose",
+            "summary": "Throw a spear in a zombie's head! Cut a skeleton in half with your brand new halberd! Shoot some slimes in pieces with an old musket! And more!",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1033985",
+            "url": "https://api.modrinth.com/v2/project/MCF15nCy/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "direct-balkons-weaponmod-legacy-1201-forge",
+            "url": "https://api.modrinth.com/v2/project/MCF15nCy/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Verified project identity and downloadable FORGE 1.20.1 build",
+            "summary": "Throw a spear in a zombie's head! Cut a skeleton in half with your brand new halberd! Shoot some slimes in pieces with an old musket! And more! Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T21:50:11.643944488Z",
+      "family": {
+        "id": "flans-mod-ultimate",
+        "name": "Flan's Mod Ultimate",
+        "description": "Modern Flan's gameplay and content-pack ecosystem: weapons, military and civilian vehicles, historical equipment, and science-fiction packs.",
+        "aliases": [
+          "Flan's Mod Ultimate 2",
+          "FMU2",
+          "Flan's Mod",
+          "Wolff's Armor Mod"
+        ],
+        "tags": [
+          "guns",
+          "vehicles",
+          "aircraft",
+          "mechas",
+          "history",
+          "ww2",
+          "scifi",
+          "star-wars",
+          "content-packs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "flans-mod-ultimate-2",
+            "name": "Flan's Mod Ultimate 2",
+            "description": "Modern Flan's gameplay and content-pack ecosystem: weapons, military and civilian vehicles, historical equipment, and science-fiction packs. Modrinth currently reports listing status withheld; use the verified CurseForge listing where available.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "lUaUdY0j",
+                "url": "https://modrinth.com/mod/flans-mod-ultimate-2"
+              },
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1641166",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-mod-ultimate-2"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "Availability verified from exact version/loader release metadata. Maintenance and cross-branch feature parity remain unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-1-20-1-forge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "Availability verified from exact version/loader release metadata. Maintenance and cross-branch feature parity remain unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-1-21-1-neoforge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "No matching release verified in this platform listing. Other distribution channels were not ruled out; availability remains unknown.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "No matching release verified in this platform listing. Other distribution channels were not ruled out; availability remains unknown.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "buildcraft-community-edition",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-optional_dependency-buildcraft-community-edition-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "distanthorizons",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-optional_dependency-distanthorizons-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "distanthorizons",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-optional_dependency-distanthorizons-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "buildcraft-community-edition",
+                "type": "OPTIONAL_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+                "evidenceIds": [
+                  "flans-mod-ultimate-2-optional_dependency-buildcraft-community-edition-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-classic-packs",
+            "name": "Flan's Ultimate 2: Classic Packs",
+            "description": "Collection of classic weapons, vehicles, aircraft, parts, mechas, and historical-themed Flan content.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1707900",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-classic-packs-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-classic-packs-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-classic-packs-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-classic-packs-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-classic-packs-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-classic-packs-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-manus-packs",
+            "name": "Flan's Ultimate 2: Manus Packs",
+            "description": "Collection of Manus military/civilian vehicles, ships, aircraft, science-fiction, Warhammer-inspired, and historical content.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1709082",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-manus-packs-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-manus-packs-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-manus-packs-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-manus-packs-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-manus-packs-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-manus-packs-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-warfare44",
+            "name": "Flan's Ultimate 2: Warfare 44 Pack",
+            "description": "World War II weapons, uniforms, tanks, aircraft, and equipment from multiple nations.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1709050",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-warfare44-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-warfare44-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-warfare44-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-warfare44-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-warfare44-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-warfare44-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-wolff-flags",
+            "name": "Flan's Ultimate 2: Wolff's Flag Pack",
+            "description": "Handheld national and historical flags for factions, roleplay, and events; these are not placeable banner blocks.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1708946",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-flags-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-flags-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-flags-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-flags-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-flags-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-flags-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-wolff-germany",
+            "name": "Flan's Ultimate 2: Wolff's Germany WW2 Pack",
+            "description": "German WWII weapons, vehicles, and equipment. Requires both the base mod and Classic Packs.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1708879",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-germany-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-germany-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-germany-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-germany-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-germany-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-germany-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-classic-packs",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "The author explicitly requires Classic Packs in addition to the base mod.",
+                "evidenceIds": [
+                  "flans-wolff-germany-required_dependency-flans-classic-packs-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-classic-packs",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "The author explicitly requires Classic Packs in addition to the base mod.",
+                "evidenceIds": [
+                  "flans-wolff-germany-required_dependency-flans-classic-packs-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-wolff-modern",
+            "name": "Flan's Ultimate 2: Wolff's Modern Technology Pack",
+            "description": "Optics, sights, lasers, binoculars, shields, and specialized equipment; attachment compatibility depends on weapon definitions.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1719986",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-modern-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified. Listing header and recent-file loader labels disagree; the recent-file list explicitly says NeoForge. Verify the selected file before installation.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-modern-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-modern-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-modern-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-modern-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-modern-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "flans-wolff-starwars",
+            "name": "Flan's Ultimate 2: Wolff's Star Wars Pack",
+            "description": "Star Wars weapons, armor, vehicles, and related content. This listing also retains historical Flan releases.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "383191",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-starwars-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-starwars-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-starwars-official"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "A downloadable build is listed for this Minecraft version/loader. Exact mod-release version not stored; feature parity and branch maintenance unverified.",
+                "checkedAt": "2026-10-22",
+                "evidenceIds": [
+                  "flans-wolff-starwars-official"
+                ],
+                "releases": []
+              }
+            ],
+            "relationships": [
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-starwars-required_dependency-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-starwars-addon-flans-mod-ultimate-2-1-20-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "REQUIRED_DEPENDENCY",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+                "evidenceIds": [
+                  "flans-wolff-starwars-required_dependency-flans-mod-ultimate-2-1-21-1"
+                ]
+              },
+              {
+                "relatedProjectId": "flans-mod-ultimate-2",
+                "type": "ADDON",
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "notes": "Content addon for Flan’s Mod Ultimate 2.",
+                "evidenceIds": [
+                  "flans-wolff-starwars-addon-flans-mod-ultimate-2-1-21-1"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wolffs-armor-mod",
+            "name": "Wolff's Armor Mod",
+            "description": "Historical early-access predecessor which its creator says evolved into Flan’s Mod Ultimate. The old beta’s exact loader support has not been independently verified.",
+            "listings": [],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "An official creator post names an early-access Minecraft 1.20.1 beta. The post alone does not establish the loader; support remains UNKNOWN.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "flans-mod-ultimate-2-description",
+            "url": "https://modrinth.com/mod/flans-mod-ultimate-2",
+            "claim": "Project identity and purpose",
+            "summary": "A modern reimplementation and expansion of Flan's Mod featuring weapons, vehicles, aircraft, mechas, armor, and extensive content pack improvements.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-1-20-1-forge",
+            "url": "https://api.modrinth.com/v2/project/lUaUdY0j/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Downloadable 1.20.1 FORGE build verified",
+            "summary": "The official project release index contains files explicitly tagged for this Minecraft version and loader. Exact mod-release versions are intentionally not stored.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-1-21-1-neoforge",
+            "url": "https://api.modrinth.com/v2/project/lUaUdY0j/version?game_versions=%5B%221.21.1%22%5D&loaders=%5B%22neoforge%22%5D",
+            "claim": "Downloadable 1.21.1 NEOFORGE build verified",
+            "summary": "The official project release index contains files explicitly tagged for this Minecraft version and loader. Exact mod-release versions are intentionally not stored.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-optional_dependency-buildcraft-community-edition-1-20-1",
+            "url": "https://api.modrinth.com/v2/version/bl5rKdCQ",
+            "claim": "flans-mod-ultimate-2 optional dependency buildcraft-community-edition",
+            "summary": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-optional_dependency-distanthorizons-1-20-1",
+            "url": "https://api.modrinth.com/v2/version/bl5rKdCQ",
+            "claim": "flans-mod-ultimate-2 optional dependency distanthorizons",
+            "summary": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-optional_dependency-distanthorizons-1-21-1",
+            "url": "https://api.modrinth.com/v2/version/ObX3XePS",
+            "claim": "flans-mod-ultimate-2 optional dependency distanthorizons",
+            "summary": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-mod-ultimate-2-optional_dependency-buildcraft-community-edition-1-21-1",
+            "url": "https://api.modrinth.com/v2/version/ObX3XePS",
+            "claim": "flans-mod-ultimate-2 optional dependency buildcraft-community-edition",
+            "summary": "The checked downloadable build explicitly declares this optional dependency/integration for this target.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-classic-packs-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs",
+            "claim": "Project purpose and published support",
+            "summary": "Collection of classic weapons, vehicles, aircraft, parts, mechas, and historical-themed Flan content. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-classic-packs-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs",
+            "claim": "flans-classic-packs required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-classic-packs-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs",
+            "claim": "flans-classic-packs addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-classic-packs-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs",
+            "claim": "flans-classic-packs required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-classic-packs-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-classic-packs",
+            "claim": "flans-classic-packs addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-manus-packs-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs",
+            "claim": "Project purpose and published support",
+            "summary": "Collection of Manus military/civilian vehicles, ships, aircraft, science-fiction, Warhammer-inspired, and historical content. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-manus-packs-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs",
+            "claim": "flans-manus-packs required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-manus-packs-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs",
+            "claim": "flans-manus-packs addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-manus-packs-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs",
+            "claim": "flans-manus-packs required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-manus-packs-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-manus-packs",
+            "claim": "flans-manus-packs addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-warfare44-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack",
+            "claim": "Project purpose and published support",
+            "summary": "World War II weapons, uniforms, tanks, aircraft, and equipment from multiple nations. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-warfare44-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack",
+            "claim": "flans-warfare44 required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-warfare44-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack",
+            "claim": "flans-warfare44 addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-warfare44-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack",
+            "claim": "flans-warfare44 required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-warfare44-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-warfare-44-pack",
+            "claim": "flans-warfare44 addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-flags-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack",
+            "claim": "Project purpose and published support",
+            "summary": "Handheld national and historical flags for factions, roleplay, and events; these are not placeable banner blocks. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-flags-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack",
+            "claim": "flans-wolff-flags required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-flags-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack",
+            "claim": "flans-wolff-flags addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-flags-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack",
+            "claim": "flans-wolff-flags required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-flags-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-flag-pack",
+            "claim": "flans-wolff-flags addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "Project purpose and published support",
+            "summary": "German WWII weapons, vehicles, and equipment. Requires both the base mod and Classic Packs. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-required_dependency-flans-classic-packs-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany required dependency flans-classic-packs",
+            "summary": "The author explicitly requires Classic Packs in addition to the base mod.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-germany-required_dependency-flans-classic-packs-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-germany-ww2-pack",
+            "claim": "flans-wolff-germany required dependency flans-classic-packs",
+            "summary": "The author explicitly requires Classic Packs in addition to the base mod.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-modern-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack",
+            "claim": "Project purpose and published support",
+            "summary": "Optics, sights, lasers, binoculars, shields, and specialized equipment; attachment compatibility depends on weapon definitions. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-modern-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack",
+            "claim": "flans-wolff-modern required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-modern-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack",
+            "claim": "flans-wolff-modern addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-modern-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack",
+            "claim": "flans-wolff-modern required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-modern-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/flans-ultimate-2-wolffs-modern-technology-pack",
+            "claim": "flans-wolff-modern addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-starwars-official",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack",
+            "claim": "Project purpose and published support",
+            "summary": "Star Wars weapons, armor, vehicles, and related content. This listing also retains historical Flan releases. Official listing checked for explicit Minecraft version and loader labels.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-starwars-required_dependency-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack",
+            "claim": "flans-wolff-starwars required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-starwars-addon-flans-mod-ultimate-2-1-20-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack",
+            "claim": "flans-wolff-starwars addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-starwars-required_dependency-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack",
+            "claim": "flans-wolff-starwars required dependency flans-mod-ultimate-2",
+            "summary": "Modern pack explicitly requires Flan’s Mod Ultimate 2; install the modern JAR through the mods folder, unlike some legacy content-pack layouts.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "flans-wolff-starwars-addon-flans-mod-ultimate-2-1-21-1",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/wolffs-star-wars-pack",
+            "claim": "flans-wolff-starwars addon flans-mod-ultimate-2",
+            "summary": "Content addon for Flan’s Mod Ultimate 2.",
+            "checkedAt": "2026-10-22",
+            "uncertain": false
+          },
+          {
+            "id": "research-scope",
+            "url": "https://modrinth.com/",
+            "claim": "Research limits",
+            "summary": "Platform links and dated sources are recorded. Missing platform listings, unverified dependencies, maintenance, parity, and future 27.x support are not assertions of absence. Exact mod-release versions are intentionally omitted.",
+            "checkedAt": "2026-10-22",
+            "uncertain": true
+          },
+          {
+            "id": "wolffs-armor-history",
+            "url": "https://www.patreon.com/WolffsMods/posts/upcoming-flans-1-149588218",
+            "claim": "Historical identity and evolution into Flans Mod Ultimate",
+            "summary": "The creator states that the project began as Wolff’s Armor Mod and evolved into a reimplementation of Flan’s Mod Ultimate for Minecraft 1.20.1. This does not establish the old beta’s loader or compatibility with current content packs.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": [
+          {
+            "id": "flans-mod-ultimate-2-primary-parity",
+            "left": {
+              "projectId": "flans-mod-ultimate-2",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-mod-ultimate-2",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-classic-packs-primary-parity",
+            "left": {
+              "projectId": "flans-classic-packs",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-classic-packs",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-manus-packs-primary-parity",
+            "left": {
+              "projectId": "flans-manus-packs",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-manus-packs",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-warfare44-primary-parity",
+            "left": {
+              "projectId": "flans-warfare44",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-warfare44",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-wolff-flags-primary-parity",
+            "left": {
+              "projectId": "flans-wolff-flags",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-wolff-flags",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-wolff-germany-primary-parity",
+            "left": {
+              "projectId": "flans-wolff-germany",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-wolff-germany",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-wolff-modern-primary-parity",
+            "left": {
+              "projectId": "flans-wolff-modern",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-wolff-modern",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          },
+          {
+            "id": "flans-wolff-starwars-primary-parity",
+            "left": {
+              "projectId": "flans-wolff-starwars",
+              "target": {
+                "minecraftVersion": "1.20.1",
+                "loader": "FORGE"
+              }
+            },
+            "right": {
+              "projectId": "flans-wolff-starwars",
+              "target": {
+                "minecraftVersion": "1.21.1",
+                "loader": "NEOFORGE"
+              }
+            },
+            "parity": "UNKNOWN",
+            "notes": "Both exact targets have published builds. Feature equivalence and development priority have not been established; matching release names are insufficient evidence.",
+            "checkedAt": "2026-10-22",
+            "evidenceIds": []
+          }
+        ]
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:33:42.182468390Z",
+      "family": {
+        "id": "resourcepackcached",
+        "name": "ResourcePackCached",
+        "description": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+        "aliases": [],
+        "tags": [],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "resourcepackcached",
+            "name": "ResourcePackCached",
+            "description": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+            "listings": [
+              {
+                "platform": "CURSEFORGE",
+                "platformId": "1125284",
+                "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached"
+              },
+              {
+                "platform": "MODRINTH",
+                "platformId": "d4phKsx2",
+                "url": "https://modrinth.com/mod/resourcepackcached"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "cf-forge1201-1125284",
+                  "direct-resourcepackcached-1201-forge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "cf-identity-1125284",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached",
+            "claim": "Project identity and purpose",
+            "summary": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "cf-forge1201-1125284",
+            "url": "https://www.curseforge.com/minecraft/mc-mods/resourcepackcached/files/5966736",
+            "claim": "Downloadable Forge 1.20.1 build verified",
+            "summary": "The official file listing contains a downloadable build tagged for Forge and Minecraft 1.20.1. No maintenance or feature parity claim follows from this availability check.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "direct-resourcepackcached-1201-forge",
+            "url": "https://api.modrinth.com/v2/project/d4phKsx2/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Verified project identity and downloadable FORGE 1.20.1 build",
+            "summary": "Keeps server resource packs loaded, so they don't need to be reloaded when you rejoin. Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 1,
+      "updatedAt": "2026-10-22T22:18:12.698065806Z",
+      "family": {
+        "id": "worldedit-cui",
+        "name": "WorldEdit CUI",
+        "description": "WorldEdit CUI is a graphical user interface for WorldEdit, designed to assist in using WorldEdit and prevent accidental errors.",
+        "aliases": [],
+        "tags": [
+          "management",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "worldedit-cui",
+            "name": "WorldEdit CUI",
+            "description": "WorldEdit CUI is a graphical user interface for WorldEdit, designed to assist in using WorldEdit and prevent accidental errors.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "NSLJJooQ",
+                "url": "https://modrinth.com/mod/worldedit-cui"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "Verified Fabric release; native Forge availability and any Connector interoperability are unverified.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FABRIC"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "Verified native FABRIC release. This does not establish interoperability with another loader.",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "direct-worldedit-cui-1201-fabric"
+                ],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "project-description",
+            "url": "https://modrinth.com/mod/worldedit-cui",
+            "claim": "Project identity and purpose",
+            "summary": "WorldEdit CUI is a graphical user interface for WorldEdit, designed to assist in using WorldEdit and prevent accidental errors.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          },
+          {
+            "id": "direct-worldedit-cui-1201-fabric",
+            "url": "https://api.modrinth.com/v2/project/NSLJJooQ/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22fabric%22%5D",
+            "claim": "Verified project identity and downloadable FABRIC 1.20.1 build",
+            "summary": "WorldEdit CUI is a graphical user interface for WorldEdit, designed to assist in using WorldEdit and prevent accidental errors. Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "coins-je",
+        "name": "Coins JE",
+        "description": "A simple coins mod for questing and role play.",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "utility"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "coins-je",
+            "name": "Coins JE",
+            "description": "A simple coins mod for questing and role play.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "b8aQgkOD",
+                "url": "https://modrinth.com/mod/coins-je"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "direct-coins-je-1201-forge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "direct-coins-je-1201-forge",
+            "url": "https://api.modrinth.com/v2/project/b8aQgkOD/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Verified project identity and downloadable FORGE 1.20.1 build",
+            "summary": "A simple coins mod for questing and role play. Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    },
+    {
+      "revision": 0,
+      "family": {
+        "id": "hybrid-aquatic",
+        "name": "Hybrid Aquatic",
+        "description": "Hybrid Aquatic is a mod that enhances your underwater Minecraft experience! Explore improved rivers, swamps, oceans, and undersea caves containing a variety of new creatures and blocks to liven up your world!",
+        "aliases": [],
+        "tags": [
+          "adventure",
+          "food",
+          "mobs"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "hybrid-aquatic",
+            "name": "Hybrid Aquatic",
+            "description": "Hybrid Aquatic is a mod that enhances your underwater Minecraft experience! Explore improved rivers, swamps, oceans, and undersea caves containing a variety of new creatures and blocks to liven up your world!",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "HH4FjUqN",
+                "url": "https://modrinth.com/mod/hybrid-aquatic"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "Verified Fabric release; native Forge availability and any Connector interoperability are unverified.",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FABRIC"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "Verified native FABRIC release. This does not establish interoperability with another loader.",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "direct-hybrid-aquatic-1201-fabric"
+                ],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "direct-hybrid-aquatic-1201-fabric",
+            "url": "https://api.modrinth.com/v2/project/HH4FjUqN/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22fabric%22%5D",
+            "claim": "Verified project identity and downloadable FABRIC 1.20.1 build",
+            "summary": "Hybrid Aquatic is a mod that enhances your underwater Minecraft experience! Explore improved rivers, swamps, oceans, and undersea caves containing a variety of new creatures and blocks to liven up your world! Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

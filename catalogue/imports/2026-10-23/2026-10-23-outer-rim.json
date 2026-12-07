@@ -1,0 +1,100 @@
+{
+  "entries": [
+    {
+      "revision": 0,
+      "family": {
+        "id": "the-outer-rim",
+        "name": "Sown's Star Wars Mod",
+        "description": "A Star Wars-themed Minecraft mod offering an expansive universe and a multitude of features.",
+        "aliases": [
+          "Additions to the Outer Rim"
+        ],
+        "tags": [
+          "adventure",
+          "equipment",
+          "worldgen"
+        ],
+        "published": true,
+        "archived": false,
+        "projects": [
+          {
+            "id": "the-outer-rim",
+            "name": "Sown's Star Wars Mod",
+            "description": "A Star Wars-themed Minecraft mod offering an expansive universe and a multitude of features.",
+            "listings": [
+              {
+                "platform": "MODRINTH",
+                "platformId": "YH2qI4tC",
+                "url": "https://modrinth.com/mod/the-outer-rim"
+              }
+            ],
+            "support": [
+              {
+                "target": {
+                  "minecraftVersion": "1.20.1",
+                  "loader": "FORGE"
+                },
+                "availability": "RELEASED",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": "2026-10-23",
+                "evidenceIds": [
+                  "direct-the-outer-rim-1201-forge"
+                ],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.21.1",
+                  "loader": "NEOFORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.7.10",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              },
+              {
+                "target": {
+                  "minecraftVersion": "1.12.2",
+                  "loader": "FORGE"
+                },
+                "availability": "UNKNOWN",
+                "maintenance": "UNKNOWN",
+                "notes": "",
+                "checkedAt": null,
+                "evidenceIds": [],
+                "releases": []
+              }
+            ],
+            "relationships": []
+          }
+        ],
+        "evidence": [
+          {
+            "id": "direct-the-outer-rim-1201-forge",
+            "url": "https://api.modrinth.com/v2/project/YH2qI4tC/version?game_versions=%5B%221.20.1%22%5D&loaders=%5B%22forge%22%5D",
+            "claim": "Verified project identity and downloadable FORGE 1.20.1 build",
+            "summary": "A Star Wars-themed Minecraft mod offering an expansive universe and a multitude of features. Exact Minecraft version and loader are verified in the official release metadata.",
+            "checkedAt": "2026-10-23",
+            "uncertain": false
+          }
+        ],
+        "comparisons": []
+      }
+    }
+  ]
+}

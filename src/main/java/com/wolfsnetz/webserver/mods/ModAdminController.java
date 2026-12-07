@@ -27,6 +27,7 @@ public class ModAdminController {
                        @RequestParam(required = false) Availability availability, @RequestParam(required = false) Maintenance maintenance,
                        @RequestParam(defaultValue = "false") boolean bothPrimary,
                        @RequestParam(defaultValue = "0") int offset, Model model) {
+        availability = ModCatalogueController.browseAvailability(minecraftVersion, loader, availability);
         model.addAttribute("page", catalogue.search(q, ModCatalogueController.blank(tag), ModCatalogueController.blank(minecraftVersion), loader,
             availability, maintenance, true, false, bothPrimary, offset, 12));
         publicController.filters(model, q, tag, minecraftVersion, loader, availability, maintenance, bothPrimary);

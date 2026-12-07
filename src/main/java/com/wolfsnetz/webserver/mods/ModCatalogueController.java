@@ -17,6 +17,7 @@ public class ModCatalogueController {
                          @RequestParam(required = false) Availability availability, @RequestParam(required = false) Maintenance maintenance,
                          @RequestParam(defaultValue = "false") boolean bothPrimary,
                          @RequestParam(defaultValue = "0") int offset, Model model) {
+        availability = browseAvailability(minecraftVersion, loader, availability);
         model.addAttribute("page", catalogue.search(q, blank(tag), blank(minecraftVersion), loader, availability, maintenance,
             false, true, bothPrimary, offset, 12));
         filters(model, q, tag, minecraftVersion, loader, availability, maintenance, bothPrimary);
@@ -51,4 +52,7 @@ public class ModCatalogueController {
         model.addAttribute("maintenanceOptions", Maintenance.values());
     }
     static String blank(String value) { return value == null || value.isBlank() ? null : value; }
+    static Availability browseAvailability(String version, Loader loader, Availability availability) {
+        return availability == null && (blank(version) != null || loader != null) ? Availability.RELEASED : availability;
+    }
 }
