@@ -42,3 +42,13 @@ dependencies {
 tasks.named('test') {
     useJUnitPlatform()
 }
+
+// The contents of the field guide are generated and not in the repository, so a fresh checkout would silently ship an empty page.
+def waterWildlifeGuide = file('src/main/resources/static/games/minecraft/water-wildlife/data/guide.json')
+tasks.named('bootJar') {
+    doFirst {
+        if (!waterWildlifeGuide.exists()) {
+            throw new GradleException("${waterWildlifeGuide} is missing. Generate it as docs/water-wildlife-guide.md describes.")
+        }
+    }
+}

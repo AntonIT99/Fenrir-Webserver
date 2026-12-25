@@ -30,6 +30,10 @@ Local startup uses `data/webserver.sqlite` and creates a development admin if ne
 | `docs/mod-catalogue/` | Catalogue operations/API guide and implementation plan |
 | `.agents/skills/` | Project-specific research skill, routed by `AGENTS.md` |
 
+## Water Wildlife field guide
+
+[The field guide](https://fenrir-netz.duckdns.org/games/minecraft/water-wildlife) of the Water Wildlife mod, with a viewer for all its animals. Its contents are generated from the mod and are not in this repository: [how to update them](docs/water-wildlife-guide.md). `bootJar` needs them.
+
 ## Minecraft catalogue
 
 - [Live catalogue](https://fenrir-netz.duckdns.org/games/minecraft/mods): public browsing; editing requires an admin login.

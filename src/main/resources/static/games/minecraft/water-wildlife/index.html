@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Water Wildlife</title>
+    <link rel="stylesheet" href="guide.css">
+    <script type="module" src="guide.js"></script>
+</head>
+<body>
+<header class="top">
+    <a class="back" href="/games/minecraft">Minecraft</a>
+    <a class="title" href="#/"><strong>Water Wildlife</strong><span id="book"></span></a>
+    <label class="search"><span class="hidden" data-text="search"></span><input id="search" type="search" autocomplete="off" spellcheck="false"></label>
+    <label class="language"><span class="hidden" data-text="language"></span>
+        <select id="language">
+            <option value="de">Deutsch</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+        </select>
+    </label>
+</header>
+
+<main id="lists" hidden></main>
+
+<main id="animal" hidden>
+    <section class="stage" id="stage">
+        <canvas id="canvas" tabindex="0"></canvas>
+        <div class="stage-top">
+            <p id="hint"></p>
+            <button id="reset" type="button" data-text="reset"></button>
+            <button id="fullscreen" type="button" data-text="fullscreen"></button>
+        </div>
+        <p id="notice" role="status"></p>
+        <div class="controls">
+            <label><span data-text="movement"></span><select id="movement"></select></label>
+            <label><span data-text="look"></span><select id="look"></select></label>
+            <label><span data-text="scenery"></span><select id="scenery"></select></label>
+            <div class="checks">
+                <label><input id="animated" type="checkbox" checked><span data-text="animation"></span></label>
+                <label><input id="turning" type="checkbox"><span data-text="turning"></span></label>
+                <label id="mouth-label"><input id="mouth" type="checkbox"><span data-text="mouth"></span></label>
+            </div>
+        </div>
+    </section>
+    <article class="facts" id="facts"></article>
+</main>
+
+<footer id="footer"></footer>
+<noscript><p class="message">Diese Seite braucht JavaScript. This page needs JavaScript. Cette page a besoin de JavaScript.</p></noscript>
+</body>
+</html>

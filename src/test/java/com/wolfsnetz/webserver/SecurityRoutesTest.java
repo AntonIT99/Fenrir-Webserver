@@ -63,6 +63,13 @@ class SecurityRoutesTest
         mvc.perform(get("/games/minecraft/server/index.html"))
             .andExpect(status().isOk());
 
+        mvc.perform(get("/games/minecraft/water-wildlife"))
+            .andExpect(status().is3xxRedirection())
+            .andExpect(redirectedUrl("/games/minecraft/water-wildlife/index.html"));
+
+        mvc.perform(get("/games/minecraft/water-wildlife/index.html"))
+            .andExpect(status().isOk());
+
         mvc.perform(get("/api/minecraft/status"))
             .andExpect(status().isOk());
 

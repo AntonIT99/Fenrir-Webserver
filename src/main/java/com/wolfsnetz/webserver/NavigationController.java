@@ -29,4 +29,10 @@ public class NavigationController
     {
         return "redirect:/games/minecraft/server/index.html";
     }
+
+    @GetMapping({"/games/minecraft/water-wildlife", "/games/minecraft/water-wildlife/"})
+    public String gamesMinecraftWaterWildlife()
+    {
+        return "redirect:/games/minecraft/water-wildlife/index.html";
+    }
 }
