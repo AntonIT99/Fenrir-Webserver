@@ -36,8 +36,6 @@ const LINKS = [
 const MOD = 'https://github.com/AntonIT99/Water-Wildlife-Mod';
 const GUIDE = 'guide.waterwildlife.';
 const VIEWER = GUIDE + 'viewer.';
-/** The world map: a picture of the land, followed by one for each region, two in a row. */
-const MAP = {width: 122, height: 42, columns: 2};
 const NO_SCENERY = 'none';
 const MEDIUM_WIDTH = 1920;
 
@@ -156,12 +154,14 @@ function icon(species) {
 }
 
 function map(realms, label) {
-    const canvas = make('canvas', {className: 'map', width: MAP.width, height: MAP.height});
+    // A picture of the land, followed by one for each region, some in a row.
+    const [width, height, columns] = guide.mapCell;
+    const canvas = make('canvas', {className: 'map', width, height});
     canvas.setAttribute('role', 'img');
     canvas.setAttribute('aria-label', label);
     const pen = canvas.getContext('2d');
     for (const number of [0, ...realms.map(realm => 1 + guide.map.indexOf(realm))])
-        pen.drawImage(worldMap, number % MAP.columns * MAP.width, Math.floor(number / MAP.columns) * MAP.height, MAP.width, MAP.height, 0, 0, MAP.width, MAP.height);
+        pen.drawImage(worldMap, number % columns * width, Math.floor(number / columns) * height, width, height, 0, 0, width, height);
     return canvas;
 }
 

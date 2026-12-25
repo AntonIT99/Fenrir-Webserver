@@ -48,7 +48,7 @@ def waterWildlifeGuide = file('src/main/resources/static/games/minecraft/water-w
 tasks.named('bootJar') {
     doFirst {
         if (!waterWildlifeGuide.exists()) {
-            throw new GradleException("${waterWildlifeGuide} is missing. Generate it as docs/water-wildlife-guide.md describes.")
+            throw new GradleException("${waterWildlifeGuide} is missing. docs/water-wildlife-guide.md says where to get it.")
         }
     }
 }

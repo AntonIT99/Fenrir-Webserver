@@ -32,7 +32,7 @@ Local startup uses `data/webserver.sqlite` and creates a development admin if ne
 
 ## Water Wildlife field guide
 
-[The field guide](https://fenrir-netz.duckdns.org/games/minecraft/water-wildlife) of the Water Wildlife mod, with a viewer for all its animals. Its contents are generated from the mod and are not in this repository: [how to update them](docs/water-wildlife-guide.md). `bootJar` needs them.
+[The field guide](https://fenrir-netz.duckdns.org/games/minecraft/water-wildlife) of the Water Wildlife mod, with a viewer for all its animals. The server takes its contents from the latest release of the mod by itself. [How that works, and what `bootJar` needs](docs/water-wildlife-guide.md).
 
 ## Minecraft catalogue
 

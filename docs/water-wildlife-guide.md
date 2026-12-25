@@ -9,24 +9,37 @@ The guide in the mod is the source. The page here only shows a generated copy of
 | Part | Where | In version control |
 | --- | --- | --- |
 | Page, styles and viewer (plain WebGL, no libraries) | `src/main/resources/static/games/minecraft/water-wildlife/` | yes |
-| Texts, models, movements, textures, backgrounds | `data/` in that folder, about 100 MB | no, generated |
-| Caching and compressed JSON files | `WaterWildlifeGuideConfiguration` | yes |
+| Fetching, checking and serving the contents | package `waterwildlife` | yes |
+| Contents of the latest release: texts, models, movements, textures, backgrounds, about 100 MB | `data/water-wildlife-guide/` beside the database | no, fetched |
+| Contents to start with | `data/` in the folder of the page, packed into the JAR | no, generated |
 
-## Update the contents
+## How it stays up to date
 
-In a checkout of the mod, at the version to be shown (for a release, its tag `v<version>`):
+Every release of the mod gets the contents of its field guide as a file, `waterwildlife-<version>-browser-guide-format1.zip`. Half a
+minute after its start and then every hour the server asks GitHub for the releases (`GuideSync`). If the newest file is not older than
+what is shown, it is fetched, its checksum compared, unpacked and looked through, and only then shown (`GuideContents`). This needs neither
+a restart nor a deployment. If anything fails, the page stays as it is, and the log says why.
 
-```powershell
-.\gradlew.bat :neoforge-1.21.1:runClientBridge -PbridgePort=9876
-# In a second terminal, once the game shows its title screen:
-python tools/browser_guide.py <this repository>/src/main/resources/static/games/minecraft/water-wildlife/data
-```
+New animals, regions, seas, looks and movements are part of the contents, so the page takes them as they come. Only if the page itself has to
+change for them does the mod raise the format in the file's name. The server passes over such files until it has the new page: raise `GuideContents.FORMAT`
+with it.
 
-The tool needs the 4K photos of the regions, by default in `neoforge-1.21.1/run/scenery` of that checkout; `--scenery` names
-another folder. It replaces the whole `data` folder. Then deploy as usual. `bootJar` stops if the contents are missing; the tests do
-not need them.
+| Setting | Default |
+| --- | --- |
+| `water-wildlife.guide.sync` | `false`, `true` in production |
+| `water-wildlife.guide.interval` | `1h` |
+| `water-wildlife.guide.folder` | `./data/water-wildlife-guide` |
+| `water-wildlife.guide.releases` | the releases of the mod on GitHub |
+
+To go back to the built-in contents, turn off `sync`, delete that folder and restart.
 
 The page asks for every file with a stamp of all contents, so browsers keep them for a year and still see an update at once.
+
+## The contents to start with
+
+They are shown until there is a release that is not older, and if GitHub cannot be reached after a new installation. `bootJar` stops if they are
+missing; the tests do not need them. Take the file of a release, or of a run of the workflow **Browser guide** in the mod's repository, and
+unpack it into `src/main/resources/static/games/minecraft/water-wildlife/data`, in place of what is there.
 
 ## Licences
 

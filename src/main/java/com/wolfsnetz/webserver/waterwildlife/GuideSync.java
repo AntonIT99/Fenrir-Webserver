@@ -1,0 +1,166 @@
+package com.wolfsnetz.webserver.waterwildlife;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+import org.springframework.scheduling.annotation.Scheduled;
+import org.springframework.stereotype.Component;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.lang.module.ModuleDescriptor.Version;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.security.DigestInputStream;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.time.Duration;
+import java.util.HashSet;
+import java.util.HexFormat;
+import java.util.Optional;
+import java.util.Set;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * Looks for new releases of the Water Wildlife mod and takes over the contents of the field guide that are attached to them.
+ * Whatever goes wrong, the contents shown until then stay.
+ */
+@Component
+@ConditionalOnProperty("water-wildlife.guide.sync")
+public class GuideSync
+{
+    private static final Logger LOGGER = LoggerFactory.getLogger(GuideSync.class);
+    private static final Pattern FILE = Pattern.compile("waterwildlife-(\\d+(?:\\.\\d+)*)-browser-guide-format" + GuideContents.FORMAT + "\\.zip");
+    private static final long MAX_BYTES = 500_000_000;
+
+    /** The contents attached to a release. */
+    private record Attached(Version version, URI address, long size, String checksum) {}
+
+    private final GuideProperties properties;
+    private final GuideContents contents;
+    private final ObjectMapper objectMapper = new ObjectMapper();
+    private final HttpClient httpClient = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20)).followRedirects(HttpClient.Redirect.NORMAL).build();
+    /** What has arrived whole and was still not usable. It is not fetched again every hour. */
+    private final Set<String> refused = new HashSet<>();
+
+    public GuideSync(GuideProperties properties, GuideContents contents)
+    {
+        this.properties = properties;
+        this.contents = contents;
+    }
+
+    @Scheduled(initialDelayString = "PT30S", fixedDelayString = "${water-wildlife.guide.interval:1h}")
+    void sync()
+    {
+        try {
+            Optional<Attached> newest = newest();
+            if (newest.isPresent())
+                fetch(newest.get());
+        }
+        catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+        catch (IOException | RuntimeException e) {
+            LOGGER.warn("Could not look for a new Water Wildlife field guide: {}", e.toString());
+        }
+    }
+
+    /** Of the newest version. A release gets its contents some minutes after it is published, and old ones have none. */
+    private Optional<Attached> newest() throws IOException, InterruptedException
+    {
+        HttpResponse<byte[]> response = answer(request(properties.releases()).header("Accept", "application/vnd.github+json").build(), HttpResponse.BodyHandlers.ofByteArray(), Duration.ofMinutes(1));
+        JsonNode releases = objectMapper.readTree(response.body());
+        Attached newest = null;
+        for (JsonNode release : releases) {
+            if (release.path("draft").asBoolean(false) || release.path("prerelease").asBoolean(false))
+                continue;
+            for (JsonNode asset : release.path("assets")) {
+                Matcher name = FILE.matcher(asset.path("name").asString(""));
+                String digest = asset.path("digest").asString("");
+                if (!name.matches() || !asset.path("state").asString("").equals("uploaded") || !digest.matches("sha256:[0-9a-f]{64}"))
+                    continue;
+                Version version = Version.parse(name.group(1));
+                if (newest == null || version.compareTo(newest.version()) > 0)
+                    newest = new Attached(version, URI.create(asset.path("browser_download_url").asString()), asset.path("size").asLong(0), digest.substring("sha256:".length()));
+            }
+        }
+        return Optional.ofNullable(newest);
+    }
+
+    private void fetch(Attached attached) throws IOException, InterruptedException
+    {
+        if (contents.isShown(attached.checksum()) || refused.contains(attached.checksum()) || !contents.isWanted(attached.version()))
+            return;
+        Path archive = contents.downloads().resolve("download.zip");
+        if (attached.size() > MAX_BYTES || Files.getFileStore(archive.getParent()).getUsableSpace() < 4 * attached.size())
+            throw new IOException("There is no room for " + attached.size() + " bytes");
+        LOGGER.info("Fetching the Water Wildlife field guide {}", attached.version());
+        try {
+            answer(request(attached.address()).build(), HttpResponse.BodyHandlers.ofFile(archive), Duration.ofMinutes(30));
+            if (!checksum(archive).equals(attached.checksum()))
+                throw new IOException("The download is not complete");
+            try {
+                contents.install(archive, attached.checksum());
+            }
+            catch (IOException | RuntimeException e) {
+                refused.add(attached.checksum());
+                throw e;
+            }
+        }
+        finally {
+            Files.deleteIfExists(archive);
+        }
+    }
+
+    /** The time limit is for the whole answer. That of the request itself would end with the first byte. */
+    private <T> HttpResponse<T> answer(HttpRequest request, HttpResponse.BodyHandler<T> handler, Duration limit) throws IOException, InterruptedException
+    {
+        CompletableFuture<HttpResponse<T>> pending = httpClient.sendAsync(request, handler);
+        try {
+            HttpResponse<T> response = pending.get(limit.toSeconds(), TimeUnit.SECONDS);
+            if (response.statusCode() != 200)
+                throw new IOException("GitHub answered " + response.statusCode());
+            return response;
+        }
+        catch (ExecutionException e) {
+            throw new IOException(e.getCause());
+        }
+        catch (TimeoutException e) {
+            throw new IOException("GitHub took too long", e);
+        }
+        finally {
+            pending.cancel(true);
+        }
+    }
+
+    private static HttpRequest.Builder request(URI address)
+    {
+        return HttpRequest.newBuilder(address).header("User-Agent", "field-guide-sync");
+    }
+
+    private static String checksum(Path file) throws IOException
+    {
+        try {
+            MessageDigest digest = MessageDigest.getInstance("SHA-256");
+            try (InputStream input = new DigestInputStream(Files.newInputStream(file), digest)) {
+                input.transferTo(OutputStream.nullOutputStream());
+            }
+            return HexFormat.of().formatHex(digest.digest());
+        }
+        catch (NoSuchAlgorithmException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+}

@@ -1,0 +1,22 @@
+package com.wolfsnetz.webserver.waterwildlife;
+
+import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.boot.context.properties.bind.DefaultValue;
+
+import java.net.URI;
+import java.nio.file.Path;
+import java.time.Duration;
+
+/**
+ * @param sync     whether to look for new releases of the mod
+ * @param releases the list of releases, as GitHub's API gives it
+ * @param folder   where the contents of a release are kept
+ * @param interval how often to look; GitHub answers 60 questions an hour without an account
+ */
+@ConfigurationProperties(prefix = "water-wildlife.guide")
+public record GuideProperties(
+    @DefaultValue("false") boolean sync,
+    @DefaultValue("https://api.github.com/repos/AntonIT99/Water-Wildlife-Mod/releases?per_page=10") URI releases,
+    @DefaultValue("./data/water-wildlife-guide") Path folder,
+    @DefaultValue("1h") Duration interval
+) {}
