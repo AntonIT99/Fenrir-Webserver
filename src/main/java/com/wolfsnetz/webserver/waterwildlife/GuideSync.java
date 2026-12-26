@@ -22,6 +22,7 @@ import java.security.DigestInputStream;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.time.Duration;
+import java.time.Instant;
 import java.util.HashSet;
 import java.util.HexFormat;
 import java.util.Optional;
@@ -45,6 +46,21 @@ public class GuideSync
     private static final Pattern FILE = Pattern.compile("waterwildlife-(\\d+(?:\\.\\d+)*)-browser-guide-format" + GuideContents.FORMAT + "\\.zip");
     private static final long MAX_BYTES = 500_000_000;
 
+    /** After a failure that says nothing about when to ask again. */
+    private static final Duration RETRY = Duration.ofMinutes(10);
+
+    /** Everybody behind the same connection shares the questions that GitHub answers in an hour, so others can use them up. */
+    private static class NoQuestionsLeft extends IOException
+    {
+        private final Instant reset;
+
+        NoQuestionsLeft(Instant reset)
+        {
+            super("GitHub answers no more questions from this connection until " + reset);
+            this.reset = reset;
+        }
+    }
+
     /** The contents attached to a release. */
     private record Attached(Version version, URI address, long size, String checksum) {}
 
@@ -54,6 +70,7 @@ public class GuideSync
     private final HttpClient httpClient = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20)).followRedirects(HttpClient.Redirect.NORMAL).build();
     /** What has arrived whole and was still not usable. It is not fetched again every hour. */
     private final Set<String> refused = new HashSet<>();
+    private Instant next = Instant.MIN;
 
     public GuideSync(GuideProperties properties, GuideContents contents)
     {
@@ -61,19 +78,35 @@ public class GuideSync
         this.contents = contents;
     }
 
-    @Scheduled(initialDelayString = "PT30S", fixedDelayString = "${water-wildlife.guide.interval:1h}")
-    void sync()
+    @Scheduled(initialDelayString = "PT30S", fixedDelayString = "PT1M")
+    void syncIfDue()
+    {
+        if (!Instant.now().isBefore(next))
+            next = Instant.now().plus(sync());
+    }
+
+    /** Returns how long to wait before the next look. */
+    Duration sync()
     {
         try {
             Optional<Attached> newest = newest();
             if (newest.isPresent())
                 fetch(newest.get());
+            return properties.interval();
         }
         catch (InterruptedException e) {
             Thread.currentThread().interrupt();
+            return RETRY;
+        }
+        catch (NoQuestionsLeft e) {
+            LOGGER.warn("Could not look for a new Water Wildlife field guide: {}", e.getMessage());
+            Duration wait = Duration.between(Instant.now(), e.reset);
+            // Not longer than usual, if a clock is wrong.
+            return wait.isNegative() ? RETRY : wait.compareTo(properties.interval()) > 0 ? properties.interval() : wait;
         }
         catch (IOException | RuntimeException e) {
             LOGGER.warn("Could not look for a new Water Wildlife field guide: {}", e.toString());
+            return RETRY;
         }
     }
 
@@ -130,6 +163,8 @@ public class GuideSync
         CompletableFuture<HttpResponse<T>> pending = httpClient.sendAsync(request, handler);
         try {
             HttpResponse<T> response = pending.get(limit.toSeconds(), TimeUnit.SECONDS);
+            if (response.headers().firstValue("x-ratelimit-remaining").orElse("").equals("0") && (response.statusCode() == 403 || response.statusCode() == 429))
+                throw new NoQuestionsLeft(Instant.ofEpochSecond(response.headers().firstValueAsLong("x-ratelimit-reset").orElse(0)));
             if (response.statusCode() != 200)
                 throw new IOException("GitHub answered " + response.statusCode());
             return response;

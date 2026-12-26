@@ -18,7 +18,9 @@ The guide in the mod is the source. The page here only shows a generated copy of
 Every release of the mod gets the contents of its field guide as a file, `waterwildlife-<version>-browser-guide-format1.zip`. Half a
 minute after its start and then every hour the server asks GitHub for the releases (`GuideSync`). If the newest file is not older than
 what is shown, it is fetched, its checksum compared, unpacked and looked through, and only then shown (`GuideContents`). This needs neither
-a restart nor a deployment. If anything fails, the page stays as it is, and the log says why.
+a restart nor a deployment. If anything fails, the page stays as it is, the log says why, and the
+server tries again after ten minutes. GitHub answers 60 questions an hour to everybody behind the same connection; if others have used them up, the server waits until
+GitHub answers again.
 
 New animals, regions, seas, looks and movements are part of the contents, so the page takes them as they come. Only if the page itself has to
 change for them does the mod raise the format in the file's name. The server passes over such files until it has the new page: raise `GuideContents.FORMAT`

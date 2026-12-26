@@ -18,6 +18,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.time.Duration;
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.HexFormat;
 import java.util.List;
@@ -42,6 +43,8 @@ class GuideSyncTest
     private final Map<String, byte[]> files = new TreeMap<>();
     private final List<String> fetched = new ArrayList<>();
     private HttpServer github;
+    /** When GitHub answers again, in seconds since 1970. Null while it does. */
+    private Long silentUntil;
 
     @BeforeEach
     void start() throws IOException
@@ -53,6 +56,13 @@ class GuideSyncTest
             byte[] answer = path.equals("/releases") ? ("[" + String.join(",", releases) + "]").getBytes(StandardCharsets.UTF_8) : files.get(path);
             if (!path.equals("/releases"))
                 fetched.add(path);
+            if (silentUntil != null) {
+                exchange.getResponseHeaders().add("x-ratelimit-remaining", "0");
+                exchange.getResponseHeaders().add("x-ratelimit-reset", silentUntil.toString());
+                exchange.sendResponseHeaders(403, -1);
+                exchange.close();
+                return;
+            }
             exchange.sendResponseHeaders(answer == null ? 404 : 200, answer == null ? -1 : answer.length);
             if (answer != null)
                 exchange.getResponseBody().write(answer);
@@ -142,6 +152,23 @@ class GuideSyncTest
         try (var left = Files.list(folder)) {
             assertEquals(2, left.count(), "only the contents and the file that names them");
         }
+    }
+
+    @Test
+    void asksAgainAsSoonAsGitHubAnswers() throws IOException
+    {
+        release("1.2.0", contents("1.2.0", "europe"));
+        GuideContents contents = shown(null);
+        GuideSync sync = new GuideSync(properties(), contents);
+        silentUntil = Instant.now().getEpochSecond() + 1200;
+        Duration wait = sync.sync();
+        assertTrue(wait.toSeconds() > 1100 && wait.toSeconds() <= 1200, wait.toString());
+        silentUntil = Instant.now().getEpochSecond() + 100_000;
+        assertEquals(Duration.ofHours(1), sync.sync());
+
+        silentUntil = null;
+        assertEquals(Duration.ofHours(1), sync.sync());
+        assertEquals("1.2.0", version(contents));
     }
 
     @Test

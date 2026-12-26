@@ -11,7 +11,7 @@ import java.time.Duration;
  * @param sync     whether to look for new releases of the mod
  * @param releases the list of releases, as GitHub's API gives it
  * @param folder   where the contents of a release are kept
- * @param interval how often to look; GitHub answers 60 questions an hour without an account
+ * @param interval how often to look; GitHub answers 60 questions an hour to everybody behind the same connection
  */
 @ConfigurationProperties(prefix = "water-wildlife.guide")
 public record GuideProperties(
