@@ -2,28 +2,46 @@
  * The pages of the field guide in a browser. All they tell comes from data/, which tools/browser_guide.py of the mod makes: what
  * the guide in the game says is said here too, and nothing else. Only the words for using the page itself are below.
  */
+import {countsOf, fromAddress, GROUPS, matching, ordered, ORDERS, toAddress, valuesOf} from './filters.js';
 import {Viewer} from './viewer.js';
 
 const LANGUAGES = ['de', 'en', 'fr'];
 const OWN_TEXTS = {
     en: {
+        filter: 'Filter', show: animals => `Show ${animals}`, clear: 'Clear filters', remove: 'Remove filter', sort: 'Order', any: 'Any', noMatch: 'No animal has all of this.', of: (count, all) => `${count} of ${all} animals`,
+        groups: {kin: 'Group', family: 'Family', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
+        values: {size: {tiny: 'up to 10 cm', small: '10 to 30 cm', medium: '30 cm to 1 m', large: '1 to 3 m', giant: 'over 3 m'}, special: {only_here: 'native to one region only', sexes: 'male and female differ', young: 'young look different', stings: 'stings like a jellyfish', ashore: 'leaves the water', migrates: 'migrates to spawn'}},
+        orders: {guide: 'As in the guide', name: 'By name', smallest: 'Smallest first', largest: 'Largest first', deepest: 'Deepest first'},
+        sources: 'Families from the %1$s and %2$s, threat status from the %3$s, under %4$s.',
         language: 'Language', search: 'Search', find: 'Name of an animal', fullscreen: 'Full screen', all: 'All animals', found: 'Found', nothing: 'No animal has this name.', contents: 'All regions',
         previous: 'Previous', next: 'Next', reset: 'Reset', loading: 'Loading …', failed: 'This could not be loaded. Please try again later.', noWebGl: 'This browser cannot show the animals, because WebGL is not available.',
-        animals: count => `${count} animals`, native: 'Native to',
+        animals: count => count === 1 ? '1 animal' : `${count} animals`, native: 'Native to',
         touch: 'Drag to turn, two fingers to zoom and move', made: 'This is the field guide of the mod Water Wildlife %s.',
         credits: 'Backgrounds photographed in Minecraft with the texture pack %1$s by 1LotS and the shader %2$s by SixthSurge, under %3$s.', official: 'Not an official Minecraft product.'
     },
     de: {
+        filter: 'Filter', show: animals => `${animals} zeigen`, clear: 'Filter löschen', remove: 'Filter entfernen', sort: 'Reihenfolge', any: 'Alle', noMatch: 'Auf kein Tier trifft das alles zu.', of: (count, all) => `${count} von ${all} Tieren`,
+        groups: {kin: 'Gruppe', family: 'Familie', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
+        values: {size: {tiny: 'bis 10 cm', small: '10 bis 30 cm', medium: '30 cm bis 1 m', large: '1 bis 3 m', giant: 'über 3 m'}, special: {only_here: 'nur in einer Region heimisch', sexes: 'Männchen und Weibchen verschieden', young: 'Jungtiere sehen anders aus', stings: 'nesselt', ashore: 'verlässt das Wasser', migrates: 'wandert zum Laichen'},
+            // The guide's words follow on "Lebt in".
+            water: {river: 'Flüsse', still: 'Seen', swamp: 'Sümpfe', cave: 'Höhlen', estuary: 'Mündungen', coast: 'Küste', sea: 'Hohe See', deep_sea: 'Tiefsee'}},
+        orders: {guide: 'Wie im Naturführer', name: 'Nach Namen', smallest: 'Kleinste zuerst', largest: 'Größte zuerst', deepest: 'Tiefste zuerst'},
+        sources: 'Familien aus dem %1$s und von %2$s, Gefährdung aus der %3$s, unter %4$s.',
         language: 'Sprache', search: 'Suche', find: 'Name eines Tieres', fullscreen: 'Vollbild', all: 'Alle Tiere', found: 'Gefunden', nothing: 'Kein Tier heißt so.', contents: 'Alle Regionen',
         previous: 'Voriges', next: 'Nächstes', reset: 'Zurücksetzen', loading: 'Lädt …', failed: 'Das konnte nicht geladen werden. Bitte später noch einmal versuchen.', noWebGl: 'Dieser Browser kann die Tiere nicht zeigen, weil WebGL fehlt.',
-        animals: count => `${count} Tiere`, native: 'Heimisch in',
+        animals: count => count === 1 ? '1 Tier' : `${count} Tiere`, native: 'Heimisch in',
         touch: 'Ziehen zum Drehen, zwei Finger zum Vergrößern und Verschieben', made: 'Das ist der Naturführer der Mod Water Wildlife %s.',
         credits: 'Hintergründe in Minecraft fotografiert mit dem Texturenpaket %1$s von 1LotS und dem Shader %2$s von SixthSurge, unter %3$s.', official: 'Kein offizielles Minecraft-Produkt.'
     },
     fr: {
+        filter: 'Filtrer', show: animals => `Afficher ${animals}`, clear: 'Effacer les filtres', remove: 'Retirer le filtre', sort: 'Ordre', any: 'Toutes', noMatch: 'Aucun animal ne réunit tout cela.', of: (count, all) => `${count} animaux sur ${all}`,
+        groups: {kin: 'Groupe', family: 'Famille', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
+        values: {size: {tiny: 'jusqu’à 10 cm', small: 'de 10 à 30 cm', medium: 'de 30 cm à 1 m', large: 'de 1 à 3 m', giant: 'plus de 3 m'}, special: {only_here: 'originaire d’une seule région', sexes: 'mâle et femelle différents', young: 'jeunes d’aspect différent', stings: 'urticant', ashore: 'sort de l’eau', migrates: 'migre pour pondre'}},
+        orders: {guide: 'Comme dans le guide', name: 'Par nom', smallest: 'Les plus petits d’abord', largest: 'Les plus grands d’abord', deepest: 'Les plus profonds d’abord'},
+        sources: 'Familles d’après le %1$s et %2$s, statut de menace d’après la %3$s, sous %4$s.',
         language: 'Langue', search: 'Recherche', find: 'Nom d’un animal', fullscreen: 'Plein écran', all: 'Tous les animaux', found: 'Trouvés', nothing: 'Aucun animal ne porte ce nom.', contents: 'Toutes les régions',
         previous: 'Précédent', next: 'Suivant', reset: 'Réinitialiser', loading: 'Chargement …', failed: 'Le chargement a échoué. Veuillez réessayer plus tard.', noWebGl: 'Ce navigateur ne peut pas montrer les animaux, car WebGL n’est pas disponible.',
-        animals: count => `${count} animaux`, native: 'Originaire de',
+        animals: count => count < 2 ? `${count} animal` : `${count} animaux`, native: 'Originaire de',
         touch: 'Glisser pour tourner, deux doigts pour zoomer et déplacer', made: 'Voici le guide naturaliste du mod Water Wildlife %s.',
         credits: 'Arrière-plans photographiés dans Minecraft avec le pack de textures %1$s de 1LotS et le shader %2$s de SixthSurge, sous %3$s.', official: 'Ce n’est pas un produit officiel Minecraft.'
     }
@@ -32,6 +50,12 @@ const LINKS = [
     ['LBPR Reload', 'https://modrinth.com/resourcepack/lb-photo-realism-reload'],
     ['Photon', 'https://modrinth.com/shader/photon-shader'],
     ['CC BY-NC-SA 4.0', 'https://creativecommons.org/licenses/by-nc-sa/4.0/']
+];
+const SOURCES = [
+    ['World Register of Marine Species', 'https://www.marinespecies.org'],
+    ['GBIF', 'https://www.gbif.org'],
+    ['IUCN Red List', 'https://doi.org/10.48580/d4775'],
+    ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/']
 ];
 const MOD = 'https://github.com/AntonIT99/Water-Wildlife-Mod';
 const GUIDE = 'guide.waterwildlife.';
@@ -49,6 +73,9 @@ let viewer;
 let worldMap;
 /** The species in the order of the list that the reader came from. */
 let list;
+/** The address of that list, and its title. */
+let origin;
+let isFilterOpen = false;
 /** What the address asked for last, for what was asked for earlier may still arrive after it. */
 let asked = 0;
 
@@ -176,6 +203,7 @@ const nativesOf = realm => guide.species.filter(species => species.realms.includ
 
 function showContents() {
     list = guide.species;
+    origin = null;
     const chapter = (title, realms) => make('section', {}, make('h2', {textContent: said(GUIDE + title)}), make('ul', {className: 'regions'}, ...realms.map(region)));
     page.lists.replaceChildren(
         make('div', {className: 'heading'}, make('h1', {textContent: said('item.waterwildlife.field_guide')}), make('a', {className: 'button', href: '#/all', textContent: `${own('all')} (${guide.species.length})`})),
@@ -189,24 +217,117 @@ function region(realm) {
     return make('li', {}, make('a', {href: `#/region/${realm}`}, image, make('strong', {textContent: nameOfRealm(realm)}), make('span', {textContent: own('animals')(nativesOf(realm).length)})));
 }
 
-function showList(title, species, realm) {
-    list = species;
+/**
+ * A list with its filters. They stand in the address, so that it can be kept or sent, and are still there on the way back.
+ *
+ * @param path the address without them
+ */
+function showList(title, species, path, asked, realm) {
+    const count = make('p', {role: 'status'});
+    const chips = make('div', {className: 'chips'});
+    const animals = make('div');
+    const {chosen} = asked;
+    const groups = GROUPS.map(group => ({group, values: valuesOf(group, species)})).filter(({group, values}) => values.length > 1 || chosen[group.id].size > 0);
+    const updates = [];
+    const choose = (group, value, isChosen) => {
+        chosen[group.id][isChosen ? 'add' : 'delete'](value);
+        update();
+    };
+
+    const update = () => {
+        const found = ordered(matching(species, chosen), asked.order, nameOf, language);
+        list = found;
+        origin = {address: `#/${path}${toAddress(asked)}`, title};
+        if (location.hash !== origin.address)
+            history.replaceState(history.state, '', origin.address);
+        const active = GROUPS.flatMap(group => [...chosen[group.id]].map(value => [group, value]));
+        count.textContent = active.length > 0 ? own('of')(found.length, species.length) : own('animals')(species.length);
+        show.textContent = own('show')(own('animals')(found.length));
+        show.disabled = found.length === 0;
+        updates.forEach(one => one());
+        chips.replaceChildren(...active.map(([group, value]) => make('button', {type: 'button', className: 'chip', title: own('remove'), textContent: `${nameOfValue(group, value)} ×`, onclick: () => {
+            choose(group, value, false);
+            // The button is gone, and with it the place of who uses the keyboard.
+            summary.focus();
+        }})));
+        if (active.length > 0)
+            chips.append(make('button', {type: 'button', className: 'chip clear', textContent: own('clear'), onclick: () => {
+                GROUPS.forEach(({id}) => chosen[id].clear());
+                update();
+                summary.focus();
+            }}));
+        animals.replaceChildren(found.length > 0 ? cards(found) : make('p', {className: 'message', textContent: own(species.length > 0 ? 'noMatch' : 'nothing')}));
+    };
+
+    const show = make('button', {type: 'button', onclick: () => {
+        panel.open = false;
+        summary.focus({preventScroll: true});
+        page.lists.querySelector('.tools').scrollIntoView();
+    }});
+    const summary = make('summary', {textContent: own('filter')});
+    const panel = make('details', {className: 'filters', open: isFilterOpen, ontoggle: () => isFilterOpen = panel.open}, summary,
+        make('div', {className: 'groups'}, ...groups.map(({group, values}) => (group.isLong ? choice : boxes)(group, values, species, chosen, choose, updates))),
+        make('div', {className: 'show'}, show));
+    const sort = make('select', {onchange: () => {
+        asked.order = sort.value;
+        update();
+    }}, ...ORDERS.map(order => make('option', {value: order, textContent: own('orders')[order]})));
+    sort.value = asked.order;
+
     page.lists.replaceChildren(
         make('a', {className: 'up', href: '#/', textContent: own('contents')}),
-        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), make('p', {textContent: own('animals')(species.length)})), realm ? map([realm], title) : null),
-        cards(species));
+        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), count), realm ? map([realm], title) : null),
+        ...(species.length > 1 ? [make('div', {className: 'tools'}, panel, make('label', {className: 'sort'}, make('span', {textContent: own('sort')}), sort)), chips] : []),
+        animals);
+    update();
     open(page.lists, title);
 }
 
-function showFound(wanted) {
+const nameOfValue = (group, value) => group.id === 'family' ? value : capital(own('values')[group.id]?.[value] ?? said(`${GUIDE}${group.id}.${value}`));
+
+/** A group of filters, with a box to tick for each value. */
+function boxes(group, values, species, chosen, choose, updates) {
+    const all = values.map(value => {
+        const box = make('input', {type: 'checkbox', onchange: () => choose(group, value, box.checked)});
+        const number = make('span', {className: 'number'});
+        return {value, box, number, label: make('label', {}, box, make('span', {textContent: nameOfValue(group, value)}), number)};
+    });
+    updates.push(() => {
+        const counts = countsOf(group, species, chosen);
+        for (const {value, box, number, label} of all) {
+            const count = counts.get(value) ?? 0;
+            box.checked = chosen[group.id].has(value);
+            box.disabled = count === 0 && !box.checked;
+            label.classList.toggle('none', box.disabled);
+            number.textContent = count;
+        }
+    });
+    return make('fieldset', {}, make('legend', {textContent: own('groups')[group.id]}), ...all.map(({label}) => label));
+}
+
+/** One with too many values for that. */
+function choice(group, values, species, chosen, choose, updates) {
+    const select = make('select', {onchange: () => {
+        chosen[group.id].clear();
+        choose(group, select.value, select.value !== '');
+    }});
+    updates.push(() => {
+        const counts = countsOf(group, species, chosen);
+        select.replaceChildren(make('option', {value: '', textContent: own('any')}),
+            ...values.filter(value => counts.has(value) || chosen[group.id].has(value)).map(value => make('option', {value, textContent: `${nameOfValue(group, value)} (${counts.get(value) ?? 0})`})));
+        select.value = [...chosen[group.id]][0] ?? '';
+    });
+    const name = own('groups')[group.id];
+    select.setAttribute('aria-label', name);
+    return make('fieldset', {}, make('legend', {textContent: name}), select);
+}
+
+function named(wanted) {
     const parts = simple(wanted).split(/\s+/).filter(Boolean);
-    list = guide.species.filter(species => {
+    return guide.species.filter(species => {
         const names = simple(`${nameOf(species)} ${species.latin}`);
         return parts.every(part => names.includes(part));
     });
-    page.lists.replaceChildren(make('div', {className: 'heading'}, make('h1', {textContent: own('found')}), make('p', {textContent: own('animals')(list.length)})),
-        list.length > 0 ? cards(list) : make('p', {className: 'message', textContent: own('nothing')}));
-    open(page.lists, own('found'));
 }
 
 function open(part, title) {
@@ -220,8 +341,10 @@ function open(part, title) {
 let shown;
 
 async function showAnimal(species, number) {
-    if (!list?.includes(species))
+    if (!list?.includes(species)) {
         list = guide.species;
+        origin = null;
+    }
     const same = shown === species;
     shown = species;
     showFacts(species);
@@ -298,60 +421,110 @@ function showFacts(species) {
         return make('a', {className: 'button', href: `#/animal/${other.id}`, title: nameOf(other), textContent: text});
     };
     page.facts.replaceChildren(
+        ...(origin ? [make('a', {className: 'up', href: origin.address, textContent: origin.title})] : []),
         make('nav', {}, neighbour(-1, `← ${own('previous')}`), neighbour(1, `${own('next')} →`)),
         make('h1', {textContent: nameOf(species)}),
         make('p', {className: 'latin', lang: 'la', textContent: species.latin}),
         make('p', {className: 'about', textContent: said(GUIDE + species.id)}),
-        ...species.sections.map(section => make('section', {}, make('h2', {textContent: told(section.heading)}), make('ul', {}, ...section.facts.map(fact => make('li', {textContent: told(fact)}))))),
+        ...species.sections.map(section => make('section', {}, make('h2', {textContent: told(section.heading)}), make('ul', {}, ...section.facts.map(line)))),
         make('section', {}, make('h2', {textContent: own('native')}), map(species.realms, species.realms.map(nameOfRealm).join(', ')),
             make('p', {className: 'realms'}, ...species.realms.map(realm => make('a', {href: `#/region/${realm}`, textContent: nameOfRealm(realm)})))));
 }
 
+/** A fact. That of the family leads to its other members. */
+function line(fact) {
+    const text = told(fact);
+    return make('li', {}, fact[0] === `${GUIDE}family` ? make('a', {href: `#/all${toAddress({chosen: {family: new Set([fact[1]])}, order: ORDERS[0]})}`, textContent: text}) : text);
+}
+
+/** A text with links in the places of %1$s and so on. */
+function linked(text, links) {
+    const [before, ...rest] = text.split(/%\d\$s/);
+    return make('p', {}, before, ...links.flatMap(([textContent, href], i) => [make('a', {href, textContent, rel: 'noopener'}), rest[i]]));
+}
+
 function showFooter() {
-    const [before, ...rest] = own('credits').split(/%\d\$s/);
-    const credits = LINKS.flatMap(([textContent, href], i) => [make('a', {href, textContent, rel: 'noopener'}), rest[i]]);
+    // Contents from before the guide told of families do not need their sources.
+    const isKinKnown = `${GUIDE}red_list` in texts;
     element('footer').replaceChildren(
         make('p', {}, make('a', {href: MOD, rel: 'noopener', textContent: filled(own('made'), [guide.version])}), ` ${own('official')}`),
-        make('p', {}, before, ...credits));
+        linked(own('credits'), LINKS), ...(isKinKnown ? [linked(own('sources'), SOURCES)] : []));
 }
 
 /* ---- finding the way */
 
 function go(event) {
     const number = ++asked;
-    const [, kind, name] = location.hash.split('/');
+    const [path, query] = location.hash.split('?');
+    const [, kind, name] = path.split('/');
     const species = kind === 'animal' && guide.species.find(one => one.id === name);
+    const wanted = fromAddress(query, guide.species);
+    const before = shown;
     if (species)
         showAnimal(species, number);
     else if (kind === 'region' && guide.realms.includes(name))
-        showList(nameOfRealm(name), nativesOf(name), name);
+        showList(nameOfRealm(name), nativesOf(name), `region/${name}`, {...wanted, name: ''}, name);
     else if (kind === 'all')
-        showList(own('all'), guide.species);
-    else if (kind === 'search' && page.search.value.trim())
-        showFound(page.search.value);
+        showList(own('all'), guide.species, 'all', {...wanted, name: ''});
+    else if (kind === 'search' && wanted.name.trim())
+        showList(own('found'), named(wanted.name), 'search', wanted);
     else
         showContents();
     if (!species) {
         shown = null;
         viewer?.empty();
     }
-    if (kind !== 'search')
-        page.search.value = '';
+    // Not while somebody writes there.
+    if (document.activeElement !== page.search || kind !== 'search')
+        page.search.value = kind === 'search' ? wanted.name : '';
     // Not when only the language changes.
     if (event)
-        scrollTo(0, 0);
+        scrollBack(before);
+}
+
+/** A page that was open before is shown where it was left, and a new one from the top. */
+function scrollBack(before) {
+    const {top, card, at} = history.state ?? {};
+    scrollTo(0, top ?? 0);
+    const cardOf = id => page.lists.hidden ? null : page.lists.querySelector(`a[href="#/animal/${id}"]`);
+    if (card) {
+        // Cards out of sight have only an estimated height until they are shown.
+        for (let i = 0; i < 2; i++)
+            scrollBy(0, (cardOf(card)?.getBoundingClientRect().top ?? at) - at);
+    } else if (top === undefined && before && origin?.address === location.hash)
+        cardOf(before.id)?.scrollIntoView({block: 'center'});
+}
+
+function keepPlace(card) {
+    const link = card?.closest?.('.cards a');
+    history.replaceState({top: scrollY, ...(link ? {card: link.hash.split('/')[2], at: link.getBoundingClientRect().top} : {})}, '');
 }
 
 function listen() {
+    // The browser would do it before the list is there.
+    history.scrollRestoration = 'manual';
     addEventListener('hashchange', go);
+    // Before the link is followed, for afterwards it is the next page's.
+    document.addEventListener('click', event => event.target.closest('a[href^="#"]') && keepPlace(event.target), true);
+    let resting;
+    addEventListener('scroll', () => {
+        clearTimeout(resting);
+        const address = location.hash;
+        resting = setTimeout(() => location.hash === address && keepPlace(), 150);
+    }, {passive: true});
     page.search.addEventListener('input', () => {
-        if (location.hash !== '#/search')
-            location.hash = '#/search';
-        else
+        const address = `#/search${toAddress({chosen: {}, order: ORDERS[0], name: page.search.value})}`;
+        // One step back for the whole search, not for every letter.
+        if (location.hash.startsWith('#/search')) {
+            history.replaceState(null, '', address);
             go();
+        } else {
+            keepPlace();
+            location.hash = address;
+        }
     });
     page.search.addEventListener('keydown', event => {
-        if (event.key === 'Enter' && location.hash === '#/search' && list.length > 0)
+        if (event.key === 'Enter' && location.hash.startsWith('#/search?') && list.length > 0)
             location.hash = `#/animal/${list[0].id}`;
     });
     element('language').addEventListener('change', async event => {

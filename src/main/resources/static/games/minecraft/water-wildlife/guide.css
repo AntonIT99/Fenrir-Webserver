@@ -92,6 +92,30 @@ footer { margin-top: auto; padding: 18px 24px 24px; border-top: 1px solid var(--
 .icon { --scale: 1.5; flex: none; width: calc(var(--size) * var(--scale) * 1px); aspect-ratio: 1; image-rendering: pixelated; background-size: calc(var(--columns) * var(--size) * var(--scale) * 1px) auto; background-position: calc(var(--column) * var(--size) * var(--scale) * -1px) calc(var(--row) * var(--size) * var(--scale) * -1px); }
 .map { display: block; image-rendering: pixelated; }
 
+.tools { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.filters { flex: 1; min-width: 0; }
+.filters summary { display: inline-block; list-style: none; padding: 8px 13px; font-size: 14px; background: #16323c; border: 1px solid #37606c; border-radius: 7px; cursor: pointer; }
+.filters summary::-webkit-details-marker { display: none; }
+.filters summary::after { content: " ▾"; }
+.filters[open] summary::after { content: " ▴"; }
+.filters summary:hover { border-color: var(--accent); }
+.sort { position: absolute; top: 0; right: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--quiet); }
+.groups { columns: 230px; column-gap: 26px; margin-top: 12px; padding: 18px 20px 4px; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; }
+.show { position: sticky; bottom: 0; padding: 12px 0; text-align: center; background: linear-gradient(transparent, var(--ground) 45%); }
+.show button { background: #1f5a5a; border-color: var(--accent); }
+.show button:disabled { opacity: .55; cursor: default; }
+fieldset { min-width: 0; margin: 0 0 18px; padding: 0; border: 0; break-inside: avoid; }
+legend { padding: 0; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
+fieldset label { display: flex; align-items: center; gap: 8px; padding: 3px 0; font-size: 14px; line-height: 1.3; cursor: pointer; }
+fieldset label.none { opacity: .45; cursor: default; }
+fieldset input { flex: none; }
+fieldset select { width: 100%; }
+.number { margin-left: auto; font-size: 12px; color: var(--quiet); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chips:empty { display: none; }
+.chip { padding: 4px 11px; font-size: 13px; border-radius: 99px; }
+.chip.clear { background: none; border-color: transparent; color: var(--quiet); text-decoration: underline; }
+
 /* ---- an animal */
 
 #animal { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 370px); }

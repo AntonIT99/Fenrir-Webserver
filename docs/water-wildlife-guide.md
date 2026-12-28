@@ -37,6 +37,16 @@ To go back to the built-in contents, turn off `sync`, delete that folder and res
 
 The page asks for every file with a stamp of all contents, so browsers keep them for a year and still see an update at once.
 
+## Filters and order
+
+`filters.js` reads from the facts of each animal what a list can be filtered by, going by the keys of their texts, such as
+`guide.waterwildlife.water.coast`. So filters need nothing extra in the contents: a new water or food shows up by itself, and a filter whose
+fact the contents do not tell is left out. Group, family and Red List status are told from version 1.2.1 of the mod on.
+
+What is chosen stands in the address, `#/region/mediterranean?water=deep_sea&active=night&sort=largest`, so it can be sent, kept as a bookmark
+and is still there on the way back. Several values of one filter mean any of them, except under "Special", where all have to apply. The number
+beside each is how many animals there would be with it. For the way back, the place in a list is kept in the browser's history.
+
 ## The contents to start with
 
 They are shown until there is a release that is not older, and if GitHub cannot be reached after a new installation. `bootJar` stops if they are
@@ -44,6 +54,9 @@ missing; the tests do not need them. Take the file of a release, or of a run of 
 unpack it into `src/main/resources/static/games/minecraft/water-wildlife/data`, in place of what is there.
 
 ## Licences
+
+Families come from the World Register of Marine Species and GBIF, the threat status from the IUCN Red List as GBIF publishes it, all under
+CC BY 4.0. The foot of the page names them as soon as the contents have these facts.
 
 The backgrounds were photographed with the texture pack LBPR Reload by 1LotS (CC BY-NC-SA 4.0) and the shader Photon by SixthSurge.
 They are under the same licence as the texture pack: name both, as the foot of the page does, and do not use them commercially.
