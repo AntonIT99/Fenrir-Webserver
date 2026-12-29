@@ -43,6 +43,10 @@ The page asks for every file with a stamp of all contents, so browsers keep them
 `guide.waterwildlife.water.coast`. So filters need nothing extra in the contents: a new water or food shows up by itself, and a filter whose
 fact the contents do not tell is left out. Group, family and Red List status are told from version 1.2.1 of the mod on.
 
+Areas, such as Lake Malawi in Africa, come with version 1.4.0. They are no texts among the facts: `subregions` in `guide.json` names those of each
+region, and each animal has those that it keeps to. One that names none of a region lives all over it, so the filter finds it in each of its areas.
+On the page of a region the map shows the areas that are chosen, and on that of an animal those that it keeps to.
+
 What is chosen stands in the address, `#/region/mediterranean?water=deep_sea&active=night&sort=largest`, so it can be sent, kept as a bookmark
 and is still there on the way back. Several values of one filter mean any of them, except under "Special", where all have to apply. The number
 beside each is how many animals there would be with it. For the way back, the place in a list is kept in the browser's history.

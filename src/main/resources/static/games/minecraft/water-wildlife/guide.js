@@ -2,14 +2,14 @@
  * The pages of the field guide in a browser. All they tell comes from data/, which tools/browser_guide.py of the mod makes: what
  * the guide in the game says is said here too, and nothing else. Only the words for using the page itself are below.
  */
-import {countsOf, fromAddress, GROUPS, matching, ordered, ORDERS, toAddress, valuesOf} from './filters.js';
+import {areasIn, countsOf, fromAddress, GROUPS, matching, ordered, ORDERS, setAreas, toAddress, valuesOf} from './filters.js';
 import {Viewer} from './viewer.js';
 
 const LANGUAGES = ['de', 'en', 'fr'];
 const OWN_TEXTS = {
     en: {
         filter: 'Filter', show: animals => `Show ${animals}`, clear: 'Clear filters', remove: 'Remove filter', sort: 'Order', any: 'Any', noMatch: 'No animal has all of this.', of: (count, all) => `${count} of ${all} animals`,
-        groups: {kin: 'Group', family: 'Family', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
+        groups: {kin: 'Group', family: 'Family', subregion: 'Area', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
         values: {size: {tiny: 'up to 10 cm', small: '10 to 30 cm', medium: '30 cm to 1 m', large: '1 to 3 m', giant: 'over 3 m'}, special: {only_here: 'native to one region only', sexes: 'male and female differ', young: 'young look different', stings: 'stings like a jellyfish', ashore: 'leaves the water', migrates: 'migrates to spawn'}},
         orders: {guide: 'As in the guide', name: 'By name', smallest: 'Smallest first', largest: 'Largest first', deepest: 'Deepest first'},
         sources: 'Families from the %1$s and %2$s, threat status from the %3$s, under %4$s.',
@@ -21,7 +21,7 @@ const OWN_TEXTS = {
     },
     de: {
         filter: 'Filter', show: animals => `${animals} zeigen`, clear: 'Filter löschen', remove: 'Filter entfernen', sort: 'Reihenfolge', any: 'Alle', noMatch: 'Auf kein Tier trifft das alles zu.', of: (count, all) => `${count} von ${all} Tieren`,
-        groups: {kin: 'Gruppe', family: 'Familie', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
+        groups: {kin: 'Gruppe', family: 'Familie', subregion: 'Gebiet', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
         values: {size: {tiny: 'bis 10 cm', small: '10 bis 30 cm', medium: '30 cm bis 1 m', large: '1 bis 3 m', giant: 'über 3 m'}, special: {only_here: 'nur in einer Region heimisch', sexes: 'Männchen und Weibchen verschieden', young: 'Jungtiere sehen anders aus', stings: 'nesselt', ashore: 'verlässt das Wasser', migrates: 'wandert zum Laichen'},
             // The guide's words follow on "Lebt in".
             water: {river: 'Flüsse', still: 'Seen', swamp: 'Sümpfe', cave: 'Höhlen', estuary: 'Mündungen', coast: 'Küste', sea: 'Hohe See', deep_sea: 'Tiefsee'}},
@@ -35,7 +35,7 @@ const OWN_TEXTS = {
     },
     fr: {
         filter: 'Filtrer', show: animals => `Afficher ${animals}`, clear: 'Effacer les filtres', remove: 'Retirer le filtre', sort: 'Ordre', any: 'Toutes', noMatch: 'Aucun animal ne réunit tout cela.', of: (count, all) => `${count} animaux sur ${all}`,
-        groups: {kin: 'Groupe', family: 'Famille', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
+        groups: {kin: 'Groupe', family: 'Famille', subregion: 'Zone', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
         values: {size: {tiny: 'jusqu’à 10 cm', small: 'de 10 à 30 cm', medium: 'de 30 cm à 1 m', large: 'de 1 à 3 m', giant: 'plus de 3 m'}, special: {only_here: 'originaire d’une seule région', sexes: 'mâle et femelle différents', young: 'jeunes d’aspect différent', stings: 'urticant', ashore: 'sort de l’eau', migrates: 'migre pour pondre'}},
         orders: {guide: 'Comme dans le guide', name: 'Par nom', smallest: 'Les plus petits d’abord', largest: 'Les plus grands d’abord', deepest: 'Les plus profonds d’abord'},
         sources: 'Familles d’après le %1$s et %2$s, statut de menace d’après la %3$s, sous %4$s.',
@@ -62,6 +62,8 @@ const GUIDE = 'guide.waterwildlife.';
 const VIEWER = GUIDE + 'viewer.';
 const NO_SCENERY = 'none';
 const MEDIUM_WIDTH = 1920;
+/** A filter with more values is a list to choose from. */
+const MOST_BOXES = 24;
 
 const element = id => document.getElementById(id);
 const page = {lists: element('lists'), animal: element('animal'), search: element('search'), notice: element('notice'), facts: element('facts')};
@@ -103,6 +105,7 @@ function told(text) {
 const capital = text => text.charAt(0).toLocaleUpperCase(language) + text.slice(1);
 const nameOf = species => said(`entity.waterwildlife.${species.id}`);
 const nameOfRealm = realm => capital(said(`${GUIDE}realm.${realm}`));
+const nameOfArea = area => capital(said(`${GUIDE}subregion.${area}`));
 const nameOfScenery = name => guide.map.includes(name) ? nameOfRealm(name) : capital(said(`${GUIDE}water.${name}`));
 const simple = text => text.normalize('NFD').replace(/\p{M}/gu, '').replace(/œ/g, 'oe').replace(/ß/g, 'ss').toLocaleLowerCase(language);
 
@@ -180,14 +183,15 @@ function icon(species) {
     return one;
 }
 
-function map(realms, label) {
-    // A picture of the land, followed by one for each region, some in a row.
+/** @param places regions or areas of them */
+function map(places, label) {
+    // A picture of the land, followed by one for each region and area, some in a row.
     const [width, height, columns] = guide.mapCell;
     const canvas = make('canvas', {className: 'map', width, height});
     canvas.setAttribute('role', 'img');
     canvas.setAttribute('aria-label', label);
     const pen = canvas.getContext('2d');
-    for (const number of [0, ...realms.map(realm => 1 + guide.map.indexOf(realm))])
+    for (const number of [0, ...places.map(place => 1 + guide.map.indexOf(place))])
         pen.drawImage(worldMap, number % columns * width, Math.floor(number / columns) * height, width, height, 0, 0, width, height);
     return canvas;
 }
@@ -226,8 +230,11 @@ function showList(title, species, path, asked, realm) {
     const count = make('p', {role: 'status'});
     const chips = make('div', {className: 'chips'});
     const animals = make('div');
+    const place = make('div', {className: 'place'});
     const {chosen} = asked;
-    const groups = GROUPS.map(group => ({group, values: valuesOf(group, species)})).filter(({group, values}) => values.length > 1 || chosen[group.id].size > 0);
+    // Animals of this region that live in others too bring the areas of those.
+    const isHere = (group, value) => group.id !== 'subregion' || !realm || guide.subregions?.[realm]?.includes(value);
+    const groups = GROUPS.map(group => ({group, values: valuesOf(group, species).filter(value => isHere(group, value))})).filter(({group, values}) => values.length > 1 || chosen[group.id].size > 0);
     const updates = [];
     const choose = (group, value, isChosen) => {
         chosen[group.id][isChosen ? 'add' : 'delete'](value);
@@ -256,6 +263,10 @@ function showList(title, species, path, asked, realm) {
                 update();
                 summary.focus();
             }}));
+        if (realm) {
+            const shown = [...chosen.subregion].filter(area => guide.subregions?.[realm]?.includes(area));
+            place.replaceChildren(map(shown.length > 0 ? shown : [realm], [title, ...shown.map(nameOfArea)].join(', ')));
+        }
         animals.replaceChildren(found.length > 0 ? cards(found) : make('p', {className: 'message', textContent: own(species.length > 0 ? 'noMatch' : 'nothing')}));
     };
 
@@ -266,7 +277,7 @@ function showList(title, species, path, asked, realm) {
     }});
     const summary = make('summary', {textContent: own('filter')});
     const panel = make('details', {className: 'filters', open: isFilterOpen, ontoggle: () => isFilterOpen = panel.open}, summary,
-        make('div', {className: 'groups'}, ...groups.map(({group, values}) => (group.isLong ? choice : boxes)(group, values, species, chosen, choose, updates))),
+        make('div', {className: 'groups'}, ...groups.map(({group, values}) => (group.isLong || values.length > MOST_BOXES ? choice : boxes)(group, values, species, chosen, choose, updates))),
         make('div', {className: 'show'}, show));
     const sort = make('select', {onchange: () => {
         asked.order = sort.value;
@@ -276,7 +287,7 @@ function showList(title, species, path, asked, realm) {
 
     page.lists.replaceChildren(
         make('a', {className: 'up', href: '#/', textContent: own('contents')}),
-        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), count), realm ? map([realm], title) : null),
+        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), count), realm ? place : null),
         ...(species.length > 1 ? [make('div', {className: 'tools'}, panel, make('label', {className: 'sort'}, make('span', {textContent: own('sort')}), sort)), chips] : []),
         animals);
     update();
@@ -427,8 +438,15 @@ function showFacts(species) {
         make('p', {className: 'latin', lang: 'la', textContent: species.latin}),
         make('p', {className: 'about', textContent: said(GUIDE + species.id)}),
         ...species.sections.map(section => make('section', {}, make('h2', {textContent: told(section.heading)}), make('ul', {}, ...section.facts.map(line)))),
-        make('section', {}, make('h2', {textContent: own('native')}), map(species.realms, species.realms.map(nameOfRealm).join(', ')),
-            make('p', {className: 'realms'}, ...species.realms.map(realm => make('a', {href: `#/region/${realm}`, textContent: nameOfRealm(realm)})))));
+        make('section', {}, make('h2', {textContent: own('native')}), map(species.realms.flatMap(realm => areasIn(species, realm).length > 0 ? areasIn(species, realm) : realm), species.realms.map(realm => [nameOfRealm(realm), ...areasIn(species, realm).map(nameOfArea)].join(', ')).join(', ')),
+            make('ul', {className: 'realms'}, ...species.realms.map(realm => home(species, realm)))));
+}
+
+/** A region that an animal lives in, with the areas that it keeps to there. */
+function home(species, realm) {
+    const link = (query, textContent) => make('a', {href: `#/region/${realm}${query}`, textContent});
+    const kept = areasIn(species, realm).map(area => link(toAddress({chosen: {subregion: new Set([area])}, order: ORDERS[0]}), nameOfArea(area)));
+    return make('li', {}, link('', nameOfRealm(realm)), ...(kept.length > 0 ? [': ', ...kept.flatMap((one, i) => i > 0 ? [', ', one] : [one])] : []));
 }
 
 /** A fact. That of the family leads to its other members. */
@@ -556,6 +574,7 @@ function listen() {
 async function begin() {
     try {
         guide = await read('data/guide.json', {cache: 'no-cache'});
+        setAreas(guide.subregions);
         [worldMap] = await Promise.all([picture('world_map.png'), speak(usualLanguage())]);
     } catch (error) {
         console.error(error);

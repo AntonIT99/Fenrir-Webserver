@@ -68,7 +68,8 @@ footer { margin-top: auto; padding: 18px 24px 24px; border-top: 1px solid var(--
 #lists h2 { margin-bottom: 12px; font-size: 15px; }
 .heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
 .heading p { color: var(--quiet); }
-.heading .map { width: min(366px, 100%); }
+.heading .place { width: min(366px, 100%); }
+.heading .map { width: 100%; }
 .up { display: inline-block; margin-bottom: 14px; font-size: 13px; color: var(--quiet); text-decoration: none; }
 .up::before { content: "← "; }
 
@@ -141,7 +142,7 @@ fieldset select { width: 100%; }
 .facts li { margin-top: 4px; }
 .facts li::first-letter { text-transform: uppercase; }
 .facts .map { width: 100%; margin-top: 10px; }
-.realms { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 10px; font-size: 13px; }
+.realms { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 10px 0 0; padding: 0; font-size: 13px; list-style: none; }
 
 @media (max-width: 900px) {
     #animal { display: block; }

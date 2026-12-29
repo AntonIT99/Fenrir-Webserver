@@ -1,10 +1,13 @@
 /*
  * Which animals a list shows, and in which order. It reads what the guide says about each of them, by the keys of its texts, so
- * the contents need nothing of their own for it. A fact that they do not tell yet has no filter.
+ * the contents need nothing of their own for it. A fact that they do not tell yet has no filter. Only the areas are no text: the contents
+ * name those of each region, and of each animal.
  */
 const GUIDE = 'guide.waterwildlife.';
 const SIZE = 'tooltip.waterwildlife.size_in_';
 const SALT = ['coast', 'sea', 'deep_sea'];
+/** Only these waters belong to an area. Caves have the animals of the whole region. */
+const INLAND = ['river', 'still', 'swamp'];
 const CLIMATES = ['frozen', 'cold', 'temperate', 'lukewarm', 'warm', 'hot'];
 /** Up to which usual length, in cm. */
 const SIZES = [['tiny', 10], ['small', 30], ['medium', 100], ['large', 300], ['giant', Infinity]];
@@ -16,6 +19,7 @@ const SIZES = [['tiny', 10], ['small', 30], ['medium', 100], ['large', 300], ['g
 export const GROUPS = [
     {id: 'kin'},
     {id: 'family', isLong: true},
+    {id: 'subregion'},
     {id: 'water', order: ['river', 'still', 'swamp', 'cave', 'estuary', 'coast', 'sea', 'deep_sea']},
     {id: 'size', order: SIZES.map(([name]) => name)},
     {id: 'red_list', order: ['least_concern', 'near_threatened', 'vulnerable', 'endangered', 'critically_endangered', 'extinct_in_the_wild', 'data_deficient', 'not_evaluated']},
@@ -29,6 +33,18 @@ export const GROUPS = [
 export const ORDERS = ['guide', 'name', 'smallest', 'largest', 'deepest'];
 
 const read = new Map();
+/** The areas of each region that has some, by its name. */
+let areas = {};
+
+/** Has to be told before anything else is asked for. Contents from before there were areas have none. */
+export function setAreas(subregions = {}) {
+    areas = subregions;
+    GROUPS.find(({id}) => id === 'subregion').order = Object.values(areas).flat();
+    read.clear();
+}
+
+/** The areas of a region that an animal keeps to. None means that it lives all over the region. */
+export const areasIn = (species, realm) => (areas[realm] ?? []).filter(area => species.subregions?.includes(area));
 
 /** What is known of an animal: the values of each group, its usual length in cm and the greatest depth in m, if published. */
 export function factsOf(species) {
@@ -73,6 +89,12 @@ function readFacts(species) {
     const ends = [...facts.climate].map(one => CLIMATES.indexOf(one)).filter(at => at >= 0);
     const isSalt = SALT.some(water => facts.water.has(water));
     CLIMATES.slice(Math.min(...ends), Math.max(...ends) + 1).filter(one => isSalt || one !== 'lukewarm').forEach(one => facts.climate.add(one));
+    // An animal that lives all over a region is found in each of its areas.
+    if (INLAND.some(water => facts.water.has(water)))
+        for (const realm of species.realms) {
+            const kept = areasIn(species, realm);
+            (kept.length > 0 ? kept : areas[realm] ?? []).forEach(area => facts.subregion.add(area));
+        }
     if (facts.length)
         facts.size.add(SIZES.find(([, most]) => facts.length <= most)[0]);
     if (species.realms.length === 1)
