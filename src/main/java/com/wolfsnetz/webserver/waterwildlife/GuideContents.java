@@ -2,11 +2,9 @@ package com.wolfsnetz.webserver.waterwildlife;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.core.io.FileSystemResource;
 import org.springframework.core.io.Resource;
-import org.springframework.stereotype.Component;
 import org.springframework.util.FileSystemUtils;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
@@ -26,19 +24,17 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
 /**
- * The contents of the field guide that are shown: those of a release that {@link GuideSync} has fetched, or those that this
+ * The contents that are shown of one volume of the field guide: those of a release that {@link GuideSync} has fetched, or those that this
  * server was built with, as long as they are newer.
  *
  * <p>Each release has a folder of its own, named by its checksum. The file {@code current} names the one that is shown, so a
  * restart in the middle of an installation does no harm.
  */
-@Component
 public class GuideContents
 {
     /** What the page can read. Raised together with FORMAT in tools/browser_guide.py of the mod. */
     static final int FORMAT = 1;
 
-    static final String BUILT_IN = "static/games/minecraft/water-wildlife/data/";
     private static final Logger LOGGER = LoggerFactory.getLogger(GuideContents.class);
     private static final String GUIDE = "guide.json";
     private static final String CURRENT = "current";
@@ -50,25 +46,31 @@ public class GuideContents
     private record Contents(Resource location, Version version, String checksum) {}
 
     private final ObjectMapper objectMapper = new ObjectMapper();
+    private final GuideVolume volume;
     private final Path folder;
     /** Null if this server was built without any and none are installed. */
     private volatile Contents shown;
 
-    @Autowired
-    public GuideContents(GuideProperties properties)
+    GuideContents(GuideProperties properties, GuideVolume volume)
     {
-        this(properties, new ClassPathResource(BUILT_IN));
+        this(properties, volume, new ClassPathResource(volume.builtIn()));
     }
 
-    GuideContents(GuideProperties properties, Resource builtIn)
+    GuideContents(GuideProperties properties, GuideVolume volume, Resource builtIn)
     {
-        folder = properties.folder().toAbsolutePath().normalize();
+        this.volume = volume;
+        folder = volume.folder(properties);
         shown = builtIn(builtIn);
         Contents installed = installed();
         if (installed != null && isWanted(installed.version()))
             shown = installed;
         if (shown != null)
-            LOGGER.info("Water Wildlife field guide {} is shown, {}", shown.version(), shown.checksum() == null ? "as built in" : "from its release");
+            LOGGER.info("Water Wildlife field guide {} {} is shown, {}", volume, shown.version(), shown.checksum() == null ? "as built in" : "from its release");
+    }
+
+    GuideVolume volume()
+    {
+        return volume;
     }
 
     /** Where the files are now. Null if there are none. */
@@ -116,7 +118,7 @@ public class GuideContents
             Contents before = shown;
             shown = new Contents(location(target), version, checksum);
             deleteAllBut(before == null || before.checksum() == null ? Set.of(checksum) : Set.of(checksum, before.checksum()));
-            LOGGER.info("Water Wildlife field guide {} is installed and shown", version);
+            LOGGER.info("Water Wildlife field guide {} {} is installed and shown", volume, version);
         }
         finally {
             FileSystemUtils.deleteRecursively(unpacked);
@@ -134,7 +136,7 @@ public class GuideContents
             }
         }
         catch (IOException | RuntimeException e) {
-            LOGGER.error("The built-in Water Wildlife field guide is not readable", e);
+            LOGGER.error("The built-in Water Wildlife field guide {} is not readable", volume, e);
             return null;
         }
     }
@@ -153,7 +155,7 @@ public class GuideContents
         }
         catch (IOException | RuntimeException e) {
             // It is fetched again.
-            LOGGER.warn("The installed Water Wildlife field guide is not usable: {}", e.toString());
+            LOGGER.warn("The installed Water Wildlife field guide {} is not usable: {}", volume, e.toString());
             return null;
         }
     }
@@ -204,7 +206,9 @@ public class GuideContents
             throw new IOException("The page cannot read format " + guide.path("format"));
         if (guide.path("species").isEmpty() || guide.path("realms").isEmpty() || guide.path("stamp").asString("").isEmpty())
             throw new IOException(GUIDE + " is not complete");
-        require(contents, "world_map.png");
+        // A volume of the past has a timeline instead.
+        if (guide.has("map"))
+            require(contents, "world_map.png");
         require(contents, "icons.webp");
         for (String language : LANGUAGES)
             require(contents, "lang/" + language + ".json");

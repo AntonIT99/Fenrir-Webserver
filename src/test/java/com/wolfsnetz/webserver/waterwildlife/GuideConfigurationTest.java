@@ -14,12 +14,16 @@ import org.springframework.web.context.WebApplicationContext;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
 import java.util.Map;
 
 import static org.hamcrest.Matchers.containsString;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.head;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.forwardedUrl;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.redirectedUrl;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @SpringBootTest(properties = {
@@ -38,7 +42,7 @@ class GuideConfigurationTest
     @Autowired
     private WebApplicationContext context;
     @Autowired
-    private GuideContents contents;
+    private List<GuideContents> volumes;
     private MockMvc mvc;
 
     @DynamicPropertySource
@@ -59,9 +63,10 @@ class GuideConfigurationTest
     @Test
     void showsAnUpdateWithoutARestart() throws Exception
     {
-        install("1000.0.0", "first");
+        GuideContents contents = volume(GuideVolume.TODAY);
+        install(contents, "1000.0.0", "first");
         mvc.perform(get(DATA + "models/perch.json")).andExpect(status().isOk()).andExpect(content().string("first")).andExpect(header().string("Cache-Control", containsString("immutable")));
-        install("1000.1.0", "second");
+        install(contents, "1000.1.0", "second");
         mvc.perform(get(DATA + "models/perch.json")).andExpect(content().string("second"));
         mvc.perform(get(DATA + "models/perch.json").header("Accept-Encoding", "gzip")).andExpect(header().string("Content-Encoding", "gzip")).andExpect(content().string("second, compressed"));
         mvc.perform(get(DATA + "guide.json")).andExpect(content().string(containsString("1000.1.0"))).andExpect(header().string("Cache-Control", "no-cache"));
@@ -69,12 +74,31 @@ class GuideConfigurationTest
         mvc.perform(get(DATA + "models/none.json")).andExpect(status().isNotFound());
     }
 
-    private void install(String version, String model) throws IOException
+    /** Its first release opens the page about the past, which is the same as that of today. */
+    @Test
+    void hasNoPageAboutThePastBeforeThereAreContents() throws Exception
+    {
+        String page = "/games/minecraft/water-wildlife/prehistoric/";
+        mvc.perform(get(page)).andExpect(status().isNotFound());
+        mvc.perform(head(page + "data/guide.json")).andExpect(status().isNotFound());
+        install(volume(GuideVolume.PREHISTORIC), "0.1.0", "ancient");
+        mvc.perform(get(page)).andExpect(status().isOk()).andExpect(forwardedUrl("/games/minecraft/water-wildlife/index.html"));
+        mvc.perform(get("/games/minecraft/water-wildlife/prehistoric")).andExpect(redirectedUrl(page));
+        mvc.perform(head(page + "data/guide.json")).andExpect(status().isOk()).andExpect(header().string("Cache-Control", "no-cache"));
+        mvc.perform(get(page + "data/models/perch.json")).andExpect(content().string("ancient"));
+    }
+
+    private GuideContents volume(GuideVolume wanted)
+    {
+        return volumes.stream().filter(one -> one.volume() == wanted).findAny().orElseThrow();
+    }
+
+    private void install(GuideContents volume, String version, String model) throws IOException
     {
         Map<String, String> files = GuideSyncTest.contents(version, "europe");
         files.put("models/perch.json", model);
         files.put("models/perch.json.gz", model + ", compressed");
         byte[] archive = GuideSyncTest.archive(files);
-        contents.install(Files.write(folder.resolve("archive.zip"), archive), GuideSyncTest.checksum(archive));
+        volume.install(Files.write(folder.resolve("archive.zip"), archive), GuideSyncTest.checksum(archive));
     }
 }

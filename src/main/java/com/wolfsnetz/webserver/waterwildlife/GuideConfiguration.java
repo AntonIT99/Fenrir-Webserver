@@ -1,6 +1,7 @@
 package com.wolfsnetz.webserver.waterwildlife;
 
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.core.io.Resource;
 import org.springframework.http.CacheControl;
@@ -12,6 +13,7 @@ import org.springframework.web.servlet.resource.PathResourceResolver;
 
 import java.io.IOException;
 import java.time.Duration;
+import java.util.List;
 
 /**
  * Serves the contents of the Water Wildlife field guide, which are large and rarely change.
@@ -24,36 +26,57 @@ import java.time.Duration;
 @EnableConfigurationProperties(GuideProperties.class)
 public class GuideConfiguration implements WebMvcConfigurer
 {
-    private static final String DATA = "/games/minecraft/water-wildlife/data/";
+    private final List<GuideContents> volumes;
 
-    private final GuideContents contents;
-
-    public GuideConfiguration(GuideContents contents)
+    public GuideConfiguration(List<GuideContents> volumes)
     {
-        this.contents = contents;
+        this.volumes = volumes;
+    }
+
+    // Static, because this class needs them itself.
+    @Bean
+    static GuideContents guideOfToday(GuideProperties properties)
+    {
+        return new GuideContents(properties, GuideVolume.TODAY);
+    }
+
+    @Bean
+    static GuideContents guideOfThePast(GuideProperties properties)
+    {
+        return new GuideContents(properties, GuideVolume.PREHISTORIC);
     }
 
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry)
     {
-        register(registry, DATA + "**", CacheControl.maxAge(Duration.ofDays(365)).cachePublic().immutable());
-        register(registry, DATA + "guide.json*", CacheControl.noCache());
+        for (GuideContents contents : volumes) {
+            register(registry, contents, "**", CacheControl.maxAge(Duration.ofDays(365)).cachePublic().immutable());
+            register(registry, contents, "guide.json*", CacheControl.noCache());
+        }
     }
 
-    private void register(ResourceHandlerRegistry registry, String pattern, CacheControl cacheControl)
+    private static void register(ResourceHandlerRegistry registry, GuideContents contents, String files, CacheControl cacheControl)
     {
-        registry.addResourceHandler(pattern)
-            .addResourceLocations("classpath:/" + GuideContents.BUILT_IN)
+        GuideVolume volume = contents.volume();
+        registry.addResourceHandler(volume.data() + files)
+            .addResourceLocations("classpath:/" + volume.builtIn())
             .setCacheControl(cacheControl)
             // Nothing found may be remembered: after an update the same name is another file.
             .resourceChain(false)
             .addResolver(new EncodedResourceResolver())
-            .addResolver(new ShownResolver());
+            .addResolver(new ShownResolver(contents));
     }
 
     /** Looks in the contents that are shown now, instead of in a fixed place. */
-    private class ShownResolver extends PathResourceResolver
+    private static class ShownResolver extends PathResourceResolver
     {
+        private final GuideContents contents;
+
+        ShownResolver(GuideContents contents)
+        {
+            this.contents = contents;
+        }
+
         @Override
         protected Resource getResource(String path, Resource builtIn) throws IOException
         {

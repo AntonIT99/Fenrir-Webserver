@@ -2,47 +2,50 @@
  * The pages of the field guide in a browser. All they tell comes from data/, which tools/browser_guide.py of the mod makes: what
  * the guide in the game says is said here too, and nothing else. Only the words for using the page itself are below.
  */
-import {areasIn, countsOf, fromAddress, GROUPS, matching, ordered, ORDERS, setAreas, toAddress, valuesOf} from './filters.js';
+import {areasIn, countsOf, fromAddress, GROUPS, matching, ordered, ORDERS, setAreas, setPeriods, toAddress, valuesOf} from './filters.js';
 import {Viewer} from './viewer.js';
 
 const LANGUAGES = ['de', 'en', 'fr'];
 const OWN_TEXTS = {
     en: {
         filter: 'Filter', show: animals => `Show ${animals}`, clear: 'Clear filters', remove: 'Remove filter', sort: 'Order', any: 'Any', noMatch: 'No animal has all of this.', of: (count, all) => `${count} of ${all} animals`,
-        groups: {kin: 'Group', family: 'Family', subregion: 'Area', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
-        values: {size: {tiny: 'up to 10 cm', small: '10 to 30 cm', medium: '30 cm to 1 m', large: '1 to 3 m', giant: 'over 3 m'}, special: {only_here: 'native to one region only', sexes: 'male and female differ', young: 'young look different', stings: 'stings like a jellyfish', ashore: 'leaves the water', migrates: 'migrates to spawn'}},
+        groups: {kin: 'Group', family: 'Family', subregion: 'Area', period: 'Period', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
+        values: {size: {tiny: 'up to 10 cm', small: '10 to 30 cm', medium: '30 cm to 1 m', large: '1 to 3 m', giant: 'over 3 m'}, special: {only_here: 'native to one region only', only_then: 'from one period only', sexes: 'male and female differ', young: 'young look different', stings: 'stings like a jellyfish', ashore: 'leaves the water', migrates: 'migrates to spawn'}},
         orders: {guide: 'As in the guide', name: 'By name', smallest: 'Smallest first', largest: 'Largest first', deepest: 'Deepest first'},
         sources: 'Families from the %1$s and %2$s, threat status from the %3$s, under %4$s.',
-        language: 'Language', search: 'Search', find: 'Name of an animal', fullscreen: 'Full screen', all: 'All animals', found: 'Found', nothing: 'No animal has this name.', contents: 'All regions',
+        pastSources: 'Families of the extinct animals mostly from the %1$s, those of the living guests from the %2$s and %3$s, their threat status from the %4$s, all under %5$s.',
+        language: 'Language', search: 'Search', find: 'Name of an animal', fullscreen: 'Full screen', all: 'All animals', past: 'Prehistoric waters', today: 'Waters of today', found: 'Found', nothing: 'No animal has this name.', contents: 'All regions', periods: 'All periods', lived: 'When it lived',
         previous: 'Previous', next: 'Next', reset: 'Reset', loading: 'Loading …', failed: 'This could not be loaded. Please try again later.', noWebGl: 'This browser cannot show the animals, because WebGL is not available.',
         animals: count => count === 1 ? '1 animal' : `${count} animals`, native: 'Native to',
-        touch: 'Drag to turn, two fingers to zoom and move', made: 'This is the field guide of the mod Water Wildlife %s.',
+        touch: 'Drag to turn, two fingers to zoom and move', made: 'This is the field guide of the mod %1$s %2$s.',
         credits: 'Backgrounds photographed in Minecraft with the texture pack %1$s by 1LotS and the shader %2$s by SixthSurge, under %3$s.', official: 'Not an official Minecraft product.'
     },
     de: {
         filter: 'Filter', show: animals => `${animals} zeigen`, clear: 'Filter löschen', remove: 'Filter entfernen', sort: 'Reihenfolge', any: 'Alle', noMatch: 'Auf kein Tier trifft das alles zu.', of: (count, all) => `${count} von ${all} Tieren`,
-        groups: {kin: 'Gruppe', family: 'Familie', subregion: 'Gebiet', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
-        values: {size: {tiny: 'bis 10 cm', small: '10 bis 30 cm', medium: '30 cm bis 1 m', large: '1 bis 3 m', giant: 'über 3 m'}, special: {only_here: 'nur in einer Region heimisch', sexes: 'Männchen und Weibchen verschieden', young: 'Jungtiere sehen anders aus', stings: 'nesselt', ashore: 'verlässt das Wasser', migrates: 'wandert zum Laichen'},
+        groups: {kin: 'Gruppe', family: 'Familie', subregion: 'Gebiet', period: 'Zeitalter', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
+        values: {size: {tiny: 'bis 10 cm', small: '10 bis 30 cm', medium: '30 cm bis 1 m', large: '1 bis 3 m', giant: 'über 3 m'}, special: {only_here: 'nur in einer Region heimisch', only_then: 'nur aus einem Zeitalter', sexes: 'Männchen und Weibchen verschieden', young: 'Jungtiere sehen anders aus', stings: 'nesselt', ashore: 'verlässt das Wasser', migrates: 'wandert zum Laichen'},
             // The guide's words follow on "Lebt in".
             water: {river: 'Flüsse', still: 'Seen', swamp: 'Sümpfe', cave: 'Höhlen', estuary: 'Mündungen', coast: 'Küste', sea: 'Hohe See', deep_sea: 'Tiefsee'}},
         orders: {guide: 'Wie im Naturführer', name: 'Nach Namen', smallest: 'Kleinste zuerst', largest: 'Größte zuerst', deepest: 'Tiefste zuerst'},
         sources: 'Familien aus dem %1$s und von %2$s, Gefährdung aus der %3$s, unter %4$s.',
-        language: 'Sprache', search: 'Suche', find: 'Name eines Tieres', fullscreen: 'Vollbild', all: 'Alle Tiere', found: 'Gefunden', nothing: 'Kein Tier heißt so.', contents: 'Alle Regionen',
+        pastSources: 'Familien der ausgestorbenen Tiere meist aus der %1$s, die der lebenden Gäste aus dem %2$s und von %3$s, ihre Gefährdung aus der %4$s, alle unter %5$s.',
+        language: 'Sprache', search: 'Suche', find: 'Name eines Tieres', fullscreen: 'Vollbild', all: 'Alle Tiere', past: 'Urzeitliche Gewässer', today: 'Heutige Gewässer', found: 'Gefunden', nothing: 'Kein Tier heißt so.', contents: 'Alle Regionen', periods: 'Alle Zeitalter', lived: 'Wann es lebte',
         previous: 'Voriges', next: 'Nächstes', reset: 'Zurücksetzen', loading: 'Lädt …', failed: 'Das konnte nicht geladen werden. Bitte später noch einmal versuchen.', noWebGl: 'Dieser Browser kann die Tiere nicht zeigen, weil WebGL fehlt.',
         animals: count => count === 1 ? '1 Tier' : `${count} Tiere`, native: 'Heimisch in',
-        touch: 'Ziehen zum Drehen, zwei Finger zum Vergrößern und Verschieben', made: 'Das ist der Naturführer der Mod Water Wildlife %s.',
+        touch: 'Ziehen zum Drehen, zwei Finger zum Vergrößern und Verschieben', made: 'Das ist der Naturführer der Mod %1$s %2$s.',
         credits: 'Hintergründe in Minecraft fotografiert mit dem Texturenpaket %1$s von 1LotS und dem Shader %2$s von SixthSurge, unter %3$s.', official: 'Kein offizielles Minecraft-Produkt.'
     },
     fr: {
         filter: 'Filtrer', show: animals => `Afficher ${animals}`, clear: 'Effacer les filtres', remove: 'Retirer le filtre', sort: 'Ordre', any: 'Toutes', noMatch: 'Aucun animal ne réunit tout cela.', of: (count, all) => `${count} animaux sur ${all}`,
-        groups: {kin: 'Groupe', family: 'Famille', subregion: 'Zone', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
-        values: {size: {tiny: 'jusqu’à 10 cm', small: 'de 10 à 30 cm', medium: 'de 30 cm à 1 m', large: 'de 1 à 3 m', giant: 'plus de 3 m'}, special: {only_here: 'originaire d’une seule région', sexes: 'mâle et femelle différents', young: 'jeunes d’aspect différent', stings: 'urticant', ashore: 'sort de l’eau', migrates: 'migre pour pondre'}},
+        groups: {kin: 'Groupe', family: 'Famille', subregion: 'Zone', period: 'Période', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
+        values: {size: {tiny: 'jusqu’à 10 cm', small: 'de 10 à 30 cm', medium: 'de 30 cm à 1 m', large: 'de 1 à 3 m', giant: 'plus de 3 m'}, special: {only_here: 'originaire d’une seule région', only_then: 'd’une seule période', sexes: 'mâle et femelle différents', young: 'jeunes d’aspect différent', stings: 'urticant', ashore: 'sort de l’eau', migrates: 'migre pour pondre'}},
         orders: {guide: 'Comme dans le guide', name: 'Par nom', smallest: 'Les plus petits d’abord', largest: 'Les plus grands d’abord', deepest: 'Les plus profonds d’abord'},
         sources: 'Familles d’après le %1$s et %2$s, statut de menace d’après la %3$s, sous %4$s.',
-        language: 'Langue', search: 'Recherche', find: 'Nom d’un animal', fullscreen: 'Plein écran', all: 'Tous les animaux', found: 'Trouvés', nothing: 'Aucun animal ne porte ce nom.', contents: 'Toutes les régions',
+        pastSources: 'Familles des animaux éteints surtout d’après la %1$s, celles des invités actuels d’après le %2$s et %3$s, leur statut de menace d’après la %4$s, le tout sous %5$s.',
+        language: 'Langue', search: 'Recherche', find: 'Nom d’un animal', fullscreen: 'Plein écran', all: 'Tous les animaux', past: 'Eaux préhistoriques', today: 'Eaux d’aujourd’hui', found: 'Trouvés', nothing: 'Aucun animal ne porte ce nom.', contents: 'Toutes les régions', periods: 'Toutes les périodes', lived: 'Quand il a vécu',
         previous: 'Précédent', next: 'Suivant', reset: 'Réinitialiser', loading: 'Chargement …', failed: 'Le chargement a échoué. Veuillez réessayer plus tard.', noWebGl: 'Ce navigateur ne peut pas montrer les animaux, car WebGL n’est pas disponible.',
         animals: count => count < 2 ? `${count} animal` : `${count} animaux`, native: 'Originaire de',
-        touch: 'Glisser pour tourner, deux doigts pour zoomer et déplacer', made: 'Voici le guide naturaliste du mod Water Wildlife %s.',
+        touch: 'Glisser pour tourner, deux doigts pour zoomer et déplacer', made: 'Voici le guide naturaliste du mod %1$s %2$s.',
         credits: 'Arrière-plans photographiés dans Minecraft avec le pack de textures %1$s de 1LotS et le shader %2$s de SixthSurge, sous %3$s.', official: 'Ce n’est pas un produit officiel Minecraft.'
     }
 };
@@ -57,8 +60,15 @@ const SOURCES = [
     ['IUCN Red List', 'https://doi.org/10.48580/d4775'],
     ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/']
 ];
+const PALEOBIOLOGY = ['Paleobiology Database', 'https://paleobiodb.org'];
 const MOD = 'https://github.com/AntonIT99/Water-Wildlife-Mod';
+const NAMES = {waterwildlife: 'Water Wildlife', waterwildlife_prehistoric: 'Prehistoric Water Wildlife'};
 const GUIDE = 'guide.waterwildlife.';
+/** The volume about the past, with periods in place of regions. Both volumes have this page, each at its own address. */
+const PAST = 'waterwildlife_prehistoric';
+const PAST_GUIDE = `guide.${PAST}.`;
+const HOME = new URL('.', import.meta.url);
+const PAST_HOME = new URL('prehistoric/', HOME);
 const VIEWER = GUIDE + 'viewer.';
 const NO_SCENERY = 'none';
 const MEDIUM_WIDTH = 1920;
@@ -78,6 +88,8 @@ let list;
 /** The address of that list, and its title. */
 let origin;
 let isFilterOpen = false;
+/** The address of the volume that this one is not, or null. */
+let otherVolume;
 /** What the address asked for last, for what was asked for earlier may still arrive after it. */
 let asked = 0;
 
@@ -103,10 +115,18 @@ function told(text) {
 }
 
 const capital = text => text.charAt(0).toLocaleUpperCase(language) + text.slice(1);
-const nameOf = species => said(`entity.waterwildlife.${species.id}`);
-const nameOfRealm = realm => capital(said(`${GUIDE}realm.${realm}`));
+const isPast = () => guide.mod === PAST;
+/** Contents from before there were several volumes do not say whose they are. */
+const nameOfMod = () => NAMES[guide.mod ?? 'waterwildlife'];
+const nameOf = species => said(`entity.${species.mod ?? 'waterwildlife'}.${species.id}`);
+/** Most extinct animals have none besides the Latin one, which need not stand there twice. */
+const hasOwnName = species => nameOf(species) !== species.latin;
+/** Of a region, or of a period, which takes its place in the past. */
+const nameOfRealm = realm => capital(said(isPast() ? `dimension.${PAST}.${realm}` : `${GUIDE}realm.${realm}`));
+/** The title of a period has it behind a comma. */
+const ageOf = period => capital(said(`period.${PAST}.${period}`).replace(/^[^,]*,\s*/, ''));
 const nameOfArea = area => capital(said(`${GUIDE}subregion.${area}`));
-const nameOfScenery = name => guide.map.includes(name) ? nameOfRealm(name) : capital(said(`${GUIDE}water.${name}`));
+const nameOfScenery = name => isPast() || guide.map.includes(name) ? nameOfRealm(name) : capital(said(`${GUIDE}water.${name}`));
 const simple = text => text.normalize('NFD').replace(/\p{M}/gu, '').replace(/œ/g, 'oe').replace(/ß/g, 'ss').toLocaleLowerCase(language);
 
 /* ---- loading */
@@ -132,7 +152,8 @@ async function speak(wanted) {
     language = wanted;
     document.documentElement.lang = wanted;
     element('language').value = wanted;
-    element('book').textContent = said('item.waterwildlife.field_guide');
+    element('mod').textContent = nameOfMod();
+    element('book').textContent = isPast() ? `${said('item.waterwildlife.field_guide')}: ${said(PAST_GUIDE + 'volume')}` : said('item.waterwildlife.field_guide');
     page.search.placeholder = own('find');
     for (const one of document.querySelectorAll('[data-text]'))
         one.textContent = own(one.dataset.text) ?? said(VIEWER + one.dataset.text);
@@ -196,9 +217,20 @@ function map(places, label) {
     return canvas;
 }
 
+/** All periods from the oldest on, each leading to its chapter. Those given stand out. */
+function timeline(periods) {
+    return make('ol', {className: 'timeline'}, ...guide.realms.map(period => {
+        const isLived = periods.includes(period);
+        const link = make('a', {href: `#/region/${period}`, title: `${nameOfRealm(period)}, ${ageOf(period)}`, className: isLived ? 'lived' : ''}, make('span', {className: 'hidden', textContent: nameOfRealm(period)}));
+        if (isLived)
+            link.style.backgroundImage = `url("${address(`sceneries/${period}-small.webp`)}")`;
+        return make('li', {}, link);
+    }));
+}
+
 function cards(species) {
     return make('ul', {className: 'cards'}, ...species.map(one => make('li', {}, make('a', {href: `#/animal/${one.id}`}, icon(one),
-        make('span', {className: 'names'}, make('strong', {textContent: nameOf(one)}), make('em', {textContent: one.latin, lang: 'la'}))))));
+        make('span', {className: 'names'}, make('strong', {textContent: nameOf(one)}), hasOwnName(one) ? make('em', {textContent: one.latin, lang: 'la'}) : null)))));
 }
 
 /* ---- the lists */
@@ -208,17 +240,27 @@ const nativesOf = realm => guide.species.filter(species => species.realms.includ
 function showContents() {
     list = guide.species;
     origin = null;
-    const chapter = (title, realms) => make('section', {}, make('h2', {textContent: said(GUIDE + title)}), make('ul', {className: 'regions'}, ...realms.map(region)));
+    const chapter = (title, realms) => make('section', {}, make('h2', {textContent: said(title)}), make('ul', {className: isPast() ? 'regions periods' : 'regions'}, ...realms.map(region)));
+    const half = guide.realms.length / 2;
+    const volumes = make('div', {className: 'volumes'}, make('a', {className: 'button', href: '#/all', textContent: `${own('all')} (${guide.species.length})`}));
     page.lists.replaceChildren(
-        make('div', {className: 'heading'}, make('h1', {textContent: said('item.waterwildlife.field_guide')}), make('a', {className: 'button', href: '#/all', textContent: `${own('all')} (${guide.species.length})`})),
-        chapter('fresh_water', guide.realms.filter(realm => !guide.seas.includes(realm))),
-        chapter('salt_water', guide.seas));
-    open(page.lists, 'Water Wildlife');
+        make('div', {className: 'heading'}, make('h1', {textContent: said(isPast() ? PAST_GUIDE + 'volume' : 'item.waterwildlife.field_guide')}), volumes),
+        ...(isPast() ? [
+            make('p', {className: 'about', textContent: said(PAST_GUIDE + 'guesses')}),
+            chapter(PAST_GUIDE + 'early_periods', guide.realms.slice(0, half)),
+            chapter(PAST_GUIDE + 'later_periods', guide.realms.slice(half))
+        ] : [
+            chapter(GUIDE + 'fresh_water', guide.realms.filter(realm => !guide.seas.includes(realm))),
+            chapter(GUIDE + 'salt_water', guide.seas)
+        ]));
+    open(page.lists, nameOfMod());
+    otherVolume.then(there => there && volumes.append(make('a', {className: 'button', href: there, textContent: own(isPast() ? 'today' : 'past')})));
 }
 
 function region(realm) {
     const image = make('img', {src: address(`sceneries/${realm}-small.webp`), alt: '', loading: 'lazy', width: 480, height: 270});
-    return make('li', {}, make('a', {href: `#/region/${realm}`}, image, make('strong', {textContent: nameOfRealm(realm)}), make('span', {textContent: own('animals')(nativesOf(realm).length)})));
+    return make('li', {}, make('a', {href: `#/region/${realm}`}, image, make('strong', {textContent: nameOfRealm(realm)}),
+        isPast() ? make('span', {textContent: ageOf(realm)}) : null, make('span', {textContent: own('animals')(nativesOf(realm).length)})));
 }
 
 /**
@@ -233,7 +275,7 @@ function showList(title, species, path, asked, realm) {
     const place = make('div', {className: 'place'});
     const {chosen} = asked;
     // Animals of this region that live in others too bring the areas of those.
-    const isHere = (group, value) => group.id !== 'subregion' || !realm || guide.subregions?.[realm]?.includes(value);
+    const isHere = (group, value) => !realm || (group.id === 'period' ? value !== realm : group.id !== 'subregion' || guide.subregions?.[realm]?.includes(value));
     const groups = GROUPS.map(group => ({group, values: valuesOf(group, species).filter(value => isHere(group, value))})).filter(({group, values}) => values.length > 1 || chosen[group.id].size > 0);
     const updates = [];
     const choose = (group, value, isChosen) => {
@@ -263,7 +305,9 @@ function showList(title, species, path, asked, realm) {
                 update();
                 summary.focus();
             }}));
-        if (realm) {
+        if (realm && isPast())
+            place.replaceChildren(timeline([realm]));
+        else if (realm) {
             const shown = [...chosen.subregion].filter(area => guide.subregions?.[realm]?.includes(area));
             place.replaceChildren(map(shown.length > 0 ? shown : [realm], [title, ...shown.map(nameOfArea)].join(', ')));
         }
@@ -286,15 +330,22 @@ function showList(title, species, path, asked, realm) {
     sort.value = asked.order;
 
     page.lists.replaceChildren(
-        make('a', {className: 'up', href: '#/', textContent: own('contents')}),
-        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), count), realm ? place : null),
+        make('a', {className: 'up', href: '#/', textContent: own(isPast() ? 'periods' : 'contents')}),
+        make('div', {className: 'heading'}, make('div', {}, make('h1', {textContent: title}), ...(realm && isPast() ? [make('p', {textContent: ageOf(realm)}), make('p', {className: 'about', textContent: said(`${PAST_GUIDE}period.${realm}`)})] : []), count), realm ? place : null),
         ...(species.length > 1 ? [make('div', {className: 'tools'}, panel, make('label', {className: 'sort'}, make('span', {textContent: own('sort')}), sort)), chips] : []),
         animals);
     update();
     open(page.lists, title);
 }
 
-const nameOfValue = (group, value) => group.id === 'family' ? value : capital(own('values')[group.id]?.[value] ?? said(`${GUIDE}${group.id}.${value}`));
+function nameOfValue({id}, value) {
+    if (id === 'family')
+        return value;
+    if (id === 'period')
+        return nameOfRealm(value);
+    const key = `${id}.${value}`;
+    return capital(own('values')[id]?.[isPast() && value === 'only_here' ? 'only_then' : value] ?? said(GUIDE + key in texts ? GUIDE + key : PAST_GUIDE + key));
+}
 
 /** A group of filters, with a box to tick for each value. */
 function boxes(group, values, species, chosen, choose, updates) {
@@ -344,7 +395,7 @@ function named(wanted) {
 function open(part, title) {
     page.lists.hidden = part !== page.lists;
     page.animal.hidden = part !== page.animal;
-    document.title = title === 'Water Wildlife' ? title : `${title} – Water Wildlife`;
+    document.title = title === nameOfMod() ? title : `${title} – ${nameOfMod()}`;
 }
 
 /* ---- an animal */
@@ -435,18 +486,20 @@ function showFacts(species) {
         ...(origin ? [make('a', {className: 'up', href: origin.address, textContent: origin.title})] : []),
         make('nav', {}, neighbour(-1, `← ${own('previous')}`), neighbour(1, `${own('next')} →`)),
         make('h1', {textContent: nameOf(species)}),
-        make('p', {className: 'latin', lang: 'la', textContent: species.latin}),
-        make('p', {className: 'about', textContent: said(GUIDE + species.id)}),
+        hasOwnName(species) ? make('p', {className: 'latin', lang: 'la', textContent: species.latin}) : '',
+        make('p', {className: 'about', textContent: [`guide.${species.mod ?? 'waterwildlife'}.${species.id}`, ...(species.more ?? [])].map(key => said(key)).join(' ')}),
         ...species.sections.map(section => make('section', {}, make('h2', {textContent: told(section.heading)}), make('ul', {}, ...section.facts.map(line)))),
-        make('section', {}, make('h2', {textContent: own('native')}), map(species.realms.flatMap(realm => areasIn(species, realm).length > 0 ? areasIn(species, realm) : realm), species.realms.map(realm => [nameOfRealm(realm), ...areasIn(species, realm).map(nameOfArea)].join(', ')).join(', ')),
+        species.note ? make('p', {className: 'note', textContent: told(species.note)}) : '',
+        isPast() ? make('section', {}, make('h2', {textContent: own('lived')}), timeline(species.realms), make('ul', {className: 'realms'}, ...species.realms.map(period => home(species, period))))
+            : make('section', {}, make('h2', {textContent: own('native')}), map(species.realms.flatMap(realm => areasIn(species, realm).length > 0 ? areasIn(species, realm) : realm), species.realms.map(realm => [nameOfRealm(realm), ...areasIn(species, realm).map(nameOfArea)].join(', ')).join(', ')),
             make('ul', {className: 'realms'}, ...species.realms.map(realm => home(species, realm)))));
 }
 
-/** A region that an animal lives in, with the areas that it keeps to there. */
+/** A region that an animal lives in, with the areas that it keeps to there, or a period with its age. */
 function home(species, realm) {
     const link = (query, textContent) => make('a', {href: `#/region/${realm}${query}`, textContent});
     const kept = areasIn(species, realm).map(area => link(toAddress({chosen: {subregion: new Set([area])}, order: ORDERS[0]}), nameOfArea(area)));
-    return make('li', {}, link('', nameOfRealm(realm)), ...(kept.length > 0 ? [': ', ...kept.flatMap((one, i) => i > 0 ? [', ', one] : [one])] : []));
+    return make('li', {}, link('', nameOfRealm(realm)), isPast() ? `, ${ageOf(realm).toLocaleLowerCase(language)}` : null, ...(kept.length > 0 ? [': ', ...kept.flatMap((one, i) => i > 0 ? [', ', one] : [one])] : []));
 }
 
 /** A fact. That of the family leads to its other members. */
@@ -465,8 +518,8 @@ function showFooter() {
     // Contents from before the guide told of families do not need their sources.
     const isKinKnown = `${GUIDE}red_list` in texts;
     element('footer').replaceChildren(
-        make('p', {}, make('a', {href: MOD, rel: 'noopener', textContent: filled(own('made'), [guide.version])}), ` ${own('official')}`),
-        linked(own('credits'), LINKS), ...(isKinKnown ? [linked(own('sources'), SOURCES)] : []));
+        make('p', {}, make('a', {href: MOD, rel: 'noopener', textContent: filled(own('made'), [nameOfMod(), guide.version])}), ` ${own('official')}`),
+        linked(own('credits'), LINKS), ...(isPast() ? [linked(own('pastSources'), [PALEOBIOLOGY, ...SOURCES])] : isKinKnown ? [linked(own('sources'), SOURCES)] : []));
 }
 
 /* ---- finding the way */
@@ -571,11 +624,25 @@ function listen() {
     stage.addEventListener('fullscreenchange', showScenery);
 }
 
+/** The one about the past is only there once the submod has been released. Until then the server leads to its login, as for anything that is missing. */
+async function findOther() {
+    if (isPast())
+        return HOME.href;
+    try {
+        return (await fetch(new URL('data/guide.json', PAST_HOME), {method: 'HEAD', cache: 'no-cache', redirect: 'error'})).ok ? PAST_HOME.href : null;
+    } catch {
+        return null;
+    }
+}
+
 async function begin() {
     try {
         guide = await read('data/guide.json', {cache: 'no-cache'});
         setAreas(guide.subregions);
-        [worldMap] = await Promise.all([picture('world_map.png'), speak(usualLanguage())]);
+        if (isPast())
+            setPeriods(guide.realms);
+        otherVolume = findOther();
+        [worldMap] = await Promise.all([isPast() ? null : picture('world_map.png'), speak(usualLanguage())]);
     } catch (error) {
         console.error(error);
         page.lists.replaceChildren(make('p', {className: 'message', textContent: Object.values(OWN_TEXTS).map(one => one.failed).join(' ')}));

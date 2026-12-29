@@ -25,6 +25,7 @@ import java.time.Duration;
 import java.time.Instant;
 import java.util.HashSet;
 import java.util.HexFormat;
+import java.util.List;
 import java.util.Optional;
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
@@ -35,7 +36,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Looks for new releases of the Water Wildlife mod and takes over the contents of the field guide that are attached to them.
+ * Looks for new releases of the Water Wildlife mod and its submod and takes over the contents of the field guide that are attached to them.
  * Whatever goes wrong, the contents shown until then stay.
  */
 @Component
@@ -43,7 +44,6 @@ import java.util.regex.Pattern;
 public class GuideSync
 {
     private static final Logger LOGGER = LoggerFactory.getLogger(GuideSync.class);
-    private static final Pattern FILE = Pattern.compile("waterwildlife-(\\d+(?:\\.\\d+)*)-browser-guide-format" + GuideContents.FORMAT + "\\.zip");
     private static final long MAX_BYTES = 500_000_000;
 
     /** After a failure that says nothing about when to ask again. */
@@ -65,17 +65,17 @@ public class GuideSync
     private record Attached(Version version, URI address, long size, String checksum) {}
 
     private final GuideProperties properties;
-    private final GuideContents contents;
+    private final List<GuideContents> volumes;
     private final ObjectMapper objectMapper = new ObjectMapper();
     private final HttpClient httpClient = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20)).followRedirects(HttpClient.Redirect.NORMAL).build();
     /** What has arrived whole and was still not usable. It is not fetched again every hour. */
     private final Set<String> refused = new HashSet<>();
     private Instant next = Instant.MIN;
 
-    public GuideSync(GuideProperties properties, GuideContents contents)
+    public GuideSync(GuideProperties properties, List<GuideContents> volumes)
     {
         this.properties = properties;
-        this.contents = contents;
+        this.volumes = volumes;
     }
 
     @Scheduled(initialDelayString = "PT30S", fixedDelayString = "PT1M")
@@ -89,10 +89,13 @@ public class GuideSync
     Duration sync()
     {
         try {
-            Optional<Attached> newest = newest();
-            if (newest.isPresent())
-                fetch(newest.get());
-            return properties.interval();
+            // One question for all, for there are few.
+            JsonNode releases = releases();
+            Duration wait = properties.interval();
+            for (GuideContents contents : volumes)
+                if (!update(contents, releases))
+                    wait = RETRY;
+            return wait;
         }
         catch (InterruptedException e) {
             Thread.currentThread().interrupt();
@@ -110,17 +113,37 @@ public class GuideSync
         }
     }
 
-    /** Of the newest version. A release gets its contents some minutes after it is published, and old ones have none. */
-    private Optional<Attached> newest() throws IOException, InterruptedException
+    /** Whether a volume is up to date now. If not, the others still are. */
+    private boolean update(GuideContents contents, JsonNode releases) throws InterruptedException
+    {
+        try {
+            Optional<Attached> newest = newest(contents.volume(), releases);
+            if (newest.isPresent())
+                fetch(contents, newest.get());
+            return true;
+        }
+        catch (IOException | RuntimeException e) {
+            LOGGER.warn("Could not update the Water Wildlife field guide {}: {}", contents.volume(), e.toString());
+            return false;
+        }
+    }
+
+    private JsonNode releases() throws IOException, InterruptedException
     {
         HttpResponse<byte[]> response = answer(request(properties.releases()).header("Accept", "application/vnd.github+json").build(), HttpResponse.BodyHandlers.ofByteArray(), Duration.ofMinutes(1));
-        JsonNode releases = objectMapper.readTree(response.body());
+        return objectMapper.readTree(response.body());
+    }
+
+    /** Of the newest version. A release gets its contents some minutes after it is published, and old ones and those of the other mod have none. */
+    private static Optional<Attached> newest(GuideVolume volume, JsonNode releases)
+    {
+        Pattern file = volume.file();
         Attached newest = null;
         for (JsonNode release : releases) {
             if (release.path("draft").asBoolean(false) || release.path("prerelease").asBoolean(false))
                 continue;
             for (JsonNode asset : release.path("assets")) {
-                Matcher name = FILE.matcher(asset.path("name").asString(""));
+                Matcher name = file.matcher(asset.path("name").asString(""));
                 String digest = asset.path("digest").asString("");
                 if (!name.matches() || !asset.path("state").asString("").equals("uploaded") || !digest.matches("sha256:[0-9a-f]{64}"))
                     continue;
@@ -132,14 +155,14 @@ public class GuideSync
         return Optional.ofNullable(newest);
     }
 
-    private void fetch(Attached attached) throws IOException, InterruptedException
+    private void fetch(GuideContents contents, Attached attached) throws IOException, InterruptedException
     {
         if (contents.isShown(attached.checksum()) || refused.contains(attached.checksum()) || !contents.isWanted(attached.version()))
             return;
         Path archive = contents.downloads().resolve("download.zip");
         if (attached.size() > MAX_BYTES || Files.getFileStore(archive.getParent()).getUsableSpace() < 4 * attached.size())
             throw new IOException("There is no room for " + attached.size() + " bytes");
-        LOGGER.info("Fetching the Water Wildlife field guide {}", attached.version());
+        LOGGER.info("Fetching the Water Wildlife field guide {} {}", contents.volume(), attached.version());
         try {
             answer(request(attached.address()).build(), HttpResponse.BodyHandlers.ofFile(archive), Duration.ofMinutes(30));
             if (!checksum(archive).equals(attached.checksum()))

@@ -3,7 +3,8 @@
  * the contents need nothing of their own for it. A fact that they do not tell yet has no filter. Only the areas are no text: the contents
  * name those of each region, and of each animal.
  */
-const GUIDE = 'guide.waterwildlife.';
+/** Texts of the guide, some of which are of the submod with the extinct animals. */
+const GUIDE = /^guide\.(?:waterwildlife|waterwildlife_prehistoric)\./;
 const SIZE = 'tooltip.waterwildlife.size_in_';
 const SALT = ['coast', 'sea', 'deep_sea'];
 /** Only these waters belong to an area. Caves have the animals of the whole region. */
@@ -20,6 +21,7 @@ export const GROUPS = [
     {id: 'kin'},
     {id: 'family', isLong: true},
     {id: 'subregion'},
+    {id: 'period'},
     {id: 'water', order: ['river', 'still', 'swamp', 'cave', 'estuary', 'coast', 'sea', 'deep_sea']},
     {id: 'size', order: SIZES.map(([name]) => name)},
     {id: 'red_list', order: ['least_concern', 'near_threatened', 'vulnerable', 'endangered', 'critically_endangered', 'extinct_in_the_wild', 'data_deficient', 'not_evaluated']},
@@ -39,9 +41,20 @@ let areas = {};
 /** Has to be told before anything else is asked for. Contents from before there were areas have none. */
 export function setAreas(subregions = {}) {
     areas = subregions;
-    GROUPS.find(({id}) => id === 'subregion').order = Object.values(areas).flat();
+    groupOf('subregion').order = Object.values(areas).flat();
     read.clear();
 }
+
+/** The same if the chapters are periods. Then a few guests of today are among the animals, for which alone a filter would make no sense. */
+export function setPeriods(periods) {
+    groupOf('period').order = periods;
+    for (const id of ['red_list', 'climate'])
+        groupOf(id).isOff = true;
+    ORDERS.splice(ORDERS.indexOf('deepest'), 1);
+    read.clear();
+}
+
+const groupOf = id => GROUPS.find(group => group.id === id);
 
 /** The areas of a region that an animal keeps to. None means that it lives all over the region. */
 export const areasIn = (species, realm) => (areas[realm] ?? []).filter(area => species.subregions?.includes(area));
@@ -63,9 +76,9 @@ function readFacts(species) {
         rest.forEach(walk);
     };
     const note = (key, values) => {
-        if (!key.startsWith(GUIDE))
+        if (!GUIDE.test(key))
             return;
-        const [group, value] = key.slice(GUIDE.length).split('.');
+        const [group, value] = key.replace(GUIDE, '').split('.');
         if (group === 'size' && value === 'common')
             facts.length = centimetres(values[0]);
         else if (group === 'depth')
@@ -95,6 +108,8 @@ function readFacts(species) {
             const kept = areasIn(species, realm);
             (kept.length > 0 ? kept : areas[realm] ?? []).forEach(area => facts.subregion.add(area));
         }
+    if (groupOf('period').order)
+        species.realms.forEach(period => facts.period.add(period));
     if (facts.length)
         facts.size.add(SIZES.find(([, most]) => facts.length <= most)[0]);
     if (species.realms.length === 1)
@@ -116,6 +131,8 @@ function centimetres([key, first, second]) {
 
 /** The values which these animals have in a group, in the order of the page. */
 export function valuesOf(group, species) {
+    if (group.isOff)
+        return [];
     const counts = new Map();
     for (const one of species)
         for (const value of factsOf(one)[group.id])

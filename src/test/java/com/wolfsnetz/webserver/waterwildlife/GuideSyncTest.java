@@ -122,7 +122,7 @@ class GuideSyncTest
     void keepsWhatItHasIfAReleaseIsNotUsable() throws IOException
     {
         GuideContents contents = shown(null);
-        GuideSync sync = new GuideSync(properties(), contents);
+        GuideSync sync = new GuideSync(properties(), List.of(contents));
         release("1.2.0", contents("1.2.0", "europe"));
         sync.sync();
 
@@ -159,7 +159,7 @@ class GuideSyncTest
     {
         release("1.2.0", contents("1.2.0", "europe"));
         GuideContents contents = shown(null);
-        GuideSync sync = new GuideSync(properties(), contents);
+        GuideSync sync = new GuideSync(properties(), List.of(contents));
         silentUntil = Instant.now().getEpochSecond() + 1200;
         Duration wait = sync.sync();
         assertTrue(wait.toSeconds() > 1100 && wait.toSeconds() <= 1200, wait.toString());
@@ -182,6 +182,32 @@ class GuideSyncTest
         assertEquals(List.of(), fetched);
     }
 
+    @Test
+    void keepsTheVolumesApart() throws IOException
+    {
+        release("waterwildlife_prehistoric", "0.1.0", contents("0.1.0", "devonian"));
+        release("1.5.0", contents("1.5.0", "europe"));
+        GuideContents today = shown(null);
+        GuideContents past = new GuideContents(properties(), GuideVolume.PREHISTORIC);
+        GuideSync sync = new GuideSync(properties(), List.of(today, past));
+        assertEquals(Duration.ofHours(1), sync.sync());
+        assertEquals("1.5.0", version(today));
+        assertEquals("0.1.0", version(past));
+
+        Map<String, String> incomplete = contents("1.6.0", "europe");
+        incomplete.remove("models/perch.json");
+        release("1.6.0", incomplete);
+        Map<String, String> withoutMap = contents("0.2.0", "devonian", "permian");
+        withoutMap.remove("world_map.png");
+        withoutMap.computeIfPresent("guide.json", (file, text) -> text.replace("\"map\": [], ", ""));
+        release("waterwildlife_prehistoric", "0.2.0", withoutMap);
+        sync.sync();
+        assertEquals("1.5.0", version(today));
+        assertEquals("0.2.0", version(past), "although the other one failed, and without a map of the world");
+        assertEquals("0.2.0", version(new GuideContents(properties(), GuideVolume.PREHISTORIC)), "after a restart");
+        assertEquals("1.5.0", version(shown(null)));
+    }
+
     private GuideProperties properties()
     {
         return new GuideProperties(true, address("/releases"), folder, Duration.ofHours(1));
@@ -194,12 +220,12 @@ class GuideSyncTest
 
     private GuideContents shown(Resource builtIn)
     {
-        return new GuideContents(properties(), builtIn == null ? new FileSystemResource(folder + "/nothing/") : builtIn);
+        return new GuideContents(properties(), GuideVolume.TODAY, builtIn == null ? new FileSystemResource(folder + "/nothing/") : builtIn);
     }
 
     private void sync(GuideContents contents)
     {
-        new GuideSync(properties(), contents).sync();
+        new GuideSync(properties(), List.of(contents)).sync();
     }
 
     private static String version(GuideContents contents) throws IOException
@@ -209,13 +235,18 @@ class GuideSyncTest
 
     private void release(String version, Map<String, String> contents) throws IOException
     {
+        release("waterwildlife", version, contents);
+    }
+
+    private void release(String mod, String version, Map<String, String> contents) throws IOException
+    {
         byte[] archive = archive(contents);
         files.put("/" + version, archive);
         releases.add("""
             {"draft": false, "prerelease": false, "assets": [
-                {"name": "waterwildlife-forge-1.20.1-%1$s.jar", "state": "uploaded", "size": 1, "digest": null, "browser_download_url": "%2$s"},
-                {"name": "waterwildlife-%1$s-browser-guide-format1.zip", "state": "uploaded", "size": %3$d, "digest": "sha256:%4$s", "browser_download_url": "%2$s"}]}
-            """.formatted(version, address("/" + version), archive.length, checksum(archive)));
+                {"name": "%5$s-forge-1.20.1-%1$s.jar", "state": "uploaded", "size": 1, "digest": null, "browser_download_url": "%2$s"},
+                {"name": "%5$s-%1$s-browser-guide-format1.zip", "state": "uploaded", "size": %3$d, "digest": "sha256:%4$s", "browser_download_url": "%2$s"}]}
+            """.formatted(version, address("/" + version), archive.length, checksum(archive), mod));
     }
 
     /** One animal that lives in all these regions. */
@@ -223,7 +254,7 @@ class GuideSyncTest
     {
         Map<String, String> contents = new TreeMap<>();
         String names = "[\"" + String.join("\", \"", realms) + "\"]";
-        contents.put("guide.json", "{\"format\": 1, \"version\":\"%s\", \"stamp\": \"%s\", \"realms\": %s, \"species\": [{\"id\": \"perch\", \"looks\": [{\"texture\": \"perch\"}], \"sceneries\": %s}]}"
+        contents.put("guide.json", "{\"format\": 1, \"version\":\"%s\", \"stamp\": \"%s\", \"map\": [], \"realms\": %s, \"species\": [{\"id\": \"perch\", \"looks\": [{\"texture\": \"perch\"}], \"sceneries\": %s}]}"
             .formatted(version, version, names, names));
         for (String file : List.of("world_map.png", "icons.webp", "lang/de.json", "lang/en.json", "lang/fr.json", "models/perch.json", "textures/perch.webp"))
             contents.put(file, "{}");
