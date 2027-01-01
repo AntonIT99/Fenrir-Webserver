@@ -6,7 +6,7 @@ Live catalogue: `https://fenrir-netz.duckdns.org/games/minecraft/mods` (also ava
 
 The workstation connection is saved outside Git under `%LOCALAPPDATA%/Wolfsnetz/mod-catalogue/connection.json`. Its token is encrypted with Windows DPAPI for the current user. The client opens a temporary localhost port 19081 SSH tunnel to `pi@pi`, Pi loopback port 8081, and closes tunnels it created when it exits. Run `py scripts/mod_research.py status` without overrides to check the authoritative Pi connection. Environment tokens can override credentials; an explicit base override is only for intentional alternate/test environments. On a new workstation, provision a token in the process and use `configure --ssh pi@pi --local-port 19081`; installing the skill alone does not transfer credentials.
 
-Deployment retained the original pre-catalogue JAR/database in `/opt/heimserver/backups/before-catalogue-20261022T214723Z`, a second pre-fix snapshot in `/opt/heimserver/backups/before-catalogue-20261022T215203Z`, and a verified post-import database backup at `/opt/heimserver/backups/catalogue-initial-20261022T215351Z.sqlite`. A systemd drop-in loads the separate research configuration without changing the existing website environment. Caddy continues to forward only to website port 8080.
+The backups made during this deployment were removed on 1 January 2027. Each later deployment leaves one of its own in `/opt/heimserver/backups/`. A systemd drop-in loads the separate research configuration without changing the existing website environment. Caddy continues to forward only to website port 8080.
 
 ## Website browsing and administration
 

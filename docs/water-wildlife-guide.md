@@ -10,7 +10,7 @@ The guide in the mod is the source. The page here only shows a generated copy of
 | --- | --- | --- |
 | Page, styles and viewer (plain WebGL, no libraries) | `src/main/resources/static/games/minecraft/water-wildlife/` | yes |
 | Fetching, checking and serving the contents | package `waterwildlife` | yes |
-| Contents of the latest release: texts, models, movements, textures, backgrounds, about 100 MB | `data/water-wildlife-guide/` beside the database | no, fetched |
+| Contents of the latest release: texts, models, movements, textures, backgrounds, about 150 MB for the mod and 80 MB for the submod | `data/water-wildlife-guide/` beside the database | no, fetched |
 | Contents to start with | `data/` in the folder of the page, packed into the JAR | no, generated |
 
 ## Two volumes
