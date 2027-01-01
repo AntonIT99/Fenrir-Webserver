@@ -51,6 +51,12 @@ To go back to the built-in contents, turn off `sync`, delete that folder and res
 
 The page asks for every file with a stamp of all contents, so browsers keep them for a year and still see an update at once.
 
+## Two kinds of models
+
+From version 1.7.0 on, and 1.2.0 of the submod, the mod has its animals in a blocky look too, and shows that one first. The page shows the detailed models until
+the reader chooses "Minecraft style" under "Models". The choice holds for all animals and both volumes and is kept in the browser. The blocky
+ones lie in `blocky/` beside the others, with the same names, and `blocky` in `guide.json` says that they are there. Without it there is no such choice.
+
 ## Filters and order
 
 `filters.js` reads from the facts of each animal what a list can be filtered by, going by the keys of their texts, such as

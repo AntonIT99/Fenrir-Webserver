@@ -249,6 +249,28 @@ class GuideSyncTest
             """.formatted(version, address("/" + version), archive.length, checksum(archive), mod));
     }
 
+    @Test
+    void wantsBothKindsOfModelsIfThereAreTwo() throws IOException
+    {
+        GuideContents contents = shown(null);
+        GuideSync sync = new GuideSync(properties(), List.of(contents));
+        release("1.6.0", contents("1.6.0", "europe"));
+        sync.sync();
+        assertEquals("1.6.0", version(contents), "only the detailed ones, as before");
+
+        Map<String, String> both = contents("1.7.0", "europe");
+        both.computeIfPresent("guide.json", (file, text) -> text.replace("\"map\"", "\"blocky\": true, \"map\""));
+        both.put("blocky/models/perch.json", "{}");
+        release("1.7.0", both);
+        sync.sync();
+        assertEquals("1.6.0", version(contents), "a blocky texture is missing");
+
+        both.put("blocky/textures/perch.webp", "{}");
+        release("1.7.1", new TreeMap<>(both));
+        sync.sync();
+        assertEquals("1.7.0", version(contents));
+    }
+
     /** One animal that lives in all these regions. */
     static Map<String, String> contents(String version, String... realms)
     {

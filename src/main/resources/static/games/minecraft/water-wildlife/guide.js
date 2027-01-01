@@ -8,6 +8,7 @@ import {Viewer} from './viewer.js';
 const LANGUAGES = ['de', 'en', 'fr'];
 const OWN_TEXTS = {
     en: {
+        models: 'Models', kinds: {detailed: 'Detailed', blocky: 'Minecraft style'},
         filter: 'Filter', show: animals => `Show ${animals}`, clear: 'Clear filters', remove: 'Remove filter', sort: 'Order', any: 'Any', noMatch: 'No animal has all of this.', of: (count, all) => `${count} of ${all} animals`,
         groups: {kin: 'Group', family: 'Family', subregion: 'Area', period: 'Period', water: 'Water', size: 'Usual size', red_list: 'Red List', climate: 'Climate', active: 'Active', level: 'Where in the water', company: 'Company', food: 'Food', special: 'Special'},
         values: {size: {tiny: 'up to 10 cm', small: '10 to 30 cm', medium: '30 cm to 1 m', large: '1 to 3 m', giant: 'over 3 m'}, special: {only_here: 'native to one region only', only_then: 'from one period only', sexes: 'male and female differ', young: 'young look different', stings: 'stings like a jellyfish', ashore: 'leaves the water', migrates: 'migrates to spawn'}},
@@ -21,6 +22,7 @@ const OWN_TEXTS = {
         credits: 'Backgrounds photographed in Minecraft with the texture pack %1$s by 1LotS and the shader %2$s by SixthSurge, under %3$s.', official: 'Not an official Minecraft product.'
     },
     de: {
+        models: 'Modelle', kinds: {detailed: 'Detailliert', blocky: 'Minecraft-Stil'},
         filter: 'Filter', show: animals => `${animals} zeigen`, clear: 'Filter löschen', remove: 'Filter entfernen', sort: 'Reihenfolge', any: 'Alle', noMatch: 'Auf kein Tier trifft das alles zu.', of: (count, all) => `${count} von ${all} Tieren`,
         groups: {kin: 'Gruppe', family: 'Familie', subregion: 'Gebiet', period: 'Zeitalter', water: 'Gewässer', size: 'Übliche Größe', red_list: 'Rote Liste', climate: 'Klima', active: 'Aktiv', level: 'Wo im Wasser', company: 'Gesellschaft', food: 'Nahrung', special: 'Besonderes'},
         values: {size: {tiny: 'bis 10 cm', small: '10 bis 30 cm', medium: '30 cm bis 1 m', large: '1 bis 3 m', giant: 'über 3 m'}, special: {only_here: 'nur in einer Region heimisch', only_then: 'nur aus einem Zeitalter', sexes: 'Männchen und Weibchen verschieden', young: 'Jungtiere sehen anders aus', stings: 'nesselt', ashore: 'verlässt das Wasser', migrates: 'wandert zum Laichen'},
@@ -36,6 +38,7 @@ const OWN_TEXTS = {
         credits: 'Hintergründe in Minecraft fotografiert mit dem Texturenpaket %1$s von 1LotS und dem Shader %2$s von SixthSurge, unter %3$s.', official: 'Kein offizielles Minecraft-Produkt.'
     },
     fr: {
+        models: 'Modèles', kinds: {detailed: 'Détaillés', blocky: 'Style Minecraft'},
         filter: 'Filtrer', show: animals => `Afficher ${animals}`, clear: 'Effacer les filtres', remove: 'Retirer le filtre', sort: 'Ordre', any: 'Toutes', noMatch: 'Aucun animal ne réunit tout cela.', of: (count, all) => `${count} animaux sur ${all}`,
         groups: {kin: 'Groupe', family: 'Famille', subregion: 'Zone', period: 'Période', water: 'Milieu', size: 'Taille courante', red_list: 'Liste rouge', climate: 'Climat', active: 'Actif', level: 'Où dans l’eau', company: 'Vie sociale', food: 'Nourriture', special: 'Particularités'},
         values: {size: {tiny: 'jusqu’à 10 cm', small: 'de 10 à 30 cm', medium: 'de 30 cm à 1 m', large: 'de 1 à 3 m', giant: 'plus de 3 m'}, special: {only_here: 'originaire d’une seule région', only_then: 'd’une seule période', sexes: 'mâle et femelle différents', young: 'jeunes d’aspect différent', stings: 'urticant', ashore: 'sort de l’eau', migrates: 'migre pour pondre'}},
@@ -72,6 +75,8 @@ const PAST_HOME = new URL('prehistoric/', HOME);
 const VIEWER = GUIDE + 'viewer.';
 const NO_SCENERY = 'none';
 const MEDIUM_WIDTH = 1920;
+/** The kinds of models and where they lie. The first is shown until the reader chooses another. */
+const MODELS = {detailed: '', blocky: 'blocky/'};
 /** A filter with more values is a list to choose from. */
 const MOST_BOXES = 24;
 
@@ -88,6 +93,10 @@ let list;
 /** The address of that list, and its title. */
 let origin;
 let isFilterOpen = false;
+/** Which of MODELS the reader wants to see, for all animals. */
+let models = Object.keys(MODELS)[0];
+/** Which of them the viewer shows now. */
+let modelsShown;
 /** The address of the volume that this one is not, or null. */
 let otherVolume;
 /** What the address asked for last, for what was asked for earlier may still arrive after it. */
@@ -420,16 +429,29 @@ async function showAnimal(species, number) {
         }
     }
     offer(species, same);
-    if (!viewer || same && viewer.model)
+    if (!viewer || same && viewer.model && modelsShown === models)
         return;
-    viewer.empty();
+    if (!same)
+        viewer.empty();
+    await bring(species, number);
+}
+
+/** Loads the models of the chosen kind. If the animal is there already in the other kind, it stays until they have come. */
+async function bring(species, number) {
+    const wanted = models;
+    const isLate = () => number !== asked || wanted !== models;
     page.notice.textContent = own('loading');
     try {
         const names = [...new Set(species.looks.map(look => look.texture))];
-        const [model, ...images] = await Promise.all([read(address(`models/${species.id}.json`)), ...names.map(name => picture(`textures/${name}.webp`))]);
-        if (number !== asked)
+        const [model, ...images] = await Promise.all([read(address(`${MODELS[wanted]}models/${species.id}.json`)), ...names.map(name => picture(`${MODELS[wanted]}textures/${name}.webp`))]);
+        if (isLate())
             return;
-        viewer.show(species, model, Object.fromEntries(names.map((name, i) => [name, images[i]])));
+        const pictures = Object.fromEntries(names.map((name, i) => [name, images[i]]));
+        if (viewer.model)
+            viewer.exchange(model, pictures);
+        else
+            viewer.show(species, model, pictures);
+        modelsShown = wanted;
         // The reader may have chosen something while it was loading.
         viewer.setLook(species.looks[element('look').value]);
         viewer.setMovement(element('movement').value);
@@ -437,11 +459,20 @@ async function showAnimal(species, number) {
         page.notice.textContent = '';
     } catch (error) {
         console.error(error);
-        if (number === asked) {
-            shown = null;
+        if (!isLate()) {
+            if (viewer.model)
+                chooseModels(modelsShown);
+            else
+                shown = null;
             page.notice.textContent = own('failed');
         }
     }
+}
+
+function chooseModels(wanted) {
+    models = wanted;
+    element('models').value = wanted;
+    store('models', wanted);
 }
 
 /** Fills the controls with what there is to choose for this animal. In another language the choice stays. */
@@ -455,6 +486,8 @@ function offer(species, keep) {
     };
     fill('movement', species.movements.map(name => [name, said(`${VIEWER}movement.${name}`)]), species.movement);
     fill('look', species.looks.map((look, i) => [String(i), said(VIEWER + look.name)]), '0');
+    fill('models', Object.keys(MODELS).map(name => [name, own('kinds')[name]]), models);
+    element('models-label').hidden = !guide.blocky;
     fill('scenery', [...species.sceneries.map(name => [name, nameOfScenery(name)]), [NO_SCENERY, said(`${VIEWER}scenery.none`)]], species.sceneries[0]);
     if (!keep)
         element('mouth').checked = false;
@@ -613,6 +646,11 @@ function listen() {
     const whenShown = action => target => viewer?.model && action(target);
     choose('movement', whenShown(target => viewer.setMovement(target.value)));
     choose('look', whenShown(target => viewer.setLook(shown.looks[target.value])));
+    choose('models', target => {
+        chooseModels(target.value);
+        if (viewer && shown)
+            bring(shown, asked);
+    });
     choose('scenery', showScenery);
     choose('animated', target => viewer?.setAnimated(target.checked));
     choose('turning', target => viewer?.setTurning(target.checked));
@@ -638,6 +676,9 @@ async function findOther() {
 async function begin() {
     try {
         guide = await read('data/guide.json', {cache: 'no-cache'});
+        // Contents from before there were two kinds have only the detailed one.
+        if (guide.blocky && stored('models') in MODELS)
+            models = stored('models');
         setAreas(guide.subregions);
         if (isPast())
             setPeriods(guide.realms);

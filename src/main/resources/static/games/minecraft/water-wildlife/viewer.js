@@ -180,17 +180,30 @@ export class Viewer {
      */
     show(species, model, images) {
         this.species = species;
-        this.model = model;
-        this.images = images;
-        for (const texture of this.textures.values())
-            this.gl.deleteTexture(texture);
-        this.textures.clear();
-        this.left = null;
+        this.dress(model, images);
         this.mouth = 0;
         this.mouthOpen = false;
         this.clip = model.clips[species.movement];
         this.look = species.looks[0];
         this.reset();
+    }
+
+    /** Goes on with other models of the same species, seen from where it was and in the middle of its movement. */
+    exchange(model, images) {
+        const movement = Object.keys(this.model.clips).find(name => this.model.clips[name] === this.clip);
+        this.dress(model, images);
+        this.clip = model.clips[movement];
+        this.redraw();
+    }
+
+    dress(model, images) {
+        this.model = model;
+        this.images = images;
+        for (const texture of this.textures.values())
+            this.gl.deleteTexture(texture);
+        this.textures.clear();
+        // A pose goes by the numbers of the bones, which another model may count differently.
+        this.left = null;
     }
 
     /** Shows nothing until the next species is there. */

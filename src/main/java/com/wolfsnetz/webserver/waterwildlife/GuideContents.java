@@ -214,10 +214,14 @@ public class GuideContents
             require(contents, "lang/" + language + ".json");
         for (JsonNode realm : guide.path("realms"))
             require(contents, "sceneries/" + realm.asString() + "-small.webp");
+        // Since 1.7.0 of the mod there are blocky models beside the detailed ones.
+        List<String> kinds = guide.path("blocky").asBoolean(false) ? List.of("", "blocky/") : List.of("");
         for (JsonNode species : guide.path("species")) {
-            require(contents, "models/" + species.path("id").asString() + ".json");
-            for (JsonNode look : species.path("looks"))
-                require(contents, "textures/" + look.path("texture").asString() + ".webp");
+            for (String kind : kinds) {
+                require(contents, kind + "models/" + species.path("id").asString() + ".json");
+                for (JsonNode look : species.path("looks"))
+                    require(contents, kind + "textures/" + look.path("texture").asString() + ".webp");
+            }
             for (JsonNode scenery : species.path("sceneries"))
                 require(contents, "sceneries/" + scenery.asString() + ".webp");
         }
